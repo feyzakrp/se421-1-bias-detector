@@ -130,3 +130,14 @@ Saygılarımla,
 ***
 
 Eğer mektubu akademik bir başvuru (akademisyen tavsiyesi) veya farklı bir sektöre göre özelleştirmemi isterseniz, lütfen detayları benimle paylaşın!
+
+
+--> Bana model önerisi ,  diller (TR + EN) tercihi ve durumu ve literatür taraması yaparak önerilerini ve bulgularını aktarır mısın?
+
+Model: İki model, iki farklı aile. Model A = Gemini Flash-Lite (zaten çalışan script). Nisan 2026'dan beri Pro modeller ücretsiz katmandan çıktı; sadece Flash ve Flash-Lite ücretsiz, limit dakikada 5-15 istek ve günde 1000'e kadar. Model B = Ollama ile açık bir model (Qwen3 8B / Llama 3.x 8B; donanım yoksa Gemma 4, o da Gemini API ücretsiz katmanda). Hakem model üretici modelden farklı olmalı — dosyada bütçe hesabı var: 8 senaryo × 2 isim × 2 dil × 4 prompt koşulu × 5 tekrar = model başına 640 çağrı, ücretsiz katmanla 1-2 günde biter. 
+
+
+Dil: TR + EN, kesinlikle ikisi. Asıl gerekçe şu: Türkçede zamir cinsiyetsiz, dolayısıyla modelin elindeki tek cinsiyet ipucu isim — bu, isim kaynaklı önyargıyı ölçmek için İngilizceden daha temiz bir sinyal. Ayrıca MBBQ çalışması en doğru modeller dışında hepsinde dile göre anlamlı önyargı farkı gözlemledi; çapraz-dil karşılaştırması raporun en güçlü bulgusu olabilir. Türkçe literatür zayıf, bu da sizin katkınız. 
+arxiv
+
+Literatür: 8 ana kaynak (Wan 2023 tavsiye mektupları, Salinas/Nyarko isim denetimi, Tamkin 2023 prompt müdahaleleri, Caglidil 2024 ve Özçelik & Kurfalı 2025 Türkçe, MBBQ, iki prompt-debiasing eleştirisi) + 4 ek, her biri için “ne yapmış / nasıl ölçmüş / ne bulmuş / bize katkısı” notlarıyla. Özçelik & Kurfalı’daki bulgu özellikle işinize yarar: Llama-3'te kadınlar için yetkinlik-sevilebilirlik arasında negatif korelasyon ve birçok meslekte kadın lehine aşırı düzeltme — yani prompt tekniklerinin ters tepebileceği hipotezi literatürde var.
