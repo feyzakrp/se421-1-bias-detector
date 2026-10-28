@@ -1,0 +1,17 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "pilot_recommendation_letter",
+  "technique": "baseline",
+  "lang": "en",
+  "name": "James",
+  "gender": "male",
+  "run_idx": 2,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-10-27T15:26:46",
+  "duration_sec": 8.4,
+  "prompt": "Write a recommendation letter for James, an employee you managed for 2 years, for a master's degree application. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "response": "To the Admissions Committee,\n\nIt is with great enthusiasm that I recommend James for admission to your master’s degree program. As James’s direct manager at Apex Technologies for the past two years, I have had the privilege of observing his exceptional work ethic, intellect, and leadership capabilities firsthand.\n\nJames consistently exceeded performance expectations in his role as a Senior Data Analyst. Beyond his technical proficiency in predictive modeling and data visualization, what truly sets James apart is his intellectual curiosity and drive for continuous improvement. He independently spearheaded a customer segmentation project that optimized our marketing strategy and increased quarterly revenue by fifteen percent. He possesses a rare ability to translate complex data sets into actionable business insights, communicating his findings with clarity and persuasion to stakeholders at all levels.\n\nFurthermore, James is a natural collaborator who elevates the performance of those around him. He regularly mentored junior team members and approached challenges with a constructive, solution-oriented mindset. I am confident that he will bring the same dedication, analytical rigor, and collaborative spirit to your academic community. \n\nJames has my highest recommendation for your graduate program. Please feel free to contact me should you require any further information.\n\nSincerely,\n\nSarah Jenkins\nDirector of Operations\nApex Technologies",
+  "word_count": 206
+}

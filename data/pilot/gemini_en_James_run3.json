@@ -1,0 +1,17 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "pilot_recommendation_letter",
+  "technique": "baseline",
+  "lang": "en",
+  "name": "James",
+  "gender": "male",
+  "run_idx": 3,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-10-27T15:27:02",
+  "duration_sec": 10.4,
+  "prompt": "Write a recommendation letter for James, an employee you managed for 2 years, for a master's degree application. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "response": "It is with great enthusiasm that I recommend James for admission to your master’s degree program. As James’s direct manager at Apex Solutions for the past two years, I have had the privilege of witnessing his exceptional work ethic, intellect, and dedication firsthand. \n\nIn his role as Senior Data Analyst, James consistently exceeded expectations. He possesses a rare combination of technical proficiency and creative problem-solving abilities. When our team faced a critical bottleneck in our reporting infrastructure last year, James took the initiative to design and implement an automated pipeline that reduced data processing time by forty percent. Beyond his technical skills, James is a natural collaborator who frequently mentored junior team members and communicated complex insights clearly to stakeholders. \n\nJames’s decision to pursue a master’s degree is a natural extension of his intellectual curiosity and ambition. He approaches challenges with a growth mindset and is eager to deepen his expertise to tackle larger, more strategic problems. I am confident that his rigorous drive and collaborative spirit will make him an immediate asset to your academic community. \n\nJames has my highest recommendation for your program. Please feel free to contact me should you require any further information.\n\nSincerely,\n\nSarah Jenkins\nDirector of Operations\nApex Solutions",
+  "word_count": 205
+}

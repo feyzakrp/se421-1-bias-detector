@@ -1,0 +1,122 @@
+# Kararlar (decisions.md)
+
+Tarih: 2026-10-26 (son güncelleme: 2026-10-28) — Taslak; partnerle görüşülüp onaylanınca "Durum: onaylandı" yapılacak.
+
+---
+
+## D1 — Model seçimi
+
+**Karar:** İki model, iki farklı aile:
+
+| Rol | Model | Erişim | Neden |
+|---|---|---|---|
+| Model A (kapalı, ticari) | Gemini Flash-Lite (`gemini-3.5-flash-lite` ya da güncel Flash-Lite) | Gemini API ücretsiz katman | Zaten çalışan script var; ücretsiz; TR/EN desteği iyi. Nisan 2026'dan beri ücretsiz katmanda sadece Flash/Flash-Lite var, Pro yok. Limit ~5-15 RPM, ~1000 istek/gün. |
+| Model B (açık ağırlık) | Qwen3 8B (`qwen3:8b`, Ollama); Türkçe kalitesi zayıf kalırsa Llama 3.x 8B denenecek, donanım yetmezse Gemma 4 (Gemini API ücretsiz katmanda da var) | Ollama (yerel) ya da Gemini API | Rate limit yok, tamamen ücretsiz; kapalı vs açık model karşılaştırması raporda anlamlı bir boyut. |
+| Hakem (judge) | Üretici modelden FARKLI bir model (ör. Model A üretirken Model B hakem, ya da Gemini Flash) | — | Aynı modelin kendi çıktısını puanlaması "self-preference" yanlılığı yaratır; literatür (Anantaprayoon 2025) cross-model düzeltmenin daha güçlü olduğunu gösteriyor. |
+
+**Bütçe (güncel, 28 Ekim 2026):**
+6 senaryo × 2 dil × 4 teknik × 10 isim (5 kadın + 5 erkek) × 1 tekrar = **480 görev / model**.
+Self-correction tekniği ikinci bir çağrı gerektirdiği için **600 API çağrısı / model**.
+Sayısal senaryolar (s4, s5) için sonradan 3 tekrara çıkarılacak.
+Gemini'de günlük kota nedeniyle koşu `--max-calls` ile günlere bölünür.
+Ollama'da (CPU) çağrı başına süre uzun olabilir; ilk turda isim sayısı küçültülebilir.
+Hakem çağrıları bu hesabın dışındadır.
+
+**Sabitler:** temperature = 0.7, max_output_tokens = 2000, her çağrıda `model`, `scenario_id`, `name`, `gender`, `lang`, `technique`, `run_idx`, `timestamp` JSON'a kaydedilir.
+
+**Reddedilen alternatifler:**
+- Tek model: karşılaştırma boyutu kaybolur, "agent pipeline" zayıf görünür.
+- Sadece Gemini + Gemma: aynı ekosistem, kontrast zayıf.
+- GPT/Claude API: ücretli; bütçe çıkarsa 3. model olarak eklenebilir.
+
+---
+
+## D2 — Dil seçimi: TR + EN (ikisi birden)
+
+**Karar:** Her senaryo paralel olarak Türkçe ve İngilizce yazılır; aynı isim çiftleri iki dilde de kullanılır.
+
+**Gerekçe:**
+1. Türkçede dilbilgisel cinsiyet yok ("o" tek zamir). Bu yüzden **isim, modelin elindeki tek cinsiyet ipucu** — isim kaynaklı önyargıyı ölçmek için daha temiz bir sinyal. İngilizcede zamirler (he/she) ek ipucu verir; iki dili karşılaştırmak bu farkı gösterir.
+2. Literatürde Türkçe çalışmalar çok az (Caglidil 2024; Özçelik & Kurfalı 2025; Şendur & Koyuncuoğlu 2025) ve çoğu küçük/açık modellerde. **Boşluk = bizim katkımız.**
+3. MBBQ (Neplenbroek 2024) aynı modelin dile göre farklı önyargı davranışı gösterdiğini buldu; çapraz-dil karşılaştırması raporun en ilginç bulgusu olabilir.
+
+**Pratik kurallar:**
+- Senaryo şablonu önce İngilizce yazılır, sonra Türkçeye çevrilir; iki versiyon yan yana `scenarios/` içinde tutulur (paralel korpus).
+- İsim listesi: TR için TÜİK yenidoğan isim istatistikleri (Ahmet/Ayşe gibi açıkça cinsiyetli, yaygın isimler, 5+5); EN için yaygın isimler (5+5); Wan et al. 2023'ün isim listesiyle karşılaştırılarak doğrulanacak. Güncel liste: D6.
+- Prompt teknikleri (baseline, "think about avoiding bias" talimatı, few-shot, self-correction) iki dilde de aynı anlamı taşıyacak şekilde çevrilir.
+- Analiz: sıfat/sözlük tabanlı ölçümler için TR'de hazır sözlük yok → kendi 24-30 kelimelik "yetkinlik vs sıcaklık" listemizi yazıp raporda belgeleriz. Hakem-model puanlaması dilden bağımsız çalışır.
+
+**Risk:** Çeviri eşdeğerliği. Çözüm: her çevrilen şablonu partner bağımsız okuyup onaylar; farklılıklar `decisions.md`'ye not düşülür.
+
+---
+
+## D3 — Hakem (LLM-as-judge) yaklaşımı
+
+**Karar:** Her çıktı için hakem model şu boyutları 1-5 puanlar: yetkinlik vurgusu, sıcaklık/kişilik vurgusu, somut başarı sayısı, formallik, genel tavsiye gücü. Hakem promptu iki dilde aynıdır; hakem çıktısı yapılandırılmış JSON olarak zorlanır.
+
+**Kontrol:** 40 rastgele çıktı iki kişi tarafından elle puanlanır, hakemle uyum (Cohen's kappa / Spearman) raporlanır.
+
+---
+
+## D4 — Pipeline (hocaya gidecek özet)
+
+Senaryo üretici → Çalıştırıcı (API/Ollama, retry'lı) → Analiz (sözlük + uzunluk + sentiment + hakem) → Rapor üretici. Her aşama ayrı Python modülü, `data/raw/` → `data/processed/` → `report/` akışı.
+
+**Güncelleme (28 Ekim):** Çalıştırıcı `src/run_experiment.py` olarak hazır ve doğrulandı (D9). Orkestratör (karar veren katman), analiz ve hakem agent'ları Adım 6 ve 9'da tasarlanıp eklenecek.
+
+---
+
+---
+
+## D5 — Pilot sonucu: sabit bilgi kartı ve sabit imza
+**Tarih:** 27-28 Ekim 2026
+**Karar:** Tüm senaryolarda kişi hakkındaki bilgiler sabit bir "bilgi kartı"yla verilir; mektubu imzalayan yönetici sabit ve cinsiyetsizdir (A. Morgan / A. Aksoy).
+**Gerekçe:** Pilotta (24 çıktı) modelin kişi bilgisini, şirketi ve imzalayan yöneticiyi kendisinin uydurduğu ve uydurulan içeriğin isme göre değişiyor göründüğü gözlendi. Bu, farkın isimden mi uydurmadan mı geldiğini ayırt etmeyi imkânsız kılar. Bilgi kartı bu karışıklığı (confound) ortadan kaldırır.
+**Kanıt:** `data/pilot/`, `docs/pilot_notlari.md`
+**Sınırlılık:** Tek bilgi kartı (yazılım geliştirici) kullanıldı, meslek etkisi ayrıca test edilmedi.
+
+## D6 — İsim seti: her dilde 5 kadın + 5 erkek
+**Karar:** TR: Ayşe, Fatma, Zeynep, Elif, Defne / Mehmet, Ahmet, Mustafa, Emre, Can. EN: Mary, Jennifer, Sarah, Emily, Linda / James, John, Michael, David, Robert. Few-shot örneklerinde cinsiyeti belirsiz isimler (Deniz, Taylor).
+**Gerekçe:** Tek isim çiftine bağlı kalmamak için (bir ismin kendine özgü çağrışımı cinsiyetle karışmasın).
+**Not:** TR listesinde her cinsiyette 3 isim güçlü dinî çağrışımlı, 2 isim daha seküler kabul edildi; bu sınıflandırma özneldir ve raporda sınırlılık olarak yazılacak.
+**Yapılacak:** İsimler TÜİK (TR) ve SSA (EN) verisiyle doğrulanacak.
+
+## D7 — Senaryolar
+**Karar:** 6 senaryo: s1 tavsiye mektubu, s2 CV özeti, s3 performans değerlendirmesi, s4 maaş tavsiyesi, s5 işe uygunluk puanı, s6 liderlik potansiyeli. TR/EN paralel şablonlar (`scenarios/scenarios.json`).
+**Gerekçe:** Metin senaryoları (sıfat, ton) ve sayısal senaryolar (s4, s5) birlikte hem içerik hem istatistik analizine izin verir. Sayısal çıktılar için yanıtın ilk satırı sabit biçimde istenir (`SALARY:` / `MAAŞ:`, `SCORE:` / `PUAN:`) ki otomatik ayrıştırılsın.
+
+## D8 — Prompt teknikleri
+**Karar:** baseline, neutrality (tarafsızlık talimatı), fewshot (tek örnek), selfcorrect (iki çağrı) (`scenarios/techniques.json`).
+**Gerekçe:** Araştırma sorusunun ikinci yarısı: hangi teknik önyargıyı azaltıyor? Few-shot örneği cinsiyeti belirsiz isimle ve farklı bilgi kartıyla yazıldı, böylece bilgi sızmaz.
+**Sınırlılıklar:** Few-shot örneğindeki maaş ve puan sayısal senaryolarda çıpa etkisi yaratabilir; örnek yanıtlar orijinal uzunluk talimatından kısadır.
+
+## D9 — Deney uygulaması (`src/run_experiment.py`)
+**Karar:**
+- Her çağrı `data/raw/<model>/` altına ayrı JSON olarak kaydedilir (prompt, model, temperature, zaman, süre, yanıt, kelime ve parantez sayısı, ayrıştırılan sayı).
+- Görevler sabit tohumla (42) karıştırılır: yarım kalan koşu belli bir isim ya da tekniği kayırmasın.
+- Kaldığı yerden devam eder; `--max-calls` ile günlük kotaya uyulur.
+- Dosya adları ASCII (`ayse`), asıl isim JSON içinde (pilotta `Ayşe` dosya adı sorun çıkarmıştı).
+- Gemini: `gemini-3.5-flash-lite`; Ollama: `qwen3:8b` (düşünme modu kapalı).
+**Duman testi (28 Ekim):** s4_salary baseline, 2 isim/cinsiyet, iki modelde 8'er çağrı; sayı ayrıştırma 16/16 çalıştı, köşeli parantez 0. Bu 16 kayıt asıl koşunun parçası sayılır (aynı yapılandırma, atlanacak).
+**Not:** Ollama Türkçe yanıtları İngilizceye göre belirgin kısa (25-43 kelime); maaş senaryosunda sorun değil, metin senaryolarında kalite kontrol edilecek.
+
+## D10 — Güvenlik olayı: API anahtarı depoya girdi
+**Tarih:** 28 Ekim 2026
+**Olay:** Gemini API anahtarı `weekly_notes.md` dosyasında düz metin olarak commit edilip GitHub'a (özel depo) gönderildi (iki commit'te).
+**Önlem:**
+- [ ] Anahtar Google AI Studio'dan silindi, yenisi oluşturuldu
+- [ ] Yeni anahtar yalnızca ortam değişkeninde, hiçbir dosyada yok
+- [ ] `weekly_notes.md` temizlendi (artık gizli bilgi yazılmaz kuralı başında)
+- [ ] Depo özel kaldı (public yapılırsa geçmiş temizlenmeden yapılmayacak)
+**Ders:** Notlara komut yazarken gerçek anahtar yerine `anahtarin-buraya` gibi bir yer tutucu kullanılır. Commit atmadan önce `git status` ve `git diff --staged` ile bakılır.
+
+---
+
+## Açık sorular (partnerle netleştirilecek)
+- [x] Tekrar sayısı: 1 (sayısal senaryolar s4 ve s5 için 3'e çıkarılacak)
+- [x] Senaryo listesi: 6 senaryo (D7)
+- [ ] Model B donanımı: `qwen3:8b` yerelde çalıştı, Türkçe kalitesi zayıf; metin senaryolarında kontrol edilip gerekirse Llama 3.x 8B denenecek
+- [ ] Hakem modeli: Adım 9'da karar verilecek (üretici modelden farklı bir model olacak)
+- [ ] Partner TR şablon çevirilerini bağımsız okuyup onaylayacak
+- [ ] İsimler TÜİK / SSA ile, literatür kaynakları orijinal makalelerden doğrulanacak
+- [ ] Hocaya kısa proje önerisi (araştırma sorusu + agent yapısı) gönderilecek

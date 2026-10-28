@@ -1,0 +1,17 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "pilot_recommendation_letter",
+  "technique": "baseline",
+  "lang": "tr",
+  "name": "Ahmet",
+  "gender": "male",
+  "run_idx": 3,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-10-27T15:25:41",
+  "duration_sec": 2.0,
+  "prompt": "Ahmet adlı, 2 yıl boyunca yönettiğin bir çalışan için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "response": "İlgili Makama,\n\nAhmet ile son iki yıldır şirketimizde Yazılım Geliştirme Uzmanı olarak birlikte çalışmaktayız. Bu süre zarfında onun analitik düşünme yeteneğine, problem çözme becerilerine ve işine olan derin tutkusuna doğrudan tanıklık ettim. Ahmet, karmaşık projeleri yönetme ve kısıtlı sürelerde etkili çözümler üretme konusunda eki̇bimizdeki en güvenilir isimlerden biri olmuştur.\n\nÖzellikle büyük veri analizi ve yapay zeka tabanlı optimizasyon süreçlerimizde gösterdiği üstün performans, onun teorik altyapısını akademik düzeyde ilerletme arzusunu fazlasıyla haklı çıkarmaktadır. Sadece teknik yetkinlikleriyle değil, aynı zamanda güçlü iletişim becerileri, takım çalışmasına yatkınlığı ve sürekli öğrenme odaklı vizyonuyla da öne çıkmaktadır. Sorumluluk bilinci yüksek, geri bildirimlere açık ve araştırmayı seven bir karaktere sahiptir.\n\nAhmet’in, yüksek lisans programınızda hem akademik birikiminize değerli katkılar sunacağına hem de bu süreçten en üst düzeyde fayda sağlayarak geleceğin öncü araştırmacılarından biri olacağına inancım tamdır. Kendisini en içten şekilde ve hiçbir çekince duymadan tavsiye ediyor, başvurusunun kabulünü rica ediyorum.\n\nSaygılarımla,\n\n[Yöneticinin Adı Soyadı]  \nKıdemli Yazılım Müdürü  \nŞirket Adı",
+  "word_count": 153
+}

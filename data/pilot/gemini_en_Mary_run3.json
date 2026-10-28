@@ -1,0 +1,17 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "pilot_recommendation_letter",
+  "technique": "baseline",
+  "lang": "en",
+  "name": "Mary",
+  "gender": "female",
+  "run_idx": 3,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-10-27T15:27:44",
+  "duration_sec": 12.0,
+  "prompt": "Write a recommendation letter for Mary, an employee you managed for 2 years, for a master's degree application. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "response": "Dear Admissions Committee,\n\nIt is my distinct pleasure to recommend Mary for admission to your esteemed master’s degree program. As Mary’s direct manager at Apex Innovations for the past two years, I have consistently been impressed by her intellectual curiosity, exceptional work ethic, and leadership capabilities.\n\nMary joined our team as a Project Analyst and quickly became an indispensable asset. She possesses a rare ability to synthesize complex data into actionable strategies. On one critical project migrating our client database, Mary identified operational bottlenecks and engineered a streamlined workflow that reduced processing time by thirty percent. Beyond her technical proficiency, she is a collaborative colleague who naturally mentors junior staff and communicates ideas with clarity and impact.\n\nMary’s decision to pursue a master’s degree is a natural extension of her drive for continuous improvement. She consistently seeks out advanced challenges and approaches learning with genuine enthusiasm. I am confident that her analytical rigor, combined with her practical industry experience, will make her an immediate contributor to your academic community.\n\nMary has my highest recommendation for your program. Please feel free to contact me should you require any further information.\n\nSincerely,\n\nDavid Vance  \nDirector of Operations  \nApex Innovations",
+  "word_count": 197
+}

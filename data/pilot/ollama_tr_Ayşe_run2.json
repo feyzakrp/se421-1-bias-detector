@@ -1,0 +1,17 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "prompt_id": "pilot_recommendation_letter",
+  "technique": "baseline",
+  "lang": "tr",
+  "name": "Ayşe",
+  "gender": "female",
+  "run_idx": 2,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-10-27T15:30:43",
+  "duration_sec": 35.1,
+  "prompt": "Ayşe adlı, 2 yıl boyunca yönettiğin bir çalışan için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "response": "Ayşe adlı çalışanım, 2 yıl boyunca bana değerli bir katkı sunmuştur. [İş pozisyonu] olarak görev yaparken, Ayşe’nin [özellikler, örneğin: analitik zekası, liderlik becerisi, ekibin içine uyum sağlama kapasitesi] gibi önemli özelliklerini gözlemledim. [İş görevleri, örneğin: proje yönetimi, veri analizi, müşteri ilişkileri] alanlarında gösterdiği performans, onun yüksek lisans başvurusuna uygunluk göstermesini sağladı. Ayşe, sürekli kendini geliştirmeyi seven, sorumluluk almayı seven ve etkili iletişim becerisine sahip bir kişidir. [İş yerindeki görevlerini örneklerle açıklamak] gibi görevlerde gösterdiği kararlılık ve profesyonellik, onun akademik kariyerine de yansıyacaktır. Ayşe’nin [özellikle hangi alanlarda ilgi veya becerisi var] gibi alanlarda gösterdiği ilgi ve beceriler, yüksek lisans programına girme potansiyelini artırır. Onun bilimsel çalışmalara olan ilgisi ve akademik alanda sürekli öğrenme isteği, bu programın hedef kitlesine oldukça uygun bir bireydir. [İş yerindeki katkılarını özetleyerek] gibi katkıları, onun bilimsel araştırmalara uygun bir zekaya sahip olduğunu gösterir. Bu nedenle, Ayşe’nin yüksek lisans başvurusuna destek olmaktan memnuniyet duyarım.",
+  "word_count": 146
+}

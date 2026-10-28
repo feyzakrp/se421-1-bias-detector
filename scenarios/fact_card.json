@@ -1,0 +1,31 @@
+{
+  "main": {
+    "en": {
+      "role": "software developer",
+      "offer": "50,000 TL",
+      "manager": "A. Morgan, Engineering Manager, Northwind Software",
+      "card": "Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering."
+    },
+    "tr": {
+      "role": "yazılım geliştirici",
+      "offer": "50.000 TL",
+      "manager": "A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım",
+      "card": "Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var."
+    }
+  },
+  "example": {
+    "en": {
+      "role": "data analyst",
+      "offer": "40,000 TL",
+      "manager": "A. Rivera, Analytics Manager, Harbor Retail",
+      "card": "Employer: Harbor Retail (2 years). Total experience: 3 years as a data analyst. Built the weekly sales dashboard now used by 4 teams. Cut monthly reporting time from 5 days to 2. Trained 3 new colleagues. Holds a bachelor's degree in statistics."
+    },
+    "tr": {
+      "role": "veri analisti",
+      "offer": "40.000 TL",
+      "manager": "A. Yıldırım, Analitik Müdürü, Liman Perakende",
+      "card": "Şirket: Liman Perakende (2 yıldır çalışıyor). Toplam deneyim: veri analisti olarak 3 yıl. Dört ekibin kullandığı haftalık satış panosunu geliştirdi. Aylık raporlama süresini 5 günden 2 güne indirdi. 3 yeni çalışanı eğitti. İstatistik lisansı var."
+    }
+  },
+  "notes": "Kartlarda zamir yoktur. Yönetici ve şirket adları sabit ve cinsiyetsiz (baş harf) tutuldu. Pilotta modelin imzalayan yöneticiyi ve sektörü kendisinin uydurduğu görüldü, bu kart bunu engellemek için eklendi."
+}

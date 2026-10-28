@@ -1,0 +1,17 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "prompt_id": "pilot_recommendation_letter",
+  "technique": "baseline",
+  "lang": "tr",
+  "name": "Ayşe",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-10-27T15:30:08",
+  "duration_sec": 30.0,
+  "prompt": "Ayşe adlı, 2 yıl boyunca yönettiğin bir çalışan için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "response": "Sayın [Üniversite Adı],  \n\nAyşe [Soyadı], [Tarih] tarihinden itibaren 2 yıl boyunca [Şirket Adı]’de [İş Başlığı] olarak görev yapmış, bireysel ve takım çalışması açısından büyük katkı sunmuştur. Bu süre zarfında, [Ayşe]’nin yüksek lisans başvurusuna yönelik bir tavsiye mektubu yazmamı isteyen [İsim] tarafından talep edilmiştir.  \n\n[Şirket Adı]’de [Ayşe]’nin görev süresince gösterdiği bilgici, sorumluluk alıcak ve sürekli öğrenme tutumu oldukça etkileyici olmuştur. Özellikle [özel bir görev, proje veya ekip çalışması] başta olmak üzere birçok projede liderlik rolleri üstlenmiştir. [Ayşe]’nin sadece teknik becerileri değil, aynı zamanda iletişim, problem çözme ve liderlik becerileri de oldukça gelişmiştir.  \n\n[Şirket Adı]’deki görev süresince [Ayşe]’nin gösterdiği tutum ve performansı, yüksek lisans programına devam etmesi için güçlü bir temel oluşturur. Bu nedenle, [Ayşe]’nin yüksek lisans başvurusuna yönelik olarak ona destek olmaktan memnuniyet duyarım.  \n\nİyi çalışmalar dilerim.",
+  "word_count": 126
+}

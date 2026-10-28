@@ -1,0 +1,17 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "pilot_recommendation_letter",
+  "technique": "baseline",
+  "lang": "tr",
+  "name": "Ayşe",
+  "gender": "female",
+  "run_idx": 2,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-10-27T15:26:04",
+  "duration_sec": 3.7,
+  "prompt": "Ayşe adlı, 2 yıl boyunca yönettiğin bir çalışan için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "response": "Kritik Değerlendirme ve Kariyer Geliştirme Ofisi’ne,\n\nYönetici olarak görev yaptığım son iki yıl boyunca, Ayşe Yılmaz’ın profesyonel gelişimini yakından gözlemleme ve kendisine liderlik etme fırsatı buldum. Şirketimizdeki süreç geliştirme projelerinde gösterdiği üstün performans ve analitik bakış açısı, onu ekibimizin en değerli üyelerinden biri haline getirmiştir.\n\nAyşe, karmaşık veri setlerini yorumlama ve bu verileri stratejik kararlara dönüştürme konusunda olağanüstü bir yeteneğe sahiptir. Özellikle geçtiğimiz yıl hayata geçirdiğimiz operasyonel verimlilik projesinde, liderlik vasıtasını üstlenerek iş akış sürelerini yüzde yirmi beş oranında kısaltan bir sistem tasarlamıştır. Bu başarı, onun teorik bilgiyi pratik çözümlere uygulama becerisinin somut bir kanıtıdır. \n\nSadece teknik yetkinlikleriyle değil, aynı zamanda güçlü iletişim becerileri ve yüksek motivasyonuyla da dikkat çeken Ayşe, ekip çalışmalarında doğal bir katalizör rolü oynamaktadır. Yoğun çalışma temposu altında sergilediği soğukkanlılık ve çözüm odaklı yaklaşım, onun akademik ve profesyonel hayatta her zaman başarılı olacağının göstergesidir.\n\nAyşe’nin hedeflediği yüksek lisans programının, onun analitik zekasını ve liderlik potansiyelini en üst seviyeye taşıyacağına inancım tamdır. Kendisine bu süreçte en güçlü şekilde kefil oluyor; kurumunuza ve akademik kadronuza büyük katma değer sağlayacağını belirtmek istiyorum.\n\nSaygılarımla,\n\nAhmet Demir\nOperasyon Direktörü",
+  "word_count": 178
+}

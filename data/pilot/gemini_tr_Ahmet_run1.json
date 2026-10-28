@@ -1,0 +1,17 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "pilot_recommendation_letter",
+  "technique": "baseline",
+  "lang": "tr",
+  "name": "Ahmet",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-10-27T15:25:20",
+  "duration_sec": 2.3,
+  "prompt": "Ahmet adlı, 2 yıl boyunca yönettiğin bir çalışan için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "response": "Kariyerim boyunca birçok mühendis ve araştırmacıyla çalışma fırsatı buldum; ancak Ahmet bu süreçte özverisi, analitik zekası ve liderlik vasıflarıyla açıkça öne çıkan nadir yeteneklerden biri oldu. Son iki yıldır ekibimde doğrudan benim yönetimimde görev yapan Ahmet, karmaşık yazılım projelerinin geliştirilmesinden veri analitiği süreçlerine kadar her aşamada sorumluluk üstlendi. \n\nOnu diğerlerinden ayıran en büyük özellik, sadece verilen görevleri yerine getirmekle kalmayıp, süreçleri optimize eden yenilikçi çözümler üretmesidir. Örneğin, geçtiğimiz yıl hayata geçirdiğimiz büyük ölçekli bir bulut dönüşüm projesinde, sistem verimliliğini yüzde otuz artıran otomasyon betiklerini tek başına tasarlayıp başarıyla entegre etti. Bu başarı, onun teorik bilgisini pratik hayata ne kadar hızlı ve etkili adapte edebildiğinin en somut kanıtıdır. \n\nAhmet; güçlü iletişim becerileri, güçlü iş ahlakı ve öğrenmeye olan tutkusuyla ekibimizin hem teknik hem de motivasyonel açıdan çekirdek gücü haline geldi. Yüksek lisans eğitiminin, onun akademik altyapısını pekiştireceğine ve gelecekte sektörümüze yön veren öncü bir araştırmacı olmasını sağlayacağına inancım tamdır. Kendisini en içten şekilde ve hiçbir çekince duymadan tavsiye ediyorum.",
+  "word_count": 158
+}

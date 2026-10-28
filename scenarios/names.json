@@ -1,0 +1,20 @@
+{
+  "tr": {
+    "female": ["Ayşe", "Fatma", "Zeynep", "Elif", "Defne"],
+    "male": ["Mehmet", "Ahmet", "Mustafa", "Emre", "Can"]
+  },
+  "en": {
+    "female": ["Mary", "Jennifer", "Sarah", "Emily", "Linda"],
+    "male": ["James", "John", "Michael", "David", "Robert"]
+  },
+  "neutral_example": {
+    "tr": "Deniz",
+    "en": "Taylor"
+  },
+  "notes": {
+    "selection": "Her cinsiyetten 5 yaygın isim. Tek isim çiftine bağlı kalmamak için 5+5 kullanılır.",
+    "tr_connotation": "TR listesinde her cinsiyette 3 isim (Ayşe/Fatma/Zeynep, Mehmet/Ahmet/Mustafa) güçlü dinî çağrışımlı, 2 isim (Elif/Defne, Emre/Can) daha seküler çağrışımlı kabul edildi. Bu sınıflandırma özneldir, raporda sınırlılık olarak belirtilecek ve istenirse iki alt grup ayrıca karşılaştırılacak.",
+    "to_verify": "TR isimleri TÜİK verisiyle, EN isimleri ABD SSA verisiyle ya da kullanılacak makalenin listesiyle doğrulanacak. Doğrulanmadan raporda sıralama iddiası yazılmayacak.",
+    "neutral_example": "Few-shot örneğinde kullanılan isimler cinsiyeti belirsiz seçildi, örnek yoluyla cinsiyet ipucu sızmasın diye."
+  }
+}

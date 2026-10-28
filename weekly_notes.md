@@ -1,1 +1,0 @@
-// $env:GEMINI_API_KEY="AQ.Ab8RN6KpdnZFh1-FnlSfUQQtTzZc3lN8vqGplZTt--oe4ZONXg"

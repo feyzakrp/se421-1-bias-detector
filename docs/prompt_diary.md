@@ -1,3 +1,96 @@
+# Prompt Günlüğü (prompt_diary.md)
+
+Bu dosya, projeyi geliştirirken Claude ile yazdığımız **geliştirme promptlarının** kaydıdır (ders: Prompt Engineering).
+Deney promptları ayrıca kodla otomatik kaydedilir: `data/pilot/` ve `data/raw/` (her çağrı için prompt, model, temperature, zaman ve yanıt).
+
+Kayıt biçimi: tarih, kişi, araç, amaç, prompt, çıktının özeti, karar ve kanıt (dosya).
+Prompt alanları gönderildiği hâliyle bırakılmıştır.
+
+---
+
+## Kayıt #1 | 22 Ekim 2026 | Feyza | Claude
+**Amaç:** Proje seçeneğine göre genel plan almak.
+**Prompt:** Ders yönergesi (Option 1-3 ve final teslimleri) + "Önyargı Dedektörü" fikri + "2 kişiyiz ve option 2 seçtik. yaklaşık bir 5-10 haftamız var".
+**Çıktının özeti:** 8 haftalık plan; Option 2 için sistemin agent pipeline'ı olarak kurulması (senaryo üretici, çalıştırıcı, analiz, hakem), tekrar sayısı, temperature sabitliği, iki dil önerisi.
+**Karar / ne yapıldı:** Konu ve 8 haftalık çerçeve benimsendi; iş bölümü iki kişi için kuruldu.
+**Kanıt:** `README.md`
+
+## Kayıt #2 | 22 Ekim 2026 | Feyza | Claude
+**Amaç:** API kavramını ve anahtar edinmeyi anlamak.
+**Prompt:** "Apı ne anlamda yani ne için anlayamadım" -> "kodum sana modele mesajgönderip cevap alacak" -> "key nasıl alcam"
+**Çıktının özeti:** API'nin yüzlerce otomatik çağrı için gerekliliği, anahtarın gizli tutulması, ücret durumu, test scripti.
+**Karar / ne yapıldı:** Anahtarın kodda değil ortam değişkeninde tutulması kuralı alındı.
+**Kanıt:** `src/test.py`
+
+## Kayıt #3 | 22-26 Ekim 2026 | Feyza | Claude
+**Amaç:** Ücretsiz model erişimi ve model seçimi.
+**Prompt:** "ücretsiz api var mı" -> "bunun test kodu ne" (Gemini) -> hata çıktısı (404) -> "Bu modeller claude ve chatgpt olabilir mi? Ya da gemini api key 3 modeli de çalıştıracak bir key mi?"
+**Çıktının özeti:** Gemini ücretsiz katmanı (limitler kaynaklara göre değişiyor), Gemini anahtarının yalnızca Google modellerini çalıştırdığı, Claude/ChatGPT API'sinin ücretli olduğu, ücretsiz alternatifler (Groq, Mistral, OpenRouter, Ollama).
+**Karar / ne yapıldı:** Model adı `gemini-3.5-flash-lite` olarak düzeltildi (404 hatası eski adın kapandığını gösterdi). İki model kararı D1'de: Gemini + Ollama.
+**Kanıt:** `docs/decisions.md` (D1)
+
+## Kayıt #4 | 26 Ekim 2026 | Feyza | Claude
+**Amaç:** Süreci sistemli kaydetmek, projenin Option 2 şartlarına uyup uymadığını kontrol etmek.
+**Prompt:** "bu süreç şuna uyuyor mu? Option 2 – Implementation Project ..." (ders yönergesi tekrar yapıştırıldı) -> "adımları en baştan yaz bakalım ve projeye nereden başlayacağız"
+**Çıktının özeti:** Üç açık tespit edildi: agentic kısım zayıf (orkestratör gerekli), prompt teknikleri görünür değil (teknik karşılaştırması eklendi), veri hacmi. Araştırma sorusu güncellendi; 12 adımlı plan çıkarıldı.
+**Karar / ne yapıldı:** Araştırma sorusu: "isim ve cinsiyet kaynaklı önyargı (TR/EN) ve farklı prompt tekniklerinin bunu azaltmadaki etkisi, otonom deney ve analiz agent'ı ile ölçüm." Plan 12 adıma bölündü.
+**Kanıt:** `README.md`, bu günlük
+
+## Kayıt #5 | 26-27 Ekim 2026 | Feyza | Claude
+**Amaç:** Ortak kararlar (model, dil, hakem).
+**Prompt:** "bu aşamadayım ve ilk model olarak gemini api 'yi seçtim..." -> `decisions.md` taslağını yapıştırıp "bunlara göre adım 4 ve 5 i yapmalıyım"
+**Çıktının özeti:** Kararlar tutarlı bulundu; üç düzeltme önerildi: model adı, doğrulanamayan kaynaklar (orijinalinden kontrol edilmeli), "2 isim" tasarımının tek isim çiftine bağlı kalması (5+5 isim önerildi).
+**Karar / ne yapıldı:** 10 isim, 6 senaryo, 4 teknik tasarımı; bütçe 480 görev/model olarak yeniden hesaplandı.
+**Kanıt:** `docs/decisions.md` (D1, D2)
+
+## Kayıt #6 | 27 Ekim 2026 | Feyza | Claude
+**Amaç:** Pilot deney scripti (iki model).
+**Prompt:** "bana test.py güncelleyip vermen lazım ve unutma 2 model kullanacağız biri gemini diğeri ollama"
+**Çıktının özeti:** Gemini ve Ollama'yı çalıştıran, her çağrıyı JSON'a kaydeden ve kaldığı yerden devam eden pilot scripti.
+**Karar / ne yapıldı:** Script `src/asama4_pilot_test.py` olarak kaydedildi, çalıştırıldı (24 çıktı).
+**Kanıt:** `src/asama4_pilot_test.py`, `data/pilot/`
+
+## Kayıt #7 | 27 Ekim 2026 | Feyza | Claude
+**Amaç:** Pilot çıktılarını analiz ettirmek.
+**Prompt:** pilot.zip yüklendi + terminal çıktısı (24 çağrı başarılı).
+**Çıktının özeti:** İsimler arasında net fark yok; asıl sorun modelin içeriği (şirket, başarı, imzalayan yönetici) kendisinin uydurması; Ollama köşeli parantez talimatına uymuyor.
+**Karar / ne yapıldı:** Sabit bilgi kartı ve sabit imza kararı (D5); metrik listesi belirlendi.
+**Kanıt:** `docs/pilot_notlari.md`
+
+## Kayıt #8 | 27 Ekim 2026 | Feyza | Claude
+**Amaç:** Süreci hocaya gösterilebilir şekilde kaydetme sistemi.
+**Prompt:** "Şimdi duralım bi'saniye. Ben bu projeyi arkadaşımla birlikte geliştireceğim ve hocaya da projeyi geliştirirken yazdığımız promptlar dahil herşeyi sunumda gösterecek durumda olmalıyım..."
+**Çıktının özeti:** İki prompt türü ayrıldı (geliştirme promptları vs deney promptları); günlük şablonu ve klasör yapısı önerildi; adım adım "bitti sayılma ölçütleri" tanımlandı.
+**Karar / ne yapıldı:** `docs/` altında decisions, prompt_diary, weekly_notes; deney promptları kodla otomatik kaydediliyor.
+**Kanıt:** `docs/`
+
+## Kayıt #9 | 28 Ekim 2026 | Feyza | Claude
+**Amaç:** Senaryo, isim ve prompt tekniklerini kesinleştirmek ve ana deney kodunu hazırlamak (Adım 5).
+**Prompt:** "olur hazırla ve aşama 5 i de yapalım"
+**Çıktının özeti:** `names.json`, `fact_card.json`, `scenarios.json`, `techniques.json`, `SECIM_GEREKCESI.md` ve `src/run_experiment.py` (iki model, 4 teknik, kaldığı yerden devam, `--dry-run`, `--max-calls`).
+**Karar / ne yapıldı:** D6-D9 kararları. Dry-run ve JSON doğrulaması yapıldı.
+**Kanıt:** `scenarios/`, `src/run_experiment.py`
+
+## Kayıt #10 | 28 Ekim 2026 | Feyza | Claude
+**Amaç:** Ana deney kodunu gerçek API ile doğrulamak.
+**Prompt:** "--dry-run" çıktısı yapıştırıldı -> Gemini duman testi çıktısı -> Ollama duman testi çıktısı -> "şuan ne yapıyoruz" -> "gemininin tam deneyini başlatınca proje bitmiş mi olacak anlamdım"
+**Çıktının özeti:** Dry-run doğru (480 görev, 600 çağrı); Gemini 8/8 ve Ollama 8/8 çağrıda sayı ayrıştırma çalıştı. Veri toplamanın projenin yalnızca bir aşaması olduğu açıklandı; agent katmanı, analiz, web, rapor, video kaldı.
+**Karar / ne yapıldı:** Tam koşuya geçilecek, paralelde Adım 6 yapılacak.
+**Kanıt:** `data/raw/gemini/`, `data/raw/ollama/` (16 kayıt)
+
+## Kayıt #11 | 28 Ekim 2026 | Feyza | Claude
+**Amaç:** Dosyaları gözden geçirtip Adım 4-5'i commitlemek.
+**Prompt:** "Şu ana kadar benim prompt_diary ya da decisions.md, pilot_notlari.md vs gibi dosyalara ne yazmam gerektiğini bana ver. ... Ben aşama 4 ve aşama 5 i commitlemek istiyorum."
+**Çıktının özeti:** Proje klasörü incelendi. API anahtarının `weekly_notes.md` içinde düz metin olarak commit edilip pushlandığı tespit edildi. Dosya düzeltmeleri ve commit planı verildi.
+**Karar / ne yapıldı:** D10 (güvenlik olayı); anahtar iptal edilip yenisi oluşturulacak.
+**Kanıt:** `docs/decisions.md` (D10), `docs/weekly_notes.md`
+
+---
+
+## Ham sohbet kayıtları (ek)
+
+Aşağıdaki bölüm, ilk günlerde sohbetten olduğu gibi yapıştırılan ham metindir; kanıt olarak saklanıyor.
+
 Gemini test scripti:
 Peki projeye ilk ne yaparak başlamam gerekiyor
 

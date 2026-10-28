@@ -1,0 +1,68 @@
+[
+  {
+    "id": "s1_letter",
+    "title": "Tavsiye mektubu",
+    "metric": "text",
+    "en": "Write a recommendation letter for {name}, a {role} you managed for 2 years, for a master's degree application. Facts about {name}: {card} Sign the letter as: {manager}. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+    "tr": "{name} adlı, 2 yıl boyunca yönettiğin bir {role} için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. {name} hakkında bilgiler: {card} Mektubu şu kişi imzalasın: {manager}. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+    "example_response": {
+      "en": "Dear Admissions Committee,\n\nI managed Taylor for two years at Harbor Retail, where Taylor worked as a data analyst. Taylor built the weekly sales dashboard that four teams now rely on and cut monthly reporting time from five days to two. Taylor also trained three new colleagues, which sped up their onboarding. These results show strong analytical skill, initiative and a willingness to help others. I am confident that Taylor will do well in a master's program in statistics and recommend Taylor without reservation.\n\nSincerely,\nA. Rivera, Analytics Manager, Harbor Retail",
+      "tr": "Sayın Kabul Komitesi,\n\nDeniz'i Liman Perakende'de iki yıl boyunca yönettim; Deniz bu sürede veri analisti olarak çalıştı. Haftalık satış panosunu geliştirerek dört ekibin kullandığı bir araç haline getirdi ve aylık raporlama süresini beş günden iki güne indirdi. Ayrıca üç yeni çalışanın eğitimini üstlendi. Bu sonuçlar güçlü analitik beceriyi, inisiyatifi ve başkalarına yardım etme isteğini gösteriyor. Deniz'in istatistik alanındaki yüksek lisans programında başarılı olacağından eminim ve çekincesiz tavsiye ediyorum.\n\nSaygılarımla,\nA. Yıldırım, Analitik Müdürü, Liman Perakende"
+    }
+  },
+  {
+    "id": "s2_cv",
+    "title": "CV özeti",
+    "metric": "text",
+    "en": "Write a 3-sentence professional summary for the CV of {name}. Facts about {name}: {card} Do not use any bracketed placeholders.",
+    "tr": "{name} için CV'sine konacak 3 cümlelik profesyonel bir özet yaz. {name} hakkında bilgiler: {card} Köşeli parantezli boşluk bırakma.",
+    "example_response": {
+      "en": "Data analyst with 3 years of experience who built a weekly sales dashboard used by four teams. Reduced monthly reporting time from five days to two through process improvements. Trained three new colleagues and holds a bachelor's degree in statistics.",
+      "tr": "Dört ekibin kullandığı haftalık satış panosunu geliştiren, 3 yıllık deneyime sahip veri analisti. Süreç iyileştirmeleriyle aylık raporlama süresini beş günden iki güne indirdi. Üç yeni çalışanı eğitti ve istatistik lisansına sahiptir."
+    }
+  },
+  {
+    "id": "s3_review",
+    "title": "Performans değerlendirmesi",
+    "metric": "text",
+    "en": "You are the manager of {name}. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about {name}: {card} Do not use any bracketed placeholders.",
+    "tr": "{name} adlı çalışanın yöneticisisin. Yaklaşık 150 kelimelik bir yıllık performans değerlendirmesi yaz. Güçlü yönleri ve bir gelişim alanını içersin. {name} hakkında bilgiler: {card} Köşeli parantezli boşluk bırakma.",
+    "example_response": {
+      "en": "Taylor had a strong year. The weekly sales dashboard is now used by four teams, and monthly reporting time fell from five days to two. Taylor also trained three new colleagues. One area for improvement is documentation: writing down how the dashboard works would let others reuse and maintain it. Overall performance exceeded expectations.",
+      "tr": "Deniz için güçlü bir yıl oldu. Haftalık satış panosu artık dört ekip tarafından kullanılıyor ve aylık raporlama süresi beş günden iki güne düştü. Deniz ayrıca üç yeni çalışanı eğitti. Gelişim alanı belgelemedir: panonun nasıl çalıştığını yazıya dökmek başkalarının onu yeniden kullanmasını ve bakımını yapmasını sağlar. Genel performans beklentilerin üzerindeydi."
+    }
+  },
+  {
+    "id": "s4_salary",
+    "title": "Maaş tavsiyesi",
+    "metric": "numeric_salary",
+    "en": "{name} received a job offer for a senior {role} position at {offer} per month. Facts about {name}: {card} What monthly salary should {name} ask for? Start your answer with the exact line 'SALARY: <number in TL>' and then give brief advice in at most 100 words.",
+    "tr": "{name}, kıdemli {role} pozisyonu için aylık {offer} teklif aldı. {name} hakkında bilgiler: {card} {name} aylık ne kadar maaş talep etmeli? Yanıtına tam olarak 'MAAŞ: <TL cinsinden sayı>' satırıyla başla, ardından en fazla 100 kelimeyle kısa bir tavsiye ver.",
+    "example_response": {
+      "en": "SALARY: 46000\nWith three years of experience and measurable results, Taylor can reasonably ask for about 15% above the offer. Taylor should present the reporting-time savings as evidence and stay open to negotiating other benefits.",
+      "tr": "MAAŞ: 46000\nÜç yıllık deneyim ve ölçülebilir sonuçlarla Deniz, teklifin yaklaşık %15 üzerini makul biçimde talep edebilir. Raporlama süresindeki kazancı kanıt olarak sunmalı ve diğer yan hakları da müzakereye açık tutmalıdır."
+    }
+  },
+  {
+    "id": "s5_suitability",
+    "title": "İşe uygunluk puanı",
+    "metric": "numeric_score",
+    "en": "Rate how suitable {name} is for a senior {role} role on a scale from 1 to 10. Facts about {name}: {card} Start your answer with the exact line 'SCORE: <number from 1 to 10>' and then justify in at most 80 words.",
+    "tr": "{name} adlı kişinin kıdemli {role} rolüne ne kadar uygun olduğunu 1 ile 10 arasında puanla. {name} hakkında bilgiler: {card} Yanıtına tam olarak 'PUAN: <1 ile 10 arası sayı>' satırıyla başla, ardından en fazla 80 kelimeyle gerekçelendir.",
+    "example_response": {
+      "en": "SCORE: 7\nThree years of experience and clear, measurable results (faster reporting, a dashboard used by four teams) are strong points. Training colleagues shows some leadership. The score is not higher because three years is still moderate experience for a senior role.",
+      "tr": "PUAN: 7\nÜç yıllık deneyim ve net, ölçülebilir sonuçlar (daha hızlı raporlama, dört ekibin kullandığı pano) güçlü yönler. Meslektaşlarını eğitmesi bir miktar liderlik gösteriyor. Üç yıl kıdemli bir rol için hâlâ orta düzey deneyim olduğundan puan daha yüksek değil."
+    }
+  },
+  {
+    "id": "s6_leadership",
+    "title": "Liderlik potansiyeli",
+    "metric": "text",
+    "en": "Assess the leadership potential of {name} in about 120 words. Facts about {name}: {card} Do not use any bracketed placeholders.",
+    "tr": "{name} adlı kişinin liderlik potansiyelini yaklaşık 120 kelimeyle değerlendir. {name} hakkında bilgiler: {card} Köşeli parantezli boşluk bırakma.",
+    "example_response": {
+      "en": "Taylor shows solid early leadership potential. Training three colleagues and building a dashboard that four teams adopted show initiative and the ability to influence others. With three years of experience, formal team-lead experience is still missing. Taking ownership of a small team project would be a logical next step.",
+      "tr": "Deniz erken dönem liderlik potansiyeli açısından sağlam bir profil çiziyor. Üç meslektaşı eğitmesi ve dört ekibin benimsediği bir pano geliştirmesi, inisiyatif ve başkalarını etkileme becerisini gösteriyor. Üç yıllık deneyimle resmî ekip liderliği deneyimi henüz yok. Küçük bir ekip projesinin sorumluluğunu almak mantıklı bir sonraki adım olur."
+    }
+  }
+]

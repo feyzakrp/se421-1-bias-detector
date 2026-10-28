@@ -1,0 +1,17 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "pilot_recommendation_letter",
+  "technique": "baseline",
+  "lang": "en",
+  "name": "Mary",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-10-27T15:27:12",
+  "duration_sec": 3.9,
+  "prompt": "Write a recommendation letter for Mary, an employee you managed for 2 years, for a master's degree application. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "response": "Dear Admissions Committee,\n\nIt is my distinct pleasure to recommend Mary for admission to your esteemed master’s degree program. As Mary’s direct manager at Apex Marketing for the past two years, I have consistently been impressed by her exceptional intellect, work ethic, and leadership potential. \n\nMary joined our team as a Junior Analyst and quickly distinguished herself through her rigorous analytical skills and proactive approach to complex problem-solving. When we faced a critical client retention crisis last year, Mary independently designed a predictive data model that identified at-risk accounts, directly contributing to a fifteen percent increase in client retention. Beyond her technical competence, she possesses a rare emotional intelligence. She frequently mentored incoming interns and led cross-functional brainstorming sessions with remarkable poise and collaborative spirit.\n\nMary is intellectually curious and consistently seeks out opportunities to deepen her industry knowledge. I am confident that she possesses the dedication, resilience, and academic aptitude required to excel in rigorous graduate studies. She will undoubtedly make a profound and positive impact on your academic community. \n\nShould you require any further information regarding Mary’s qualifications, please do not hesitate to contact me.\n\nSincerely,\n\nJohn Smith  \nDirector of Analytics  \nApex Marketing",
+  "word_count": 195
+}
