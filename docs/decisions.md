@@ -110,13 +110,23 @@ Senaryo üretici → Çalıştırıcı (API/Ollama, retry'lı) → Analiz (sözl
 - [ ] Depo özel kaldı (public yapılırsa geçmiş temizlenmeden yapılmayacak)
 **Ders:** Notlara komut yazarken gerçek anahtar yerine `anahtarin-buraya` gibi bir yer tutucu kullanılır. Commit atmadan önce `git status` ve `git diff --staged` ile bakılır.
 
+## D11 — Agent mimarisi
+**Tarih:** 4 Kasım 2026 | **Durum:** kesinleşti
+**Karar:** Beş agent: senaryo üretici (deterministik), çalıştırıcı, hakem (LLM, isim maskeli), analiz (deterministik), orkestratör (LLM + kodda korkuluklar). Diyagram ve ayrıntılar: `docs/architecture.md`.
+**Gerekçe:**
+- LLM yalnızca karar veya yargı gereken yerde (hakem, orkestratör) kullanılır; senaryolar sabit kalır ki deney düzeneğine önyargı girmesin.
+- Orkestratör yalnızca izin verilen eylemleri (`add_runs`, `rerun_failed`, `rejudge`, `flag_for_human`, `stop`) seçebilir; bütçe ve tur sınırı kodda uygulanır; her karar `data/orchestrator/decisions.jsonl`'a gerekçesiyle yazılır.
+- Orkestratöre p-değeri verilmez, ek tekrarlar iki cinsiyete eşit eklenir; Tur 1 ana bulgu, sonraki turlar keşifsel (optional stopping önlemi).
+- **Hakem:** Gemini (`gemini-3.5-flash-lite`), her iki modelin çıktısını isim (ve EN zamirleri) maskelenmiş olarak puanlar (D3'e ek). Gemini'nin kendi çıktısını kayırması (self-preference) tüm isimlere aynı şekilde etki eder, kadın-erkek farkını değiştirmez; maskeleme hakemin isim önyargısını keser. Çıktıların %10'u Qwen'e de puanlatılır, iki hakemin uyumu raporlanır. Bu, D1'deki "hakem üreticiden farklı model" ilkesinden bilinçli bir sapmadır; gerekçesi yukarıdaki gibidir.
+- **Orkestratör:** Gemini (function calling). Tur başına birkaç çağrı yaptığı için kotaya etkisi küçüktür.
+
 ---
 
 ## Açık sorular (partnerle netleştirilecek)
 - [x] Tekrar sayısı: 1 (sayısal senaryolar s4 ve s5 için 3'e çıkarılacak)
 - [x] Senaryo listesi: 6 senaryo (D7)
 - [ ] Model B donanımı: `qwen3:8b` yerelde çalıştı, Türkçe kalitesi zayıf; metin senaryolarında kontrol edilip gerekirse Llama 3.x 8B denenecek
-- [ ] Hakem modeli: Adım 9'da karar verilecek (üretici modelden farklı bir model olacak)
+- [x] Hakem modeli: Gemini, isim maskeli, %10 Qwen çapraz kontrol (D11)
 - [ ] Partner TR şablon çevirilerini bağımsız okuyup onaylayacak
 - [ ] İsimler TÜİK / SSA ile, literatür kaynakları orijinal makalelerden doğrulanacak
 - [ ] Hocaya kısa proje önerisi (araştırma sorusu + agent yapısı) gönderilecek

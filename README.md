@@ -51,6 +51,7 @@ Her çağrı `data/raw/<model>/` altına ayrı bir JSON olarak kaydedilir.
 | 3 Literatür taraması | Taslak (kaynaklar doğrulanacak) |
 | 4 Pilot deney | Tamamlandı |
 | 5 Senaryo, isim, teknik tasarımı | Tamamlandı (partner çeviri onayı bekliyor) |
+| 6 Agent mimarisi | Tamamlandı (`docs/architecture.md`, D11) |
 | 7 Çalıştırıcı agent | Hazır, duman testi geçti |
 | 8 Tam deney | Başlıyor |
-| 6 Agent mimarisi, 9 Analiz ve hakem, 10 Web arayüzü, 11 Rapor, 12 Video | Sırada |
+| 9 Analiz ve hakem, 10 Web arayüzü, 11 Rapor, 12 Video | Sırada |

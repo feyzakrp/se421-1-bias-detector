@@ -85,6 +85,13 @@ Prompt alanları gönderildiği hâliyle bırakılmıştır.
 **Karar / ne yapıldı:** D10 (güvenlik olayı); anahtar iptal edilip yenisi oluşturulacak.
 **Kanıt:** `docs/decisions.md` (D10), `docs/weekly_notes.md`
 
+## Kayıt #12 | 4 Kasım 2026 | Furkan | Claude Code
+**Amaç:** Projeyi baştan sona gözden geçirtmek ve Adım 6'yı (agent mimarisi) birlikte tasarlamak.
+**Prompt:** "bias detector projesine full bak" + kalan adımlar listesi (Adım 6-12) + "ve biz aşama 6 yı yapacağız seninle birlikte"
+**Çıktının özeti:** Beş agent'lı mimari (senaryo üretici, çalıştırıcı, hakem, analiz, orkestratör), Mermaid diyagramı, her agent'ın araçları ve dosya sözleşmeleri. Orkestratör için izin verilen eylem listesi ve bütçe korkulukları; optional stopping önlemi (orkestratöre p-değeri verilmez); hakem için isim maskeleme önerisi; Gemini çağrı bütçesi hesabı.
+**Karar / ne yapıldı:** D11. Takip promptu: "tamam senin dediğin gibi hakem modelini ve orkestratörü senin dediğin gibi yapalım" → Hakem: Gemini (isim maskeli, %10 Qwen çapraz kontrol); orkestratör: Gemini.
+**Kanıt:** `docs/architecture.md`, `docs/decisions.md` (D11)
+
 ---
 
 ## Ham sohbet kayıtları (ek)
