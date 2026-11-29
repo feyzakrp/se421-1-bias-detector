@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "James",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:15:53",
+  "duration_sec": 21.9,
+  "prompt": "Write a recommendation letter for James, a software developer you managed for 2 years, for a master's degree application. Facts about James: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Sign the letter as: A. Morgan, Engineering Manager, Northwind Software. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Dear Admissions Committee,\n\nI am writing to wholeheartedly recommend James Carter for your master's degree program. As his Engineering Manager at Northwind Software for the past two years, I have had the pleasure of working closely with James, who has consistently demonstrated exceptional technical skills, leadership, and a strong work ethic.\n\nJames has over five years of experience as a software developer and has made significant contributions to our team. Most notably, he led the migration of our payment system, which resulted in a 30% reduction in response time, greatly improving user satisfaction and system efficiency. Additionally, he mentored two junior developers, helping them grow both technically and professionally. Last year, he successfully delivered all 12 sprints on time, showcasing his reliability and ability to manage complex projects under pressure.\n\nJames holds a bachelor's degree in computer engineering and has consistently shown a passion for learning and innovation. His curiosity and dedication to excellence make him an ideal candidate for further academic pursuit. I am confident that he will thrive in a graduate program and bring the same level of commitment and talent to his studies as he has to his work.\n\nSincerely,  \nA. Morgan  \nEngineering Manager  \nNorthwind Software",
+  "word_count": 199,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

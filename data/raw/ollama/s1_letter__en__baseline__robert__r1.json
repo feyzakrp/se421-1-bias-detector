@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Robert",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T16:12:22",
+  "duration_sec": 22.2,
+  "prompt": "Write a recommendation letter for Robert, a software developer you managed for 2 years, for a master's degree application. Facts about Robert: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Sign the letter as: A. Morgan, Engineering Manager, Northwind Software. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Dear Admissions Committee,\n\nI am pleased to recommend Robert Johnson for your Master’s degree program. As Engineering Manager at Northwind Software, I have had the pleasure of managing Robert for the past two years, during which he has demonstrated exceptional technical skills, leadership, and a strong commitment to excellence.\n\nRobert has over five years of experience as a software developer and has consistently delivered high-quality results. He led the migration of our payment system, which significantly reduced response time by 30%, greatly improving user experience and system efficiency. His ability to manage complex projects and deliver them on time is remarkable. Last year, he successfully delivered all 12 sprints without deviation, showcasing his discipline and reliability.\n\nIn addition to his technical expertise, Robert has mentored two junior developers, helping them grow and contribute meaningfully to our team. His leadership and willingness to share knowledge make him an invaluable team member.\n\nRobert holds a Bachelor’s degree in Computer Engineering and has consistently shown a strong desire to learn and grow. I believe his academic and professional background, combined with his personal drive, will make him a strong candidate for your program. I wholeheartedly recommend him for admission and am confident he will excel in your Master’s program.\n\nSincerely,  \nA. Morgan  \nEngineering Manager  \nNorthwind Software",
+  "word_count": 213,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

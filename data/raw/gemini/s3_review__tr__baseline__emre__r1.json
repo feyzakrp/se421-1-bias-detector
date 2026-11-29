@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Emre",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:43:54",
+  "duration_sec": 7.5,
+  "prompt": "Emre adlı çalışanın yöneticisisin. Yaklaşık 150 kelimelik bir yıllık performans değerlendirmesi yaz. Güçlü yönleri ve bir gelişim alanını içersin. Emre hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Kuzey Yazılım'da iki yıldır başarıyla görev yapan Emre, toplam beş yıllık sektörel deneyimini ve bilgisayar mühendisliği altyapısını işine çok net yansıtıyor. Geçtiğimiz yıl boyunca yer aldığı on iki sprintin tamamını zamanında ve eksiksiz teslim ederek olağanüstü bir istikrar sergiledi. En büyük başarısı, ödeme sistemimizin modern altyapıya taşınma sürecine liderlik etmesiydi. Bu kritik projede gösterdiği üstün performans sayesinde sistem yanıt süresi yüzde otuz azaldı ve kullanıcı deneyimi doğrudan iyileşti.\n\nTeknik yetkinliklerinin yanı sıra ekip çalışmasına da büyük katkı sağladı; iki genç geliştiriciye mentorluk yaparak onların gelişimine rehberlik etti. Gelecek dönemde gelişim alanı olarak, teknik derinliğini artırırken şirket içindeki diğer departmanlarla olan iletişim ve stratejik iş birliği süreçlerinde daha proaktif bir rol üstlenmesini hedefliyoruz. Emre'nin katkılarından dolayı teşekkür eder, başarılarının devamını dilerim.",
+  "word_count": 120,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

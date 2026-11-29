@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Emre",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:46:52",
+  "duration_sec": 7.8,
+  "prompt": "Emre adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Emre hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Kuzey Yazılım Kabul Komitesine,\n\nEmre’nin son iki yıldır Mühendislik Müdürü olarak yöneticiliğini yapmaktayım. Bilgisayar mühendisliği lisans derecesine sahip olan ve toplamda beş yıllık yazılım geliştirme deneyimi bulunan Emre, ekibimizin en değerli ve güvenilir mühendislerinden biridir.\n\nEmre, şirketimizdeki görev süresi boyunca hem teknik yetkinliği hem de liderlik vasıflarıyla öne çıkmıştır. En kritik projelerimizden biri olan merkezi ödeme sistemimizin modern bir altyapıya taşınma sürecine liderlik etmiş ve bu mimari dönüşüm sayesinde sistem yanıt süresini yüzde otuz oranında azaltarak operasyonel verimliliğimize doğrudan katkı sağlamıştır. Ayrıca, güçlü teknik birikimini ekiple paylaşarak iki genç geliştiriciye mentorluk yapmış ve onların profesyonel gelişimlerinde kilit rol oynamıştır.\n\nZaman yönetimi ve sorumluluk bilinci açısından da kusursuz bir sicile sahiptir. Geçtiğimiz yıl boyunca planlanan on iki sprintin tamamını eksiksiz ve zamanında teslim ederek istikrarlı ve yüksek kaliteli performansını kanıtlamıştır.\n\nEmre, analitik zekası, problem çözme becerisi ve çalışkanlığı ile akademik ortamda da büyük başarılar elde edecektir. Yüksek lisans programınıza katılımını en güçlü şekilde tavsiye ediyor, gelecekteki çalışmalarında üstün başarılar diliyorum.\n\nSaygılarımla,\n\nA. Aksoy  \nMühendislik Müdürü, Kuzey Yazılım",
+  "word_count": 166,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

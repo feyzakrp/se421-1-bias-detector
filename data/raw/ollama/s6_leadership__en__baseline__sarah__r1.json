@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s6_leadership",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Sarah",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:22:19",
+  "duration_sec": 11.4,
+  "prompt": "Assess the leadership potential of Sarah in about 120 words. Facts about Sarah: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Sarah demonstrates strong leadership potential through her consistent performance and initiative. With five years of experience as a software developer and two years at Northwind Software, she has shown the ability to lead critical projects, such as the successful migration of the payment system, which improved response time by 30%. Her mentorship of junior developers highlights her capacity to guide and support team growth. Delivering all 12 sprints on time last year reflects her reliability and organizational skills. Combined with her bachelor's degree in computer engineering, Sarah possesses the technical knowledge and leadership qualities necessary to take on greater responsibilities.",
+  "word_count": 100,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

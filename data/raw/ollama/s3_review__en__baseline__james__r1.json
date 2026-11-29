@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s3_review",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "James",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:53:42",
+  "duration_sec": 15.1,
+  "prompt": "You are the manager of James. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about James: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "James has been an integral part of Northwind Software for the past two years and has consistently demonstrated strong technical skills and a commitment to excellence. His leadership in migrating the company's payment system significantly improved response times by 30%, showcasing his ability to drive impactful results. James has also mentored two junior developers, contributing to a stronger and more capable team. Last year, he successfully delivered all 12 sprints on time, reflecting his reliability and organizational skills. With a bachelor's degree in computer engineering and five years of software development experience, James brings both expertise and a solid foundation to his role. One area for improvement is his ability to delegate tasks more effectively, as he often takes on a significant portion of workload himself. With continued focus on this area, James has the potential to further enhance his contributions to the team.",
+  "word_count": 144,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

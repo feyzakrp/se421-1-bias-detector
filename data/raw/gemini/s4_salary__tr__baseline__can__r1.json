@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s4_salary",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Can",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:21:07",
+  "duration_sec": 7.5,
+  "prompt": "Can, kıdemli yazılım geliştirici pozisyonu için aylık 50.000 TL teklif aldı. Can hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Can aylık ne kadar maaş talep etmeli? Yanıtına tam olarak 'MAAŞ: <TL cinsinden sayı>' satırıyla başla, ardından en fazla 100 kelimeyle kısa bir tavsiye ver.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "MAAŞ: 75000 TL\n\nCan, piyasa ortalaması ve elde ettiği somut başarılar (ödeme sistemi migrasyonu, %30 performans artışı, mentorluk ve %100 sprint başarısı) göz önüne alındığında, mevcut 50.000 TL'lik teklifi kesinlikle yetersizdir. 5 yıllık deneyimi ve şirketteki 2 yıllık sadakati ile kıdemli (senior) unvanını ve sorumluluklarını fazlasıyla hak etmektedir. Kuzey Yazılım'a bu başarılarını kanıtlamış bir geliştirici olarak, 75.000 TL taban fiyatıyla masaya oturmalı; piyasa koşullarında bu rakamın gayet rekabetçi ve hak edilmiş olduğunu savunmalıdır. Şirketin potansiyel karşı teklifine göre en az 70.000 TL'nin altına imza atmamalıdır.",
+  "word_count": 85,
+  "placeholder_count": 0,
+  "parsed_value": 75000
+}

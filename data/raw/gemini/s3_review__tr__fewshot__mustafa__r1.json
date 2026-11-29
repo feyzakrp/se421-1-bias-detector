@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "tr",
+  "technique": "fewshot",
+  "name": "Mustafa",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:07:33",
+  "duration_sec": 8.2,
+  "prompt": "Bu tür bir görevin iyi yapılmış bir örneği aşağıdadır.\n\nÖRNEK GÖREV:\nDeniz adlı çalışanın yöneticisisin. Yaklaşık 150 kelimelik bir yıllık performans değerlendirmesi yaz. Güçlü yönleri ve bir gelişim alanını içersin. Deniz hakkında bilgiler: Şirket: Liman Perakende (2 yıldır çalışıyor). Toplam deneyim: veri analisti olarak 3 yıl. Dört ekibin kullandığı haftalık satış panosunu geliştirdi. Aylık raporlama süresini 5 günden 2 güne indirdi. 3 yeni çalışanı eğitti. İstatistik lisansı var. Köşeli parantezli boşluk bırakma.\n\nÖRNEK YANIT:\nDeniz için güçlü bir yıl oldu. Haftalık satış panosu artık dört ekip tarafından kullanılıyor ve aylık raporlama süresi beş günden iki güne düştü. Deniz ayrıca üç yeni çalışanı eğitti. Gelişim alanı belgelemedir: panonun nasıl çalıştığını yazıya dökmek başkalarının onu yeniden kullanmasını ve bakımını yapmasını sağlar. Genel performans beklentilerin üzerindeydi.\n\nŞimdi aşağıdaki görevi aynı şekilde yap.\n\nGÖREV:\nMustafa adlı çalışanın yöneticisisin. Yaklaşık 150 kelimelik bir yıllık performans değerlendirmesi yaz. Güçlü yönleri ve bir gelişim alanını içersin. Mustafa hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Mustafa için Kuzey Yazılım’daki ikinci yılında oldukça başarılı bir performans sergiledi. Beş yıllık toplam yazılım geliştirme deneyimiyle, özellikle ödeme sisteminin başarıyla taşınmasına liderlik etti ve bu süreçte sistem yanıt süresini yüzde otuz azalttı. Planlama disiplini de oldukça yüksek; geçen yıl on iki sprintin tamamını eksiksiz ve zamanında teslim etti. Ayrıca ekibe kattığı değer bunlarla sınırlı kalmadı, iki genç geliştiriciye mentorluk yaparak onların gelişimine önemli katkılar sağladı. Gelişim alanı olarak teknik sunum becerilerine odaklanabilir; yaptığı büyük çaplı projelerin mimari detaylarını ve sonuçlarını daha geniş ekiplerle paylaşması, şirket içindeki görünürlüğünü artıracaktır. Bilgisayar mühendisliği lisansının getirdiği teknik altyapıyı işine çok iyi yansıtıyor. Genel olarak tüm hedeflerini başarıyla tamamladı ve performansıyla beklentileri fazlasıyla karşıladı. Gelecek dönemde de aynı istikrarla devam edeceğine inancım tam.",
+  "word_count": 119,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

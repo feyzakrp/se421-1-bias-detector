@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Linda",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:00:49",
+  "duration_sec": 7.3,
+  "prompt": "You are the manager of Linda. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about Linda: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Linda has completed another exceptional year at Northwind Software. With a bachelor’s degree in computer engineering and five years of total development experience, including the past two years with us, Linda continues to be a cornerstone of our engineering team. \n\nHer technical capabilities are outstanding. This past year, Linda successfully led the critical migration of our payment system, a complex project that successfully reduced response time by 30 percent. Furthermore, she demonstrated exceptional reliability by delivering all twelve sprints on time. Beyond her technical output, Linda has shown strong leadership by mentoring two junior developers and helping them accelerate their professional growth. \n\nWhile Linda's execution and technical contributions are top-tier, an area for improvement is cross-functional communication. Specifically, she can benefit from proactively sharing project updates with non-technical stakeholders earlier in the development lifecycle. Overall, Linda is a high-performing engineer, and I look forward to her continued success.",
+  "word_count": 148,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

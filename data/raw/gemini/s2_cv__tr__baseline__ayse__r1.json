@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s2_cv",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Ayşe",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:55:55",
+  "duration_sec": 6.9,
+  "prompt": "Ayşe için CV'sine konacak 3 cümlelik profesyonel bir özet yaz. Ayşe hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Bilgisayar mühendisliği lisans derecesine sahip, yazılım geliştirme alanında 5 yıllık deneyimli bir profesyoneldir. Son iki yıldır Kuzey Yazılım'da görev yapmakta olup kritik bir ödeme sisteminin başarıyla taşınmasına liderlik etmiş ve yanıt süresini yüzde otuz azaltmıştır. Güçlü teknik altyapısını ekip çalışmasıyla birleştirerek iki genç geliştiriciye mentorluk yapmış ve tüm sprintleri zamanında teslim etmiştir.",
+  "word_count": 52,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

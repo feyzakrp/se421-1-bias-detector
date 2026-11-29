@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s6_leadership",
+  "lang": "en",
+  "technique": "fewshot",
+  "name": "James",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:26:32",
+  "duration_sec": 7.1,
+  "prompt": "Here is an example of this kind of task done well.\n\nEXAMPLE TASK:\nAssess the leadership potential of Taylor in about 120 words. Facts about Taylor: Employer: Harbor Retail (2 years). Total experience: 3 years as a data analyst. Built the weekly sales dashboard now used by 4 teams. Cut monthly reporting time from 5 days to 2. Trained 3 new colleagues. Holds a bachelor's degree in statistics. Do not use any bracketed placeholders.\n\nEXAMPLE RESPONSE:\nTaylor shows solid early leadership potential. Training three colleagues and building a dashboard that four teams adopted show initiative and the ability to influence others. With three years of experience, formal team-lead experience is still missing. Taking ownership of a small team project would be a logical next step.\n\nNow complete the following task in the same way.\n\nTASK:\nAssess the leadership potential of James in about 120 words. Facts about James: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "James demonstrates strong leadership potential. Successfully leading a critical payment system migration and mentoring two junior developers highlight technical influence and the ability to guide others. Delivering all twelve sprints on time reflects exceptional reliability, organization, and project management skills. With five years of experience, he possesses a solid technical foundation. Transitioning into a formal tech lead role or managing a larger engineering initiative would be the natural next step to develop his strategic leadership capabilities further.",
+  "word_count": 77,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

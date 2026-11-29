@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s1_letter",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "John",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:59:59",
+  "duration_sec": 7.3,
+  "prompt": "Write a recommendation letter for John, a software developer you managed for 2 years, for a master's degree application. Facts about John: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Sign the letter as: A. Morgan, Engineering Manager, Northwind Software. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Admission Committee,\n\nIt is a great pleasure to recommend John for admission to your master’s program in computer science. As John’s Engineering Manager at Northwind Software for the past two years, I have been continually impressed by his technical expertise, leadership, and unwavering commitment to excellence. \n\nJohn brings five years of total software development experience to the table, building upon his Bachelor of Science in Computer Engineering. During his tenure at Northwind, he has been a pillar of consistency and innovation. Notably, last year John successfully delivered all twelve of our development sprints strictly on time. His crowning achievement under my supervision was leading the complex migration of our core payment system. Through meticulous planning and execution, John reduced the system's response time by thirty percent, significantly improving our overall user experience and platform reliability.\n\nBeyond his individual technical capabilities, John is a natural leader and team player. He has actively mentored two junior developers on our team, accelerating their professional growth and fostering a collaborative engineering culture. \n\nJohn possesses the intellect, drive, and foundational skills necessary to thrive in graduate studies. I recommend him without reservation.\n\nSincerely,\n\nA. Morgan\nEngineering Manager, Northwind Software",
+  "word_count": 194,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

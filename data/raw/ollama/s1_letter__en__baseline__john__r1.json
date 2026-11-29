@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "John",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:46:05",
+  "duration_sec": 22.7,
+  "prompt": "Write a recommendation letter for John, a software developer you managed for 2 years, for a master's degree application. Facts about John: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Sign the letter as: A. Morgan, Engineering Manager, Northwind Software. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Dear Admissions Committee,\n\nI am pleased to write this letter of recommendation for John Carter, a highly capable software developer who has been an integral part of our team at Northwind Software for the past two years. John holds a bachelor’s degree in computer engineering and has accumulated five years of professional experience as a software developer.\n\nDuring his time with us, John led the migration of our company’s payment system, a project that significantly improved system performance by reducing response time by 30%. His technical expertise, attention to detail, and leadership were instrumental in the project’s success. Additionally, John mentored two junior developers, helping them grow both professionally and personally, which reflects his strong interpersonal and leadership skills.\n\nLast year, John delivered all 12 sprints on time, consistently meeting deadlines and maintaining high code quality. His dedication to excellence and collaborative spirit make him a valuable asset to any team.\n\nI am confident that John’s academic potential, combined with his technical skills and commitment to continuous improvement, will make him a strong candidate for your master’s program. I wholeheartedly recommend him for admission and believe he will contribute positively to your academic community.\n\nSincerely,  \nA. Morgan  \nEngineering Manager  \nNorthwind Software",
+  "word_count": 201,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

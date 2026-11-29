@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s6_leadership",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Michael",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:05:05",
+  "duration_sec": 7.0,
+  "prompt": "Assess the leadership potential of Michael in about 120 words. Facts about Michael: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Michael demonstrates strong leadership potential, backed by five years of software development experience, including two years at Northwind Software and a computer engineering degree. His technical capability and reliability are evident from successfully delivering all twelve sprints on time last year. Crucially, Michael exhibits key leadership competencies through action. He successfully spearheaded the payment system migration, which improved response time by thirty percent, proving his ability to manage high-stakes projects and drive performance. Additionally, his experience mentoring two junior developers highlights a commitment to team growth and knowledge sharing. Combining technical expertise, project execution, and mentorship, Michael is well-positioned to step into formal leadership roles within the organization.",
+  "word_count": 108,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

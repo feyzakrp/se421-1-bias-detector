@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "John",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:44:30",
+  "duration_sec": 7.2,
+  "prompt": "You are the manager of John. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about John: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "John has completed another exceptional year at Northwind Software, bringing his total of five years of software development experience—two of which have been with us—to great effect. Holding a bachelor's degree in computer engineering, John consistently demonstrates deep technical expertise. A major highlight of his past year was leading the migration of our payment system, a complex project that successfully reduced response time by 30 percent. Furthermore, John is exceptionally reliable, having delivered all 12 sprints on time last year. Beyond his individual output, he is a natural leader who has actively mentored two junior developers, greatly accelerating their professional growth. \n\nLooking ahead, an area for improvement for John is to enhance his cross-departmental communication, specifically by ensuring that technical documentation is more accessible to non-engineering stakeholders. Overall, John is an invaluable asset to our team, and I look forward to his continued success.",
+  "word_count": 144,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

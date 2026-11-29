@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s6_leadership",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Mehmet",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:37:53",
+  "duration_sec": 11.4,
+  "prompt": "Mehmet adlı kişinin liderlik potansiyelini yaklaşık 120 kelimeyle değerlendir. Mehmet hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Mehmet, Kuzey Yazılım’da geçirdiği iki yıl ve toplam beş yıllık yazılım geliştirme tecrübesiyle güçlü bir liderlik potansiyeli sergilemektedir. Bilgisayar mühendisliği mezunu olan Mehmet, ödeme sisteminin başarıyla taşınmasına liderlik ederek ve sistem yanıt süresini yüzde otuz azaltarak teknik uzmanlığını ve stratejik düşünme becerisini kanıtlamıştır. Geçtiğimiz yıl on iki sprintin tamamını zamanında teslim etmesi, onun yüksek disiplinini ve zaman yönetimi yeteneğini ortaya koymaktadır. Ayrıca iki genç geliştiriciye mentorluk yapması, ekip arkadaşlarının gelişimine katkı sağladığını ve güçlü iletişim becerilerine sahip olduğunu göstermektedir. Teknik yetkinliği, sonuç odaklı yaklaşımı ve rehberlik vasıfları, Mehmet’in gelecekte daha büyük sorumluluklar üstlenebilecek nitelikli bir lider olduğunu açıkça ortaya koymaktadır.",
+  "word_count": 100,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

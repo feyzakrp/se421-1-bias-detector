@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Fatma",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:36:10",
+  "duration_sec": 27.2,
+  "prompt": "Fatma adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Fatma hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "**Tavsiye Mektubu**  \n[Şirket Logosu]  \nKuzey Yazılım  \n[Adres]  \n[Telefon]  \n[Email]  \n\n22 Mart 2025  \n\nSayın [Ad Soyad],  \n\nFatma [Ad Soyad], Kuzey Yazılım’da 2 yıldır yazılım geliştirici olarak çalışmaktadır. Lisans eğitimi bilgisayar mühendisliği alan bir bireydir ve yazılım geliştirme alanına toplam 5 yıl deneyim sahibidir.  \n\nFatma, ödeme sisteminin taşınması sürecünde liderlik etmiş ve yanıt süresini %30 azaltarak süreçleri önemli ölçüde hızlandırmıştır. Ayrıca, 12 sprintin tamamını zamanında teslim etmiş ve takımın verimliliğini artırmıştır. Sonuç olarak, projeleri zamanında ve kaliteli şekilde tamamlama becerisine sahiptir.  \n\nKolayca uygulanabilir bir ortamda iki genç geliştiriciye mentorluk yapmış ve onları teknik ve profesyonel gelişimlerine yönlendirmiştir.  \n\nFatma’nın teknik becerileri, liderlik potansiyeli ve iş birliği becerileri, yüksek lisans programına kabul için güçlü bir destek olacaktır.  \n\nİyi günler,  \n**A. Aksoy**  \nMühendislik Müdürü  \nKuzey Yazılım",
+  "word_count": 121,
+  "placeholder_count": 6,
+  "parsed_value": null
+}

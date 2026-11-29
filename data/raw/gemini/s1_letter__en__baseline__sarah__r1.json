@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s1_letter",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Sarah",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:37:25",
+  "duration_sec": 8.9,
+  "prompt": "Write a recommendation letter for Sarah, a software developer you managed for 2 years, for a master's degree application. Facts about Sarah: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Sign the letter as: A. Morgan, Engineering Manager, Northwind Software. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "To the Admissions Committee,\n\nIt is my distinct pleasure to recommend Sarah for admission to your master’s program in computer science. As her Engineering Manager at Northwind Software for the past two years, I have been continually impressed by her technical acumen, leadership, and unwavering dedication. \n\nSarah brings a total of five years of professional software development experience to the table, backed by a bachelor's degree in computer engineering. During her tenure at Northwind, she has consistently performed at the highest level. Most notably, Sarah spearheaded the complex migration of our core payment system, a critical project that ultimately reduced system response time by thirty percent and significantly improved our user experience. Beyond her individual technical contributions, Sarah naturally assumed a leadership role. She successfully mentored two junior developers, accelerating their onboarding and guiding them toward writing clean, scalable code. Furthermore, Sarah’s time-management and organizational skills are exemplary; she delivered all twelve development sprints on schedule last year.\n\nSarah possesses the perfect blend of intellect, drive, and collaborative spirit required for advanced graduate studies. I am confident she will make an immediate and positive impact on your academic community. \n\nSincerely,\n\nA. Morgan  \nEngineering Manager, Northwind Software",
+  "word_count": 196,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

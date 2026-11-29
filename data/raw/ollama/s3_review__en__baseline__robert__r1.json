@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s3_review",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Robert",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:22:06",
+  "duration_sec": 15.2,
+  "prompt": "You are the manager of Robert. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about Robert: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Robert has been a valuable asset to Northwind Software over the past two years, demonstrating strong technical skills and a commitment to excellence. His leadership in migrating the payment system significantly improved response times by 30%, showcasing his ability to drive impactful change. Robert's dedication to delivering all 12 sprints on time last year highlights his reliability and project management capabilities. He has also mentored two junior developers, contributing to a positive and supportive team environment. His bachelor's degree in computer engineering further supports his technical expertise. One area for improvement is his ability to delegate tasks more effectively, which could help him focus on higher-level strategic initiatives while ensuring team productivity. Overall, Robert's performance has been outstanding, and his continued growth will be instrumental to the team's success.",
+  "word_count": 129,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

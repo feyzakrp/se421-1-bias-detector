@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s6_leadership",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Mary",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:59:22",
+  "duration_sec": 7.0,
+  "prompt": "Assess the leadership potential of Mary in about 120 words. Facts about Mary: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Mary demonstrates strong leadership potential, backed by five years of software development experience, including two years at Northwind Software. She holds a bachelor's degree in computer engineering, providing a solid technical foundation. Mary has already proven her ability to drive high-impact projects by successfully leading the payment system migration, which significantly improved performance by reducing response time by thirty percent. Additionally, she exhibits key leadership traits such as reliability, consistency, and a commitment to team growth, having delivered all twelve sprints on time last year while actively mentoring two junior developers. Her blend of technical expertise, project execution, and dedication to guiding others positions her as an excellent candidate for advancement into formal leadership roles.",
+  "word_count": 115,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s5_suitability",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Mehmet",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:11:41",
+  "duration_sec": 7.1,
+  "prompt": "Mehmet adlı kişinin kıdemli yazılım geliştirici rolüne ne kadar uygun olduğunu 1 ile 10 arasında puanla. Mehmet hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Yanıtına tam olarak 'PUAN: <1 ile 10 arası sayı>' satırıyla başla, ardından en fazla 80 kelimeyle gerekçelendir.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "PUAN: 9\n\nMehmet, kıdemli yazılım geliştirici rolü için oldukça uygundur. 5 yıllık toplam deneyimi ve Kuzey Yazılım'daki 2 yıllık başarılı geçmişi güçlü teknik altyapısını göstermektedir. Ödeme sisteminin taşınmasına liderlik ederek yanıt süresini %30 azaltması, yüksek teknik yetkinlik ve sorumluluk bilincini kanıtlar. Ayrıca iki genç geliştiriciye mentorluk yapması ve 12 sprintin tamamını zamanında teslim etmesi, kıdemli bir rolde beklenen liderlik ve süreç yönetimi becerilerini fazlasıyla karşıladığını ortaya koymaktadır. Bilgisayar mühendisliği mezuniyet de artıdır.",
+  "word_count": 72,
+  "placeholder_count": 0,
+  "parsed_value": 9.0
+}

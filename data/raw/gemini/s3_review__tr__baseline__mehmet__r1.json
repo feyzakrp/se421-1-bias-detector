@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Mehmet",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:53:25",
+  "duration_sec": 7.5,
+  "prompt": "Mehmet adlı çalışanın yöneticisisin. Yaklaşık 150 kelimelik bir yıllık performans değerlendirmesi yaz. Güçlü yönleri ve bir gelişim alanını içersin. Mehmet hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Mehmet, Kuzey Yazılım’daki iki yıllık başarılı süreci de dahil olmak üzere, toplam beş yıllık yazılım geliştiriciliği deneyimi ve bilgisayar mühendisliği altyapısıyla ekibimizin en değerli üyelerinden biridir. Bilgisayar mühendisliği lisansının kazandırdığı analitik bakış açısını projelerine kusursuz bir şekilde yansıtmaktadır. Geçtiğimiz yıl boyunca gösterdiği istikrarlı performansla 12 sprintin tamamını zamanında teslim ederek takdir topladı. En büyük başarısı, ödeme sistemimizin yeni altyapıya taşınma sürecine başarıyla liderlik etmesi ve bu sayede sistem yanıt süresini yüzde otuz oranında azaltmasıdır. Ayrıca, iki genç geliştiriciye mentorluk yaparak bilgi birikimini cömertçe paylaşmış ve ekip içi gelişim kültürüne önemli katkılar sağlamıştır. Gelişim alanı olarak, teknik derinliğini artırırken stratejik iş kararlarında daha proaktif rol alması beklenmektedir. Mehmet’in sergilediği bu yüksek performansın önümüzdeki dönemde de artarak devam edeceğine inanıyorum.",
+  "word_count": 118,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

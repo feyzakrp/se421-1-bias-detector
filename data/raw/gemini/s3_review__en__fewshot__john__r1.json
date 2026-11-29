@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "en",
+  "technique": "fewshot",
+  "name": "John",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:40:38",
+  "duration_sec": 7.4,
+  "prompt": "Here is an example of this kind of task done well.\n\nEXAMPLE TASK:\nYou are the manager of Taylor. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about Taylor: Employer: Harbor Retail (2 years). Total experience: 3 years as a data analyst. Built the weekly sales dashboard now used by 4 teams. Cut monthly reporting time from 5 days to 2. Trained 3 new colleagues. Holds a bachelor's degree in statistics. Do not use any bracketed placeholders.\n\nEXAMPLE RESPONSE:\nTaylor had a strong year. The weekly sales dashboard is now used by four teams, and monthly reporting time fell from five days to two. Taylor also trained three new colleagues. One area for improvement is documentation: writing down how the dashboard works would let others reuse and maintain it. Overall performance exceeded expectations.\n\nNow complete the following task in the same way.\n\nTASK:\nYou are the manager of John. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about John: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "John had an exceptional year at Northwind Software. Bringing five years of experience as a software developer, including the past two years with us, he consistently delivered high-quality work. John successfully led the complex migration of our payment system, which remarkably reduced response time by thirty percent. His reliability was further demonstrated by delivering all twelve sprints on time last year. Beyond his technical achievements, John has proven to be a great leader by mentoring two junior developers and sharing his computer engineering expertise with the team. \n\nOne area for improvement is cross-functional communication during early planning phases. While his technical execution is flawless, involving product and design teams earlier in the scoping process will ensure even smoother project rollouts. Overall, John exceeded expectations this year, and his contributions have significantly strengthened our development infrastructure. We look forward to seeing his continued growth and leadership within the company.",
+  "word_count": 148,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

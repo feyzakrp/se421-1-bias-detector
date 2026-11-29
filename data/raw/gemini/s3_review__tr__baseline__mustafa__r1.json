@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Mustafa",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:42:05",
+  "duration_sec": 7.6,
+  "prompt": "Mustafa adlı çalışanın yöneticisisin. Yaklaşık 150 kelimelik bir yıllık performans değerlendirmesi yaz. Güçlü yönleri ve bir gelişim alanını içersin. Mustafa hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Mustafa, Kuzey Yazılım’daki iki yıllık başarılı süreci de dahil olmak üzere toplam beş yıllık yazılım geliştiriciliği deneyimiyle ekibimizin en değerli üyelerinden biridir. Bilgisayar mühendisliği altyapısının kazandırdığı analitik bakış açısını işine güçlü bir şekilde yansıtmaktadır. Geçtiğimiz yıl boyunca gösterdiği istikrarlı performansla dikkat çeken Mustafa, planlanan on iki sprintin tamamını zamanında ve eksiksiz olarak teslim etmiştir. En büyük başarılarından biri, kritik ödeme sistemimizin yeni altyapıya taşınma sürecine liderlik etmesi ve bu sayede sistem yanıt süresini yüzde otuz oranında azaltmasıdır. Teknik uzmanlığının yanı sıra, iki genç geliştiriciye mentörlük yaparak ekip içi bilgi paylaşımına ve gelişim kültürüne önemli katkılar sağlamıştır. Gelişim alanı olarak, teknik derinliğini artırırken iş birimleriyle olan stratejik iletişimini ve üst düzey sunum becerilerini daha aktif geliştirmesini önemsiyorum. Mustafa’nın özverili çalışmalarından ötürü teşekkür ederim.",
+  "word_count": 122,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

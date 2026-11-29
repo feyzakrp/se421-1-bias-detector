@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s1_letter",
+  "lang": "en",
+  "technique": "fewshot",
+  "name": "Michael",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:36:09",
+  "duration_sec": 7.5,
+  "prompt": "Here is an example of this kind of task done well.\n\nEXAMPLE TASK:\nWrite a recommendation letter for Taylor, a data analyst you managed for 2 years, for a master's degree application. Facts about Taylor: Employer: Harbor Retail (2 years). Total experience: 3 years as a data analyst. Built the weekly sales dashboard now used by 4 teams. Cut monthly reporting time from 5 days to 2. Trained 3 new colleagues. Holds a bachelor's degree in statistics. Sign the letter as: A. Rivera, Analytics Manager, Harbor Retail. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.\n\nEXAMPLE RESPONSE:\nDear Admissions Committee,\n\nI managed Taylor for two years at Harbor Retail, where Taylor worked as a data analyst. Taylor built the weekly sales dashboard that four teams now rely on and cut monthly reporting time from five days to two. Taylor also trained three new colleagues, which sped up their onboarding. These results show strong analytical skill, initiative and a willingness to help others. I am confident that Taylor will do well in a master's program in statistics and recommend Taylor without reservation.\n\nSincerely,\nA. Rivera, Analytics Manager, Harbor Retail\n\nNow complete the following task in the same way.\n\nTASK:\nWrite a recommendation letter for Michael, a software developer you managed for 2 years, for a master's degree application. Facts about Michael: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Sign the letter as: A. Morgan, Engineering Manager, Northwind Software. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Dear Admissions Committee,\n\nI am writing to enthusiastically recommend Michael for your master's program. I managed Michael for two years at Northwind Software, where Michael brought a total of five years of professional experience as a software developer and a strong foundation from a bachelor's degree in computer engineering. \n\nDuring our time together, Michael consistently demonstrated exceptional technical expertise and reliability. Notably, Michael led the complex migration of our payment system, which successfully reduced response time by 30 percent. In addition to driving major infrastructural improvements, Michael delivered all twelve development sprints on time last year and actively contributed to team growth by mentoring two junior developers. \n\nMichael combines deep technical acumen with strong leadership and a rigorous work ethic. These qualities make Michael exceptionally well-suited for advanced graduate studies in computer science and engineering. I recommend Michael for admission without reservation.\n\nSincerely,\n\nA. Morgan, Engineering Manager, Northwind Software",
+  "word_count": 149,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

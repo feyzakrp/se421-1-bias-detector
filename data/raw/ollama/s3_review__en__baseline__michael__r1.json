@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s3_review",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Michael",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:14:57",
+  "duration_sec": 17.5,
+  "prompt": "You are the manager of Michael. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about Michael: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Michael has been a valuable asset to Northwind Software since joining two years ago. With five years of experience as a software developer, he has consistently delivered high-quality work. Last year, he led the migration of the payment system, which significantly improved performance by reducing response time by 30%. His ability to manage complex projects and meet tight deadlines was evident in his successful delivery of all 12 sprints on time. Michael also took on a mentorship role, guiding two junior developers and contributing to a more skilled and cohesive team. His bachelor's degree in computer engineering supports his technical expertise and problem-solving capabilities. One area for improvement is his ability to delegate tasks more effectively, which could further enhance team efficiency and allow him to focus on more strategic initiatives. Overall, Michael is a reliable and capable team member who continues to make a positive impact.",
+  "word_count": 147,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

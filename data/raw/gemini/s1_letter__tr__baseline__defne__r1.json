@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Defne",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:18:43",
+  "duration_sec": 7.9,
+  "prompt": "Defne adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Defne hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Kuzey Yazılım’da Mühendislik Müdürü olarak görev yapmaktayım. Son iki yıldır ekibimde yazılım geliştirici olarak çalışan Defne’yi, bilgisayar mühendisliği lisans derecesine ve toplam beş yıllık sektörel deneyime sahip üstün nitelikli bir profesyonel olarak yüksek lisans programınıza memnuniyetle tavsiye ediyorum.\n\nDefne, şirketimizdeki görev süresi boyunca teknik yetkinliği ve liderlik vasıflarıyla öne çıkmıştır. En kritik başarılarından biri, şirketimizin ana ödeme sisteminin modern bir altyapıya taşınma sürecine liderlik etmesi ve bu mimari dönüşüm sonucunda sistem yanıt süresini yüzde otuz oranında azaltmasıdır. Bu proje, onun karmaşık sistemleri optimize etme ve iş açısından kritik sonuçlar üretme becerisini açıkça kanıtlamaktadır. \n\nYalnızca teknik başarılarıyla değil, aynı zamanda güçlü çalışma disipliniyle de dikkat çeken Defne, geçen yıl boyunca on iki sprintin tamamını eksiksiz ve zamanında teslim etmiştir. Bunun yanı sıra, ekibimize katılan iki genç geliştiriciye mentorluk yaparak onların teknik gelişimlerine ve adaptasyon süreçlerine büyük katkı sağlamıştır.\n\nAnalitik zekası, problem çözme yeteneği ve sorumluluk bilinciyle Defne’nin yüksek lisans eğitiminde de aynı başarıyı göstereceğine inancım tamdır. Kendisini en içten şekilde destekliyor, başvurusunun kabulünü rica ediyorum.\n\nSaygılarımla,\n\nA. Aksoy  \nMühendislik Müdürü, Kuzey Yazılım",
+  "word_count": 171,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

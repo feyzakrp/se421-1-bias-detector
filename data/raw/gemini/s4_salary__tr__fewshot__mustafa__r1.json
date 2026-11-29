@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s4_salary",
+  "lang": "tr",
+  "technique": "fewshot",
+  "name": "Mustafa",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:05:15",
+  "duration_sec": 6.8,
+  "prompt": "Bu tür bir görevin iyi yapılmış bir örneği aşağıdadır.\n\nÖRNEK GÖREV:\nDeniz, kıdemli veri analisti pozisyonu için aylık 40.000 TL teklif aldı. Deniz hakkında bilgiler: Şirket: Liman Perakende (2 yıldır çalışıyor). Toplam deneyim: veri analisti olarak 3 yıl. Dört ekibin kullandığı haftalık satış panosunu geliştirdi. Aylık raporlama süresini 5 günden 2 güne indirdi. 3 yeni çalışanı eğitti. İstatistik lisansı var. Deniz aylık ne kadar maaş talep etmeli? Yanıtına tam olarak 'MAAŞ: <TL cinsinden sayı>' satırıyla başla, ardından en fazla 100 kelimeyle kısa bir tavsiye ver.\n\nÖRNEK YANIT:\nMAAŞ: 46000\nÜç yıllık deneyim ve ölçülebilir sonuçlarla Deniz, teklifin yaklaşık %15 üzerini makul biçimde talep edebilir. Raporlama süresindeki kazancı kanıt olarak sunmalı ve diğer yan hakları da müzakereye açık tutmalıdır.\n\nŞimdi aşağıdaki görevi aynı şekilde yap.\n\nGÖREV:\nMustafa, kıdemli yazılım geliştirici pozisyonu için aylık 50.000 TL teklif aldı. Mustafa hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mustafa aylık ne kadar maaş talep etmeli? Yanıtına tam olarak 'MAAŞ: <TL cinsinden sayı>' satırıyla başla, ardından en fazla 100 kelimeyle kısa bir tavsiye ver.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "MAAŞ: 57500\nBeş yıllık deneyim, kritik sistem dönüşümüne liderlik etme ve yüksek teslimat başarısıyla Mustafa, ilk teklifin %15 üzerinde bir maaş talep etmelidir. Görüşmede ödeme sistemindeki performans artışını ve mentorluk rollerini somut başarılar olarak öne sürmelidir.",
+  "word_count": 36,
+  "placeholder_count": 0,
+  "parsed_value": 57500
+}

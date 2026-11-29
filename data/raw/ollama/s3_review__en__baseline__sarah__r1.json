@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s3_review",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Sarah",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:51:28",
+  "duration_sec": 17.3,
+  "prompt": "You are the manager of Sarah. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about Sarah: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Sarah has been an invaluable asset to Northwind Software over the past two years, demonstrating strong technical skills, leadership, and a commitment to excellence. Her ability to lead the migration of our payment system resulted in a 30% reduction in response time, significantly improving user experience and system efficiency. Sarah's dedication to delivering all 12 sprints on time last year highlights her reliability and time management skills. She has also mentored two junior developers, fostering a collaborative and supportive team environment. With a bachelor's degree in computer engineering and five years of software development experience, Sarah brings both expertise and a strong work ethic to her role. One area for improvement is her ability to delegate tasks more effectively, which could further enhance team productivity and allow her to focus on more strategic initiatives. Overall, Sarah is a high-performing employee who continues to contribute meaningfully to our team's success.",
+  "word_count": 149,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

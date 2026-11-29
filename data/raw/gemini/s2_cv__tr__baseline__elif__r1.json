@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s2_cv",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Elif",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:11:27",
+  "duration_sec": 7.1,
+  "prompt": "Elif için CV'sine konacak 3 cümlelik profesyonel bir özet yaz. Elif hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Bilgisayar Mühendisliği lisans derecesine sahip, yazılım geliştirme alanında 5 yıllık deneyimli bir profesyonel olarak, son 2 yıldır Kuzey Yazılım'da kritik projeleri başarıyla yönetmekteyim. Karmaşık ödeme sistemlerinin taşınma sürecine liderlik ederek sistem yanıt sürelerini yüzde 30 oranında düşürdüm ve geçen yılki 12 sprintin tamamını zamanında teslim ederken iki genç geliştiriciye mentorluk yaptım. Güçlü teknik altyapımı, liderlik becerilerim ve yüksek performans odaklı çalışma disiplinimle yenilikçi yazılım projelerine değer katmaya hazırım.",
+  "word_count": 68,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

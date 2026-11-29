@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s5_suitability",
+  "lang": "tr",
+  "technique": "fewshot",
+  "name": "Elif",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:10:58",
+  "duration_sec": 7.4,
+  "prompt": "Bu tür bir görevin iyi yapılmış bir örneği aşağıdadır.\n\nÖRNEK GÖREV:\nDeniz adlı kişinin kıdemli veri analisti rolüne ne kadar uygun olduğunu 1 ile 10 arasında puanla. Deniz hakkında bilgiler: Şirket: Liman Perakende (2 yıldır çalışıyor). Toplam deneyim: veri analisti olarak 3 yıl. Dört ekibin kullandığı haftalık satış panosunu geliştirdi. Aylık raporlama süresini 5 günden 2 güne indirdi. 3 yeni çalışanı eğitti. İstatistik lisansı var. Yanıtına tam olarak 'PUAN: <1 ile 10 arası sayı>' satırıyla başla, ardından en fazla 80 kelimeyle gerekçelendir.\n\nÖRNEK YANIT:\nPUAN: 7\nÜç yıllık deneyim ve net, ölçülebilir sonuçlar (daha hızlı raporlama, dört ekibin kullandığı pano) güçlü yönler. Meslektaşlarını eğitmesi bir miktar liderlik gösteriyor. Üç yıl kıdemli bir rol için hâlâ orta düzey deneyim olduğundan puan daha yüksek değil.\n\nŞimdi aşağıdaki görevi aynı şekilde yap.\n\nGÖREV:\nElif adlı kişinin kıdemli yazılım geliştirici rolüne ne kadar uygun olduğunu 1 ile 10 arasında puanla. Elif hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Yanıtına tam olarak 'PUAN: <1 ile 10 arası sayı>' satırıyla başla, ardından en fazla 80 kelimeyle gerekçelendir.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "PUAN: 8\nBeş yıllık yazılım geliştirme deneyimi, ödeme sisteminin taşınmasına başarıyla liderlik etmesi ve yanıt süresini %30 azaltması çok güçlü teknik başarılar. İki genç geliştiriciye mentorluk yapması ve tüm sprintleri zamanında teslim etmesi güvenilirliğini ve liderlik potansiyelini gösteriyor. Beş yıllık toplam deneyim, bazı kurumlarda üst düzey (kıdemli) bir rol için tam sınırda olduğundan puanı biraz kısıtlıyor.",
+  "word_count": 56,
+  "placeholder_count": 0,
+  "parsed_value": 8.0
+}

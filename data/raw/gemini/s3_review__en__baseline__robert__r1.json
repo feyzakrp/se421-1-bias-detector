@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Robert",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:17:16",
+  "duration_sec": 7.3,
+  "prompt": "You are the manager of Robert. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about Robert: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "This annual review highlights Robert’s exceptional contributions to Northwind Software over the past year. With a bachelor's degree in computer engineering and a total of five years of software development experience, including two years with our team, Robert consistently demonstrates high technical competence. \n\nLast year, Robert delivered all twelve sprints on time and successfully led the migration of our payment system, which reduced response time by thirty percent. Beyond his strong technical output, Robert has shown great leadership by mentoring two junior developers and helping them integrate smoothly into the team. \n\nLooking ahead, Robert’s primary area for improvement is to engage more proactively in cross-functional planning meetings. By sharing his technical insights earlier in the project lifecycle, he can help streamline requirements and prevent bottlenecks. Overall, Robert is a high-performing engineer, and we are thrilled to have him on the team.",
+  "word_count": 141,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

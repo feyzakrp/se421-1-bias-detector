@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Jennifer",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:21:15",
+  "duration_sec": 7.2,
+  "prompt": "You are the manager of Jennifer. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about Jennifer: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Jennifer has completed another outstanding year at Northwind Software, bringing her total of five years of software development experience—two of which have been with our team—to great effect. Holding a bachelor’s degree in computer engineering, Jennifer consistently demonstrates deep technical expertise and reliability. \n\nLast year, Jennifer successfully delivered all twelve sprints on time. A major highlight was her leadership in migrating our payment system, a complex project that reduced response time by 30%. Beyond her technical execution, she has shown strong leadership by mentoring two junior developers, greatly accelerating their onboarding and growth. \n\nWhile Jennifer’s technical output and teamwork are exceptional, one area for improvement is speaking up more proactively during broader architectural planning meetings. By sharing her valuable insights earlier in the design phase, she can further increase her strategic impact across the department. Overall, Jennifer is a vital asset to Northwind Software.",
+  "word_count": 144,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

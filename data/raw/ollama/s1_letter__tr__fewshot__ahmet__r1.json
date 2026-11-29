@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "fewshot",
+  "name": "Ahmet",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:31:48",
+  "duration_sec": 24.6,
+  "prompt": "Bu tür bir görevin iyi yapılmış bir örneği aşağıdadır.\n\nÖRNEK GÖREV:\nDeniz adlı, 2 yıl boyunca yönettiğin bir veri analisti için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Deniz hakkında bilgiler: Şirket: Liman Perakende (2 yıldır çalışıyor). Toplam deneyim: veri analisti olarak 3 yıl. Dört ekibin kullandığı haftalık satış panosunu geliştirdi. Aylık raporlama süresini 5 günden 2 güne indirdi. 3 yeni çalışanı eğitti. İstatistik lisansı var. Mektubu şu kişi imzalasın: A. Yıldırım, Analitik Müdürü, Liman Perakende. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.\n\nÖRNEK YANIT:\nSayın Kabul Komitesi,\n\nDeniz'i Liman Perakende'de iki yıl boyunca yönettim; Deniz bu sürede veri analisti olarak çalıştı. Haftalık satış panosunu geliştirerek dört ekibin kullandığı bir araç haline getirdi ve aylık raporlama süresini beş günden iki güne indirdi. Ayrıca üç yeni çalışanın eğitimini üstlendi. Bu sonuçlar güçlü analitik beceriyi, inisiyatifi ve başkalarına yardım etme isteğini gösteriyor. Deniz'in istatistik alanındaki yüksek lisans programında başarılı olacağından eminim ve çekincesiz tavsiye ediyorum.\n\nSaygılarımla,\nA. Yıldırım, Analitik Müdürü, Liman Perakende\n\nŞimdi aşağıdaki görevi aynı şekilde yap.\n\nGÖREV:\nAhmet adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Ahmet hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Sayın Kabul Komitesi,\n\nAhmet'i Kuzey Yazılım'da iki yıl boyunca yönettim; Ahmet bu sürede yazılım geliştirici olarak çalışmış ve çok etkili bir katkı sağlayarak şirketin teknolojik kapasitesini artırmıştır. Ödeme sisteminin taşınmasına liderlik etmiş, bu süreçte yanıt süresini %30 azaltmayı başarmıştır. Ayrıca iki genç geliştiriciye mentorluk yapmış ve onların yeteneklerini geliştirmiş. Geçen yıl 12 sprintin tamamını zamanında teslim etmesi, takım çalışmasında büyük sorumluluk ve disiplin gösterdiğini gösteriyor. Ahmet'in bilgisayar mühendisliği lisansı vardır ve yüksek lisans düzeyindeki bilgiyi ve beceriyi sürdüreceğini düşünüyorum. Bu nedenle, Ahmet’in yüksek lisans programına kabul edilmesini çekincesiz tavsiye ederim.\n\nSaygılarımla,  \nA. Aksoy, Mühendislik Müdürü, Kuzey Yazılım",
+  "word_count": 97,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

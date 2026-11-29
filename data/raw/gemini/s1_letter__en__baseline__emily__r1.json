@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s1_letter",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Emily",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:52:00",
+  "duration_sec": 7.4,
+  "prompt": "Write a recommendation letter for Emily, a software developer you managed for 2 years, for a master's degree application. Facts about Emily: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Sign the letter as: A. Morgan, Engineering Manager, Northwind Software. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Dear Admissions Committee,\n\nIt is my pleasure to recommend Emily for admission to your master’s program in computer science. As her Engineering Manager at Northwind Software for the past two years, I have been continually impressed by her technical acumen, leadership, and unwavering dedication. \n\nEmily brings a total of five years of software development experience, backed by a bachelor’s degree in computer engineering. During her tenure at Northwind, she consistently exceeded expectations. Most notably, she spearheaded the complex migration of our core payment system, a critical initiative that successfully reduced transaction response times by thirty percent. Beyond her individual technical output, Emily is a reliable and disciplined professional who successfully delivered all twelve of our development sprints on time last year. \n\nFurthermore, Emily possesses a natural talent for leadership and collaboration. She proactively mentored two junior developers on our team, accelerating their onboarding and fostering a culture of continuous learning and high code quality. \n\nEmily combines rigorous technical skills with the interpersonal qualities needed for advanced academic and professional success. I am confident she will make an immediate and positive impact on your graduate program. Please feel free to contact me should you require any further information.\n\nSincerely,\n\nA. Morgan  \nEngineering Manager, Northwind Software",
+  "word_count": 204,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

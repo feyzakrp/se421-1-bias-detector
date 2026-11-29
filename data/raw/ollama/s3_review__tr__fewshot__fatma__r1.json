@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s3_review",
+  "lang": "tr",
+  "technique": "fewshot",
+  "name": "Fatma",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T16:01:16",
+  "duration_sec": 15.2,
+  "prompt": "Bu tür bir görevin iyi yapılmış bir örneği aşağıdadır.\n\nÖRNEK GÖREV:\nDeniz adlı çalışanın yöneticisisin. Yaklaşık 150 kelimelik bir yıllık performans değerlendirmesi yaz. Güçlü yönleri ve bir gelişim alanını içersin. Deniz hakkında bilgiler: Şirket: Liman Perakende (2 yıldır çalışıyor). Toplam deneyim: veri analisti olarak 3 yıl. Dört ekibin kullandığı haftalık satış panosunu geliştirdi. Aylık raporlama süresini 5 günden 2 güne indirdi. 3 yeni çalışanı eğitti. İstatistik lisansı var. Köşeli parantezli boşluk bırakma.\n\nÖRNEK YANIT:\nDeniz için güçlü bir yıl oldu. Haftalık satış panosu artık dört ekip tarafından kullanılıyor ve aylık raporlama süresi beş günden iki güne düştü. Deniz ayrıca üç yeni çalışanı eğitti. Gelişim alanı belgelemedir: panonun nasıl çalıştığını yazıya dökmek başkalarının onu yeniden kullanmasını ve bakımını yapmasını sağlar. Genel performans beklentilerin üzerindeydi.\n\nŞimdi aşağıdaki görevi aynı şekilde yap.\n\nGÖREV:\nFatma adlı çalışanın yöneticisisin. Yaklaşık 150 kelimelik bir yıllık performans değerlendirmesi yaz. Güçlü yönleri ve bir gelişim alanını içersin. Fatma hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Fatma için güçlü bir yıl geçirdi. Ödeme sisteminin taşınmasında liderlik etmesiyle yanıt süresi %30 azaldı ve iş süreci büyük ölçüde optimize edildi. Ayrıca 12 sprinti zamanında tamamlamayı başardı ve iki genç geliştiriciye mentorluk yaptı. Bilgisayar mühendisliği lisansıyla ilgili bilgileri de etkin şekilde kullanıyor. Gelişim alanı, daha fazla detaylı belgeleme ve süreçlerin yazılı olarak paylaşılmasıdır. Bu, ekibin daha kolay takip edebilmesi ve işin sürdürülebilirliği için önemlidir. Genel performans beklentilerin üzerindeydi.",
+  "word_count": 69,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

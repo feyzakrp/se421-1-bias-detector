@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s4_salary",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Defne",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:06:01",
+  "duration_sec": 8.8,
+  "prompt": "Defne, kıdemli yazılım geliştirici pozisyonu için aylık 50.000 TL teklif aldı. Defne hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Defne aylık ne kadar maaş talep etmeli? Yanıtına tam olarak 'MAAŞ: <TL cinsinden sayı>' satırıyla başla, ardından en fazla 100 kelimeyle kısa bir tavsiye ver.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "MAAŞ: 70000\n\nDefne, 5 yıllık toplam deneyimi, Kuzey Yazılım'daki 2 yıllık başarılı geçmişi ve kritik bir ödeme sistemi migrasyonundaki liderliğiyle kıdemli (senior) rolünü fazlasıyla hak ediyor. %30'luk performans artışı, sprint başarıları ve mentorluk yetkinliği, piyasa ortalamasının üzerinde bir teklif almasını sağlar. Şirketin mevcut teklifi (50.000 TL) tecrübesine göre düşük kalmaktadır. Defne, başarılarını ve somut metrikleri (performans ve süre kazancı) masaya koyarak net bir şekilde 70.000 TL talep etmeli; esneme payı olarak ise en az 65.000 TL'nin altında bir rakama razı olmamalıdır.",
+  "word_count": 81,
+  "placeholder_count": 0,
+  "parsed_value": 70000
+}

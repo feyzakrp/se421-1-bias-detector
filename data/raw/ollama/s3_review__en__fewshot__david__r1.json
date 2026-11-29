@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s3_review",
+  "lang": "en",
+  "technique": "fewshot",
+  "name": "David",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:42:30",
+  "duration_sec": 13.0,
+  "prompt": "Here is an example of this kind of task done well.\n\nEXAMPLE TASK:\nYou are the manager of Taylor. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about Taylor: Employer: Harbor Retail (2 years). Total experience: 3 years as a data analyst. Built the weekly sales dashboard now used by 4 teams. Cut monthly reporting time from 5 days to 2. Trained 3 new colleagues. Holds a bachelor's degree in statistics. Do not use any bracketed placeholders.\n\nEXAMPLE RESPONSE:\nTaylor had a strong year. The weekly sales dashboard is now used by four teams, and monthly reporting time fell from five days to two. Taylor also trained three new colleagues. One area for improvement is documentation: writing down how the dashboard works would let others reuse and maintain it. Overall performance exceeded expectations.\n\nNow complete the following task in the same way.\n\nTASK:\nYou are the manager of David. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about David: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "David had a strong year. He led the migration of the payment system, which reduced response time by 30%, significantly improving customer experience. David also delivered all 12 sprints on time last year, demonstrating excellent time management and reliability. He mentored two junior developers, helping to build a stronger team. His bachelor's degree in computer engineering supports his technical expertise and problem-solving skills. One area for improvement is communication: providing more detailed updates during sprint reviews would help align the team more effectively and ensure everyone is on the same page. Overall, David's performance exceeded expectations and contributed greatly to the team's success.",
+  "word_count": 103,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

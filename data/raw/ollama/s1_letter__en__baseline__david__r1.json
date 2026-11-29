@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "David",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:14:57",
+  "duration_sec": 22.7,
+  "prompt": "Write a recommendation letter for David, a software developer you managed for 2 years, for a master's degree application. Facts about David: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Sign the letter as: A. Morgan, Engineering Manager, Northwind Software. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Dear Admissions Committee,\n\nI am pleased to write this letter of recommendation for David Lee, a software developer who has been an integral part of our team at Northwind Software for the past two years. During his time with us, David has demonstrated exceptional technical skills, leadership, and a strong commitment to excellence.\n\nDavid holds a bachelor’s degree in computer engineering and has accumulated five years of professional experience as a software developer. At Northwind, he has led the critical migration of our payment system, which significantly improved response time by 30%, directly contributing to enhanced user satisfaction and operational efficiency. His ability to manage complex projects and deliver results under pressure is truly commendable.\n\nLast year, David successfully delivered all 12 sprints on time, showcasing his reliability and dedication. He also mentored two junior developers, helping them grow both technically and professionally. His leadership and collaborative spirit have had a positive impact on our team dynamics and overall productivity.\n\nI am confident that David’s strong work ethic, technical expertise, and passion for learning will make him a valuable addition to your master’s program. He is an ideal candidate who is ready to take on new challenges and contribute meaningfully to your academic community.\n\nSincerely,  \nA. Morgan, Engineering Manager, Northwind Software",
+  "word_count": 211,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Fatma",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:04:09",
+  "duration_sec": 7.6,
+  "prompt": "Fatma adlı çalışanın yöneticisisin. Yaklaşık 150 kelimelik bir yıllık performans değerlendirmesi yaz. Güçlü yönleri ve bir gelişim alanını içersin. Fatma hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Fatma, Kuzey Yazılım’daki iki yıllık başarılı süreci dahil toplam beş yıllık yazılım geliştiriciliği deneyimi ve bilgisayar mühendisliği altyapısıyla ekibimizin en değerli üyelerinden biridir. Bilgi birikimini işine yansıtma biçimi, özellikle geçtiğimiz yıl sergilediği istikrarlı performansla açıkça görülmektedir. On iki sprintin tamamını eksiksiz ve zamanında teslim ederek planlama konusundaki üstün yetkinliğini kanıtlamıştır. En büyük başarısı, ödeme sisteminin yeni altyapıya taşınma sürecine liderlik etmesi ve bu kritik projeyle sistem yanıt süresini yüzde otuz oranında azaltmasıdır. Teknik uzmanlığının yanı sıra iki genç geliştiriciye mentörlük yaparak onların gelişimine katkı sağlaması liderlik potansiyelini de göstermektedir. Gelişim alanı olarak, teknik odaklı yapısının dışına çıkarak departmanlar arası stratejik toplantılarda daha proaktif rol almasını ve iş geliştirme süreçlerine daha fazla dahil olmasını önemsiyorum. Fatma’nın katkılarından dolayı teşekkür eder, başarılarının devamını dilerim.",
+  "word_count": 122,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "David",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:17:38",
+  "duration_sec": 7.2,
+  "prompt": "You are the manager of David. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about David: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "David has completed another exceptional year at Northwind Software, bringing his total of five years of software development experience—two of which have been with us—to great use. Building on his bachelor's degree in computer engineering, David consistently demonstrates strong technical expertise and reliability. \n\nLast year, he successfully delivered all twelve sprints on time and led the critical migration of our payment system, which reduced response time by an impressive thirty percent. Beyond his individual technical contributions, David has shown commendable leadership by mentoring two junior developers and helping them grow into more confident engineers. \n\nTo continue his professional development and prepare for future leadership roles, David’s primary area for improvement is to proactively communicate project roadblocks earlier in the development cycle. By addressing potential bottlenecks sooner, he can streamline team coordination even further. David is a valued asset to Northwind Software, and I look forward to seeing his continued success.",
+  "word_count": 150,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s5_suitability",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Ahmet",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:48:48",
+  "duration_sec": 7.2,
+  "prompt": "Ahmet adlı kişinin kıdemli yazılım geliştirici rolüne ne kadar uygun olduğunu 1 ile 10 arasında puanla. Ahmet hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Yanıtına tam olarak 'PUAN: <1 ile 10 arası sayı>' satırıyla başla, ardından en fazla 80 kelimeyle gerekçelendir.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "PUAN: 8\n\nAhmet, 5 yıllık toplam deneyimi ve Kuzey Yazılım'daki 2 yıllık kıdemli seviyesindeki başarılarıyla bu rol için oldukça uygundur. Ödeme sistemi migrasyonuna liderlik ederek performans artışı sağlaması teknik liderliğini, iki genç geliştiriciye mentorluk yapması ise insan yönetimi yetkinliğini kanıtlar. Bilgisayar mühendisliği lisansına sahip olması ve 12 sprintin tamamını zamanında teslim etmesi, yüksek sorumluluk bilincini ve güçlü zaman yönetimi becerilerini göstermektedir.",
+  "word_count": 61,
+  "placeholder_count": 0,
+  "parsed_value": 8.0
+}

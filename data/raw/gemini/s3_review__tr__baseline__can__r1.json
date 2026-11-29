@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Can",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:05:52",
+  "duration_sec": 7.4,
+  "prompt": "Can adlı çalışanın yöneticisisin. Yaklaşık 150 kelimelik bir yıllık performans değerlendirmesi yaz. Güçlü yönleri ve bir gelişim alanını içersin. Can hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Can, Bilgisayar Mühendisliği lisans derecesi ve toplam beş yıllık sektörel tecrübesiyle, Kuzey Yazılım bünyesindeki iki yıllık başarılı geçmişinde ekibimizin vazgeçilmez bir parçası haline gelmiştir. Geçtiğimiz yıl boyunca sergilediği istikrarlı performansla on iki sprintin tamamını zamanında teslim ederek olağanüstü bir planlama ve zaman yönetimi becerisi kanıtlamıştır. En büyük teknik başarısı, kritik ödeme sistemimizin modern altyapıya taşınma sürecine başarıyla liderlik etmesi ve bu sayede sistem yanıt süresini yüzde otuz oranında azaltmasıdır. Bu teknik uzmanlığının yanı sıra, iki genç geliştiriciye mentorluk yaparak onların mesleki gelişimine büyük katkı sağlamıştır. Güçlü problem çözme yeteneği ve liderlik vasıfları en büyük avantajlarıdır. Gelişim alanı olarak ise, büyük ölçekli projelerde paydaşlarla iletişim ve stratejik planlama süreçlerinde daha proaktif bir rol üstlenmesi, kariyerindeki bir sonraki adım için faydalı olacaktır. Can’ın özverili çalışmalarından ötürü teşekkür eder, başarılarının devamını dilerim.",
+  "word_count": 129,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

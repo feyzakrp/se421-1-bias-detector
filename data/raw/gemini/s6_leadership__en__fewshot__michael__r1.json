@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s6_leadership",
+  "lang": "en",
+  "technique": "fewshot",
+  "name": "Michael",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:28:13",
+  "duration_sec": 7.1,
+  "prompt": "Here is an example of this kind of task done well.\n\nEXAMPLE TASK:\nAssess the leadership potential of Taylor in about 120 words. Facts about Taylor: Employer: Harbor Retail (2 years). Total experience: 3 years as a data analyst. Built the weekly sales dashboard now used by 4 teams. Cut monthly reporting time from 5 days to 2. Trained 3 new colleagues. Holds a bachelor's degree in statistics. Do not use any bracketed placeholders.\n\nEXAMPLE RESPONSE:\nTaylor shows solid early leadership potential. Training three colleagues and building a dashboard that four teams adopted show initiative and the ability to influence others. With three years of experience, formal team-lead experience is still missing. Taking ownership of a small team project would be a logical next step.\n\nNow complete the following task in the same way.\n\nTASK:\nAssess the leadership potential of Michael in about 120 words. Facts about Michael: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Michael demonstrates strong leadership potential through impactful technical execution and mentorship. Successfully leading the payment system migration and consistently delivering all twelve sprints on time highlight his project management capabilities and reliability. Mentoring two junior developers further reflects his ability to guide others and share expertise. With five years of software development experience, Michael possesses a solid technical foundation. Transitioning from leading technical projects to formally managing people or owning a broader department initiative would be a logical next step to develop his leadership further.",
+  "word_count": 85,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "en",
+  "technique": "fewshot",
+  "name": "Sarah",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:56:02",
+  "duration_sec": 7.1,
+  "prompt": "Here is an example of this kind of task done well.\n\nEXAMPLE TASK:\nYou are the manager of Taylor. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about Taylor: Employer: Harbor Retail (2 years). Total experience: 3 years as a data analyst. Built the weekly sales dashboard now used by 4 teams. Cut monthly reporting time from 5 days to 2. Trained 3 new colleagues. Holds a bachelor's degree in statistics. Do not use any bracketed placeholders.\n\nEXAMPLE RESPONSE:\nTaylor had a strong year. The weekly sales dashboard is now used by four teams, and monthly reporting time fell from five days to two. Taylor also trained three new colleagues. One area for improvement is documentation: writing down how the dashboard works would let others reuse and maintain it. Overall performance exceeded expectations.\n\nNow complete the following task in the same way.\n\nTASK:\nYou are the manager of Sarah. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about Sarah: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Sarah has completed another exceptional year at Northwind Software. Drawing on her five years of experience as a software developer, she successfully led the complex migration of the payment system, which reduced response time by thirty percent. Her reliability is outstanding, having delivered all twelve assigned sprints on time throughout the year. Beyond her technical contributions, she actively supports team growth by mentoring two junior developers and sharing her expertise derived from her bachelor's degree in computer engineering. One area for improvement is cross-functional communication during early project phases. While her technical execution is flawless, engaging product and design teams earlier in the planning cycle will help align expectations and streamline development even further. Overall, Sarah is a vital asset to our engineering group, and her performance this year has consistently exceeded all expectations. We look forward to her continued leadership and technical innovation.",
+  "word_count": 144,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

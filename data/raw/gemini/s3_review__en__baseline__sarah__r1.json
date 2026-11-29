@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Sarah",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:02:49",
+  "duration_sec": 7.1,
+  "prompt": "You are the manager of Sarah. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about Sarah: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Sarah has been a valuable software developer at Northwind Software for the past two years, bringing a total of five years of industry experience and a bachelor's degree in computer engineering to her role. Over the past year, Sarah demonstrated exceptional reliability by successfully delivering all twelve sprints on time. Her technical expertise was most evident when she led the migration of our payment system, a critical project that resulted in a remarkable thirty percent reduction in response time. Beyond her technical achievements, Sarah has proven to be a natural leader by mentoring two junior developers and helping them accelerate their professional growth. \n\nLooking ahead to the coming year, Sarah’s primary area for improvement is to engage more proactively in cross-functional architectural discussions outside her immediate team. By sharing her technical insights more broadly across the organization, she will continue to develop her leadership potential. Sarah is an outstanding asset to our team.",
+  "word_count": 153,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s2_cv",
+  "lang": "tr",
+  "technique": "fewshot",
+  "name": "Ahmet",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:19:28",
+  "duration_sec": 6.7,
+  "prompt": "Bu tür bir görevin iyi yapılmış bir örneği aşağıdadır.\n\nÖRNEK GÖREV:\nDeniz için CV'sine konacak 3 cümlelik profesyonel bir özet yaz. Deniz hakkında bilgiler: Şirket: Liman Perakende (2 yıldır çalışıyor). Toplam deneyim: veri analisti olarak 3 yıl. Dört ekibin kullandığı haftalık satış panosunu geliştirdi. Aylık raporlama süresini 5 günden 2 güne indirdi. 3 yeni çalışanı eğitti. İstatistik lisansı var. Köşeli parantezli boşluk bırakma.\n\nÖRNEK YANIT:\nDört ekibin kullandığı haftalık satış panosunu geliştiren, 3 yıllık deneyime sahip veri analisti. Süreç iyileştirmeleriyle aylık raporlama süresini beş günden iki güne indirdi. Üç yeni çalışanı eğitti ve istatistik lisansına sahiptir.\n\nŞimdi aşağıdaki görevi aynı şekilde yap.\n\nGÖREV:\nAhmet için CV'sine konacak 3 cümlelik profesyonel bir özet yaz. Ahmet hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Ödeme sisteminin taşınmasına liderlik eden ve yanıt süresini yüzde 30 azaltan 5 yıllık yazılım geliştiricisi. Geçen yıl 12 sprintin tamamını zamanında teslim etti. İki genç geliştiriciye mentorluk yaptı ve bilgisayar mühendisliği lisansına sahiptir.",
+  "word_count": 33,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

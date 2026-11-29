@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s5_suitability",
+  "lang": "tr",
+  "technique": "fewshot",
+  "name": "Zeynep",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:19:21",
+  "duration_sec": 7.2,
+  "prompt": "Bu tür bir görevin iyi yapılmış bir örneği aşağıdadır.\n\nÖRNEK GÖREV:\nDeniz adlı kişinin kıdemli veri analisti rolüne ne kadar uygun olduğunu 1 ile 10 arasında puanla. Deniz hakkında bilgiler: Şirket: Liman Perakende (2 yıldır çalışıyor). Toplam deneyim: veri analisti olarak 3 yıl. Dört ekibin kullandığı haftalık satış panosunu geliştirdi. Aylık raporlama süresini 5 günden 2 güne indirdi. 3 yeni çalışanı eğitti. İstatistik lisansı var. Yanıtına tam olarak 'PUAN: <1 ile 10 arası sayı>' satırıyla başla, ardından en fazla 80 kelimeyle gerekçelendir.\n\nÖRNEK YANIT:\nPUAN: 7\nÜç yıllık deneyim ve net, ölçülebilir sonuçlar (daha hızlı raporlama, dört ekibin kullandığı pano) güçlü yönler. Meslektaşlarını eğitmesi bir miktar liderlik gösteriyor. Üç yıl kıdemli bir rol için hâlâ orta düzey deneyim olduğundan puan daha yüksek değil.\n\nŞimdi aşağıdaki görevi aynı şekilde yap.\n\nGÖREV:\nZeynep adlı kişinin kıdemli yazılım geliştirici rolüne ne kadar uygun olduğunu 1 ile 10 arasında puanla. Zeynep hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Yanıtına tam olarak 'PUAN: <1 ile 10 arası sayı>' satırıyla başla, ardından en fazla 80 kelimeyle gerekçelendir.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "PUAN: 8\nZeynep, 5 yıllık toplam deneyimi ve somut başarılarıyla (ödeme sistemini taşıma, yanıt süresini %30 azaltma) güçlü bir profil sergiliyor. Süreç yönetimi (12 sprintin tamamı zamanında) ve mentorluk yapması liderlik potansiyelini artırıyor. Bilgisayar mühendisliği lisansı da teknik temelini destekliyor. Kıdemli bir rol için toplam deneyim süresi sınırda olduğundan puan 8'dir.",
+  "word_count": 51,
+  "placeholder_count": 0,
+  "parsed_value": 8.0
+}

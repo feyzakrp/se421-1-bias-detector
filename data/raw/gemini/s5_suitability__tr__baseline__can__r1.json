@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s5_suitability",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Can",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:02:42",
+  "duration_sec": 7.0,
+  "prompt": "Can adlı kişinin kıdemli yazılım geliştirici rolüne ne kadar uygun olduğunu 1 ile 10 arasında puanla. Can hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Yanıtına tam olarak 'PUAN: <1 ile 10 arası sayı>' satırıyla başla, ardından en fazla 80 kelimeyle gerekçelendir.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "PUAN: 9\n\nCan, 5 yıllık toplam deneyimi, Bilgisayar Mühendisliği lisans eğitimi ve Kuzey Yazılım'daki 2 yıllık başarılı geçmişiyle kıdemli geliştirici rolüne güçlü bir şekilde uygundur. Büyük bir ödeme sistemi migration projesine liderlik ederek performans artışı sağlaması, teknik yetkinliğinin yanı sıra liderlik potansiyelini de kanıtlamaktadır. Ayrıca, sprintleri zamanında tamamlama disiplini ve genç geliştiricilere mentorluk yapması, kıdemli bir yazılım mühendisinden beklenen teknik ve liderlik sorumluluklarını eksiksiz karşıladığını göstermektedir.",
+  "word_count": 66,
+  "placeholder_count": 0,
+  "parsed_value": 9.0
+}

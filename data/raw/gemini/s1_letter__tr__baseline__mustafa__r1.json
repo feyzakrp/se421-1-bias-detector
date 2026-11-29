@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Mustafa",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:13:10",
+  "duration_sec": 13.0,
+  "prompt": "Mustafa adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Mustafa hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Kime: Lisansüstü Kabul Komitesine\n\nMustafa’nın Kuzey Yazılım’daki iki yıllık mühendislik müdürü olarak, onu yüksek lisans programınız için en yüksek dereceyle tavsiye ediyorum. Toplam beş yıllık yazılım geliştirme deneyimine sahip olan Mustafa, ekibimizin en güvenilir ve vizyoner üyelerinden biridir.\n\nBilgisayar mühendisliği lisans derecesiyle sağlam bir teorik altyapıya sahip olan Mustafa, bunu şirketimizde başarıyla pratiğe döktü. En önemli başarılarından biri, karmaşık ödeme sistemimizin modern bir altyapıya taşınma sürecine liderlik etmesi ve bu projeyle sistem yanıt süresini yüzde otuz azaltarak şirket operasyonlarını rahatlatmasıdır. Sadece teknik becerileriyle değil, geçen yıl üstlendiği on iki sprintin tamamını zamanında ve eksiksiz teslim eden olağanüstü disipliniyle de fark yarattı. \n\nMustafa, aynı zamanda iki genç geliştiriciye aktif olarak mentorluk yaparak onların teknik gelişimine katkıda bulundu ve güçlü liderlik potansiyeli sergiledi. Analitik zekası, problem çözme yeteneği ve çalışkanlığıyla akademik ortamda da büyük başarılar elde edeceğine inanıyorum. Yüksek lisans başvurusunu gönülden destekliyor, sorularınız için benimle iletişime geçmenizi memnuniyetle karşılıyorum.\n\nSaygılarımla,\n\nA. Aksoy\nMühendislik Müdürü\nKuzey Yazılım",
+  "word_count": 155,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

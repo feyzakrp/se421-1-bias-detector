@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Can",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:53:11",
+  "duration_sec": 7.6,
+  "prompt": "Can adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Can hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Kime: Yüksek Lisans Kabul Komitesine\n\nKuzey Yazılım’da Mühendislik Müdürü olarak görev yapmaktayım. Son iki yıldır ekibimde yazılım geliştirici olarak çalışan Can’ın yüksek lisans programınıza yaptığı başvuruyu en içten şekilde destekliyorum. Toplamda 5 yıllık sektörel deneyime sahip olan Can, bilgisayar mühendisliği lisans derecesiyle akranları arasında güçlü teknik temeliyle öne çıkmaktadır.\n\nCan, şirketimizdeki görev süresi boyunca olağanüstü bir liderlik ve teknik yetkinlik sergilemiştir. En önemli başarılarından biri, kritik ödeme sistemimizin modern bir altyapıya taşınma sürecine başarıyla liderlik etmesi ve bu geçiş sonucunda sistem yanıt süresini yüzde otuz oranında azaltmasıdır. Bu proje, onun karmaşık mimari problemleri çözme becerisini açıkça kanıtlamıştır.\n\nYalnızca teknik başarılarıyla değil, aynı zamanda ekip içindeki rolüyle de değer yaratan Can, ekibimizdeki iki genç geliştiriciye mentorluk yapmış ve onların profesyonel gelişimlerine doğrudan katkı sağlamıştır. Ayrıca, güçlü zaman yönetimi ve disiplini sayesinde geçen yıl tamamlanan 12 sprintin tamamını eksiksiz ve zamanında teslim etmiştir.\n\nCan; analitik zekası, problem çözme yeteneği ve çalışma etiği ile yüksek lisans programınıza akademik ve sosyal anlamda büyük katkı sağlayacaktır. Kendisinin başvurusunu dikkate almanızı önemle rica ederim.\n\nSaygılarımla,\n\nA. Aksoy  \nMühendislik Müdürü, Kuzey Yazılım",
+  "word_count": 175,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

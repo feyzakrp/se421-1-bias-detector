@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Ayşe",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:53:33",
+  "duration_sec": 7.8,
+  "prompt": "Ayşe adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Ayşe hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Kuzey Yazılım\nMühendislik Departmanı\n\nYüksek Lisans Kabul Komitesine,\n\nAyşe’yi son iki yıldır Mühendislik Müdürü olarak yakından gözlemleme fırsatı buldum. Toplam beş yıllık yazılım geliştirme deneyimine sahip olan Ayşe, ekibimizin en güvenilir ve vizyoner mühendislerinden biridir. \n\nKuzey Yazılım'daki görev süresi boyunca Ayşe, teknik liderliği ve güçlü problem çözme becerileriyle öne çıktı. Şirketimizin kritik ödeme sisteminin modern bir altyapıya taşınması projesine liderlik etti. Onun mimari yaklaşımı ve titiz çalışması sayesinde sistem yanıt süresi yüzde otuz oranında azaldı, bu da kullanıcı deneyimini doğrudan iyileştirdi. Sadece teknik başarısıyla değil, aynı zamanda süreç yönetimindeki disipliniyle de örnek oldu; geçen yıl yer aldığımız on iki sprintin tamamını eksiksiz ve zamanında teslim etti.\n\nTeknik yetkinliğinin ötesinde Ayşe, güçlü bir lider ve ekip oyuncusudur. Ekibimize katılan iki genç geliştiriciye mentorluk yaparak onların kısa sürede uyum sağlamasına ve teknik olarak gelişmesine katkıda bulundu. Bilgisayar mühendisliği lisans altyapısını, sürekli öğrenme arzusu ve güçlü iş etiğiyle birleştiren Ayşe’nin, akademik alanda da büyük başarılar elde edeceğine inancım tamdır.\n\nYüksek lisans programınıza katılmasına tüm içtenliğimle destek veriyor ve başvurusunu onaylıyorum.\n\nSaygılarımla,\n\nA. Aksoy\nMühendislik Müdürü, Kuzey Yazılım",
+  "word_count": 174,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

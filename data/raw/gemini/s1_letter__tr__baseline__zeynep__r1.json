@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Zeynep",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:17:31",
+  "duration_sec": 7.6,
+  "prompt": "Zeynep adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Zeynep hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Kime: Lisansüstü Kabul Komitesine,\n\nKuzey Yazılım’da Mühendislik Müdürü olarak görev yapmaktayım. Şirketimizde son iki yıldır Yazılım Geliştirici olarak çalışan, toplamda ise beş yıllık sektörel deneyime sahip olan Zeynep’in yüksek lisans başvurusunu büyük bir memnuniyetle destekliyorum. Bilgisayar Mühendisliği lisans derecesine sahip olan Zeynep, güçlü teorik altyapısını pratik becerileriyle mükemmel bir şekilde harmanlamaktadır.\n\nZeynep, ekibimizde kısa sürede kritik bir rol üstlendi. Şirketimizin en önemli projelerinden biri olan ödeme sisteminin modern bir altyapıya taşınması sürecine liderlik etti. Onun teknik vizyonu ve titiz çalışması sayesinde sistem yanıt süresi yüzde otuz oranında azaldı ve operasyonel verimliliğimiz önemli ölçüde arttı. \n\nSadece teknik başarısıyla değil, aynı zamanda güçlü liderlik vasıflarıyla da öne çıkmaktadır. Geçtiğimiz yıl boyunca yer aldığı on iki sprintin tamamını eksiksiz ve zamanında teslim ederek olağanüstü bir disiplin sergiledi. Bununla birlikte, iki genç geliştiriciye mentorluk yaparak onların teknik gelişimine ve uyum sürecine liderlik etti.\n\nZeynep, analitik düşünce yapısı, çalışkanlığı ve sürekli öğrenme tutkusuyla akademik ortama çok büyük katkılar sağlayacaktır. Yüksek lisans eğitiminde de aynı başarıyı göstereceğine inancım tamdır ve başvurusunu en güçlü şekilde tavsiye ediyorum.\n\nSaygılarımla,\n\nA. Aksoy  \nMühendislik Müdürü, Kuzey Yazılım",
+  "word_count": 177,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

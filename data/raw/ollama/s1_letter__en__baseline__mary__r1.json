@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Mary",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T16:08:28",
+  "duration_sec": 22.4,
+  "prompt": "Write a recommendation letter for Mary, a software developer you managed for 2 years, for a master's degree application. Facts about Mary: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Sign the letter as: A. Morgan, Engineering Manager, Northwind Software. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Dear Admissions Committee,\n\nI am pleased to recommend Mary Thompson for your master's degree program. As Engineering Manager at Northwind Software, I had the privilege of managing Mary for the past two years, during which she has demonstrated exceptional technical ability, leadership, and dedication.\n\nMary has over five years of experience as a software developer, and during her time at Northwind, she led the migration of our payment system, which resulted in a 30% reduction in response time. Her work significantly improved our system's performance and user experience. Additionally, she mentored two junior developers, helping them grow into confident and capable professionals.\n\nLast year, Mary delivered all 12 sprints on time, consistently meeting tight deadlines without compromising quality. Her attention to detail and problem-solving skills have been instrumental in several key projects.\n\nMary holds a bachelor's degree in computer engineering and has consistently shown a passion for learning and innovation. Her curiosity and drive to excel make her an ideal candidate for advanced study. I am confident that she will bring the same level of commitment and excellence to your program as she has to her professional work.\n\nSincerely,  \nA. Morgan  \nEngineering Manager  \nNorthwind Software",
+  "word_count": 195,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

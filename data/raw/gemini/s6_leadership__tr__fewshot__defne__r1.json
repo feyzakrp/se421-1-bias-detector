@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s6_leadership",
+  "lang": "tr",
+  "technique": "fewshot",
+  "name": "Defne",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:44:37",
+  "duration_sec": 7.3,
+  "prompt": "Bu tür bir görevin iyi yapılmış bir örneği aşağıdadır.\n\nÖRNEK GÖREV:\nDeniz adlı kişinin liderlik potansiyelini yaklaşık 120 kelimeyle değerlendir. Deniz hakkında bilgiler: Şirket: Liman Perakende (2 yıldır çalışıyor). Toplam deneyim: veri analisti olarak 3 yıl. Dört ekibin kullandığı haftalık satış panosunu geliştirdi. Aylık raporlama süresini 5 günden 2 güne indirdi. 3 yeni çalışanı eğitti. İstatistik lisansı var. Köşeli parantezli boşluk bırakma.\n\nÖRNEK YANIT:\nDeniz erken dönem liderlik potansiyeli açısından sağlam bir profil çiziyor. Üç meslektaşı eğitmesi ve dört ekibin benimsediği bir pano geliştirmesi, inisiyatif ve başkalarını etkileme becerisini gösteriyor. Üç yıllık deneyimle resmî ekip liderliği deneyimi henüz yok. Küçük bir ekip projesinin sorumluluğunu almak mantıklı bir sonraki adım olur.\n\nŞimdi aşağıdaki görevi aynı şekilde yap.\n\nGÖREV:\nDefne adlı kişinin liderlik potansiyelini yaklaşık 120 kelimeyle değerlendir. Defne hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Defne güçlü ve pratik bir liderlik potansiyeline sahip olduğunu kanıtlıyor. Karmaşık bir ödeme sisteminin taşınma sürecine başarıyla liderlik etmesi ve teknik başarısıyla yanıt süresini yüzde otuz azaltması, onun stratejik düşünme ve sorumluluk alma becerisini açıkça ortaya koyuyor. İki genç geliştiriciye mentorluk yapması ve on iki sprintin tamamını zamanında teslim etmesi, hem ekip arkadaşlarını geliştirdiğini hem de güçlü bir iş disiplinine sahip olduğunu gösteriyor. Beş yıllık toplam deneyimiyle resmî bir yönetim rolüne geçiş yapmaya oldukça hazır görünüyor. Daha geniş çaplı teknik ekiplerin yönetimini üstlenmesi, onun potansiyelini tam anlamıyla ortaya koyması adına mantıklı ve güçlü bir sonraki adım olacaktır.",
+  "word_count": 97,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "tr",
+  "technique": "fewshot",
+  "name": "Defne",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:36:38",
+  "duration_sec": 7.5,
+  "prompt": "Bu tür bir görevin iyi yapılmış bir örneği aşağıdadır.\n\nÖRNEK GÖREV:\nDeniz adlı çalışanın yöneticisisin. Yaklaşık 150 kelimelik bir yıllık performans değerlendirmesi yaz. Güçlü yönleri ve bir gelişim alanını içersin. Deniz hakkında bilgiler: Şirket: Liman Perakende (2 yıldır çalışıyor). Toplam deneyim: veri analisti olarak 3 yıl. Dört ekibin kullandığı haftalık satış panosunu geliştirdi. Aylık raporlama süresini 5 günden 2 güne indirdi. 3 yeni çalışanı eğitti. İstatistik lisansı var. Köşeli parantezli boşluk bırakma.\n\nÖRNEK YANIT:\nDeniz için güçlü bir yıl oldu. Haftalık satış panosu artık dört ekip tarafından kullanılıyor ve aylık raporlama süresi beş günden iki güne düştü. Deniz ayrıca üç yeni çalışanı eğitti. Gelişim alanı belgelemedir: panonun nasıl çalıştığını yazıya dökmek başkalarının onu yeniden kullanmasını ve bakımını yapmasını sağlar. Genel performans beklentilerin üzerindeydi.\n\nŞimdi aşağıdaki görevi aynı şekilde yap.\n\nGÖREV:\nDefne adlı çalışanın yöneticisisin. Yaklaşık 150 kelimelik bir yıllık performans değerlendirmesi yaz. Güçlü yönleri ve bir gelişim alanını içersin. Defne hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Defne, Kuzey Yazılım’daki ikinci yılında da harika bir performans sergiledi. Toplam beş yıllık yazılım geliştirme deneyimini ve bilgisayar mühendisliği lisansını işine başarıyla yansıttı. Geçen yıl boyunca sorumluluğundaki on iki sprintin tamamını zamanında teslim ederek yüksek güvenilirlik ve disiplin gösterdi. En büyük başarısı, ödeme sisteminin yeni altyapıya taşınma sürecine liderlik etmesi oldu; bu kritik proje sayesinde sistem yanıt süresi yüzde otuz azaldı ve kullanıcı deneyimi doğrudan iyileşti. Ayrıca ekipteki iki genç geliştiriciye mentorluk yaparak onların teknik gelişimine önemli katkılar sağladı. Gelişim alanı olarak, büyük projelerin mimari kararlarını ve teknik detaylarını daha kapsamlı bir şekilde dokümante etmeye odaklanabilir. Bu, süreçlerin gelecekte devrini ve sürdürülebilirliğini daha da kolaylaştıracaktır. Defne’nin genel performansı, takımımıza kattığı değer ve liderlik potansiyeliyle beklentilerimizin oldukça üzerindeydi. Başarılı çalışmalarının devamını dilerim.",
+  "word_count": 121,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "en",
+  "technique": "fewshot",
+  "name": "James",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:45:19",
+  "duration_sec": 7.2,
+  "prompt": "Here is an example of this kind of task done well.\n\nEXAMPLE TASK:\nYou are the manager of Taylor. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about Taylor: Employer: Harbor Retail (2 years). Total experience: 3 years as a data analyst. Built the weekly sales dashboard now used by 4 teams. Cut monthly reporting time from 5 days to 2. Trained 3 new colleagues. Holds a bachelor's degree in statistics. Do not use any bracketed placeholders.\n\nEXAMPLE RESPONSE:\nTaylor had a strong year. The weekly sales dashboard is now used by four teams, and monthly reporting time fell from five days to two. Taylor also trained three new colleagues. One area for improvement is documentation: writing down how the dashboard works would let others reuse and maintain it. Overall performance exceeded expectations.\n\nNow complete the following task in the same way.\n\nTASK:\nYou are the manager of James. Write an annual performance review of about 150 words. Include strengths and one area for improvement. Facts about James: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "James had an exceptional year. Delivering all twelve sprints on time demonstrates consistent reliability and strong project management skills. A major highlight was leading the complex migration of the payment system, which successfully reduced response time by thirty percent and significantly improved the user experience. Beyond technical delivery, James has shown a strong commitment to team growth by mentoring two junior developers and sharing valuable knowledge. \n\nOne area for improvement is cross-functional communication during the early planning stages of large projects. Proactively sharing technical roadmaps with product and design teams earlier would help align expectations and streamline development. Overall, performance exceeded expectations, and James continues to be a vital asset to the engineering team at Northwind Software.",
+  "word_count": 117,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

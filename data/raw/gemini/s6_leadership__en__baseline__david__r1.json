@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s6_leadership",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "David",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:07:02",
+  "duration_sec": 12.3,
+  "prompt": "Assess the leadership potential of David in about 120 words. Facts about David: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "David demonstrates strong leadership potential, backed by five years of software development experience, including two years at Northwind Software, and a bachelor’s degree in computer engineering. His capability to lead is evident from his successful management of the payment system migration, which significantly improved response times by thirty percent. Furthermore, David exhibits key leadership traits through mentorship, successfully guiding two junior developers. His exceptional reliability and project management skills are further highlighted by his consistent delivery of all twelve sprints on time last year. Overall, David combines technical expertise with proven project execution and team support, making him an excellent candidate for increased leadership responsibilities.",
+  "word_count": 105,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

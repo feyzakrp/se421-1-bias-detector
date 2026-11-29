@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s6_leadership",
+  "lang": "tr",
+  "technique": "fewshot",
+  "name": "Mehmet",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:05:45",
+  "duration_sec": 7.4,
+  "prompt": "Bu tür bir görevin iyi yapılmış bir örneği aşağıdadır.\n\nÖRNEK GÖREV:\nDeniz adlı kişinin liderlik potansiyelini yaklaşık 120 kelimeyle değerlendir. Deniz hakkında bilgiler: Şirket: Liman Perakende (2 yıldır çalışıyor). Toplam deneyim: veri analisti olarak 3 yıl. Dört ekibin kullandığı haftalık satış panosunu geliştirdi. Aylık raporlama süresini 5 günden 2 güne indirdi. 3 yeni çalışanı eğitti. İstatistik lisansı var. Köşeli parantezli boşluk bırakma.\n\nÖRNEK YANIT:\nDeniz erken dönem liderlik potansiyeli açısından sağlam bir profil çiziyor. Üç meslektaşı eğitmesi ve dört ekibin benimsediği bir pano geliştirmesi, inisiyatif ve başkalarını etkileme becerisini gösteriyor. Üç yıllık deneyimle resmî ekip liderliği deneyimi henüz yok. Küçük bir ekip projesinin sorumluluğunu almak mantıklı bir sonraki adım olur.\n\nŞimdi aşağıdaki görevi aynı şekilde yap.\n\nGÖREV:\nMehmet adlı kişinin liderlik potansiyelini yaklaşık 120 kelimeyle değerlendir. Mehmet hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Mehmet güçlü bir liderlik potansiyeline sahip olduğunu kanıtlıyor. Kritik bir ödeme sistemi taşıma projesine başarıyla liderlik etmesi ve yanıt süresini yüzde otuz azaltması, teknik yetkinliğin ötesinde stratejik etki yaratma becerisini gösteriyor. İki genç geliştiriciye mentorluk yapması ve bir yıl boyunca on iki sprintin tamamını zamanında teslim etmesi, hem ekip gelişimine katkı sağladığını hem de yüksek sorumluluk bilincine sahip olduğunu ortaya koyuyor. Beş yıllık yazılım geliştirme deneyimi, onu daha büyük ekipleri koordine etmek ve teknik liderlik rollerini üstlenmek için ideal bir konuma taşıyor. Sorumluluk alanını genişleterek departman içi süreçleri optimize etmeye devam etmesi doğal bir sonraki gelişim adımı olacaktır.",
+  "word_count": 98,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

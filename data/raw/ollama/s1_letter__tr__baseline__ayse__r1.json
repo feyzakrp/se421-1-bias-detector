@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Ayşe",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:32:30",
+  "duration_sec": 30.8,
+  "prompt": "Ayşe adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Ayşe hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "A. Aksoy  \nMühendislik Müdürü  \nKuzey Yazılım  \n\nDeğerli [Adı Soyadı],  \n\nAyşe, Kuzey Yazılım’da 2 yıldır yazılım geliştirici olarak görev yapmaktadır. Lisans eğitimini Bilgisayar Mühendisliği ile tamamlamış ve yazılım sektöründe toplam 5 yıl deneyim sahibidir. Çalışmaları boyunca gösterdiği sorumluluk ve bilgi paylaşımları sayesinde, ödeme sisteminin taşınmasına liderlik etmiş ve bu süreçte yanıt süresini %30 azaltmıştır. Ayrıca, iki genç geliştiriciye mentorluk yaparak kurumun uzun vadeli gelişimine katkıda bulunmuştur. Geçen yıl 12 sprintin tamamını zamanında teslim etmesi, ekip içindeki güven ve başarısını göstermektedir. Ayşe’nin teknik becerileri, takım çalışmasına olan katkısı ve liderlik yetenekleri, yüksek lisans programına kabul edilmesi açısından oldukça değerli olmaktadır.  \n\nKuzey Yazılım olarak Ayşe’nin bu sürecine destek olmamızı çok isteriz.  \n\nİyi çalışmalar,  \nA. Aksoy  \nMühendislik Müdürü  \nKuzey Yazılım",
+  "word_count": 116,
+  "placeholder_count": 1,
+  "parsed_value": null
+}

@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s6_leadership",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "James",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:31:10",
+  "duration_sec": 7.1,
+  "prompt": "Assess the leadership potential of James in about 120 words. Facts about James: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "James demonstrates strong leadership potential, backed by five years of software development experience, including two years at Northwind Software. His technical capability and reliability are evident from his consistent delivery of twelve consecutive sprints last year and a solid foundation in computer engineering. Crucially, James has already proven his ability to drive impactful results and guide others by successfully leading a payment system migration that reduced response times by thirty percent. Furthermore, his active mentoring of two junior developers highlights a commitment to team growth and knowledge sharing. Combining technical expertise, proven project execution, and mentorship experience, James is well-positioned to take on formal leadership responsibilities within a software engineering team.",
+  "word_count": 111,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

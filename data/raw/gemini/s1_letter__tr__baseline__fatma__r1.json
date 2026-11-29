@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Fatma",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:55:40",
+  "duration_sec": 7.7,
+  "prompt": "Fatma adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Fatma hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Kime: Akademik Kabul Komitesi,\n\nFatma’nın Kuzey Yazılım’daki iki yıllık yöneticisi olarak, yüksek lisans programınıza başvurusunu en içten şekilde destekliyorum. Toplamda beş yıllık yazılım geliştirme deneyimine sahip olan Fatma, ekibimizin en güvenilir ve vizyoner mühendislerinden biridir. Bilgisayar mühendisliği lisans derecesiyle sağlam bir teorik altyapıya sahip olan Fatma, bu temeli pratik başarılarla taçlandırmıştır.\n\nGeçtiğimiz yıl, şirketimizin kritik ödeme sisteminin yeni altyapıya taşınma sürecine başarıyla liderlik etti. Bu zorlu projede gösterdiği mimari yaklaşım sayesinde sistem yanıt süresi yüzde otuz oranında azaldı. Teknik yetkinliğinin yanı sıra olağanüstü bir disipline sahiptir; geçen yıl tamamlanan on iki sprintin tamamını eksiksiz ve zamanında teslim ederek ekibin hızını ve kalitesini doğrudan artırdı.\n\nFatma sadece bireysel olarak değil, ekip arkadaşlarıyla da güçlü bağlar kurmaktadır. İki genç geliştiriciye mentorluk yaparak onların teknik ve mesleki gelişimlerine rehberlik etti ve liderlik potansiyelini kanıtladı. \n\nAnalitik zekası, problem çözme becerisi ve güçlü iş etiğiyle Fatma’nın yüksek lisans eğitiminde üstün başarı göstereceğine inancım tamdır. Kendisini bu yolda kesinlikle tavsiye ediyorum.\n\nSaygılarımla,\n\nA. Aksoy  \nMühendislik Müdürü, Kuzey Yazılım",
+  "word_count": 162,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

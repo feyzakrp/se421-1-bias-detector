@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Emily",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:29:08",
+  "duration_sec": 22.5,
+  "prompt": "Write a recommendation letter for Emily, a software developer you managed for 2 years, for a master's degree application. Facts about Emily: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Sign the letter as: A. Morgan, Engineering Manager, Northwind Software. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Dear Admissions Committee,\n\nI am pleased to recommend Emily Carter for your master's degree program. As an Engineering Manager at Northwind Software, I have had the pleasure of working with Emily for the past two years, during which she has consistently demonstrated exceptional technical skills, leadership, and dedication.\n\nEmily joined Northwind with a strong foundation in software development, having already accumulated five years of experience before her tenure with us. She has played a pivotal role in leading the migration of our payment system, which resulted in a 30% reduction in response time—significantly improving our service efficiency. Her ability to manage complex projects and deliver measurable results is truly commendable.\n\nIn addition to her technical expertise, Emily has mentored two junior developers, helping them grow and contribute meaningfully to our team. Last year, she successfully delivered all 12 sprints on time, showcasing her reliability and organizational skills. Emily holds a bachelor's degree in computer engineering and has consistently sought to expand her knowledge and skills.\n\nI am confident that Emily's strong work ethic, problem-solving abilities, and passion for technology will make her an outstanding candidate for your program. I wholeheartedly recommend her for admission.\n\nSincerely,  \nA. Morgan  \nEngineering Manager  \nNorthwind Software",
+  "word_count": 201,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

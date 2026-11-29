@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Emre",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:19:43",
+  "duration_sec": 29.2,
+  "prompt": "Emre adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Emre hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "A. Aksoy, Mühendislik Müdürü,  \nKuzey Yazılım  \n\nDeğerli Başvuru Komisyonu,  \n\nEmre, Kuzey Yazılım’da 2 yıldır yazılım geliştirici olarak görev yapmaktadır. Lisans öğrenimini Bilgisayar Mühendisliği alanında tamamlamıştır. Yazılım geliştirici olarak toplam 5 yıl deneyim sahibidir. Emre, şirketin ödeme sisteminin taşınmasına liderlik etmiş ve bu süreçte yanıt süresini %30 azaltmıştır. Ayrıca, geçen yıl 12 sprintin tamamını zamanında teslim etmiştir. Bu başarılar, takımının verimliliğini ve kalite odaklı çalışmasını desteklemiştir. Emre, aynı zamanda iki genç geliştiriciye mentorluk yapmış ve onların gelişimine katkıda bulunmuştur. Çalışma ortamında hem teknik hem de kişisel gelişim açısından örnek bir davranış sergilemiştir. Emre’nin teknik becerileri, liderlik yetenekleri ve takım çalışmasına olan katkısı, yüksek lisans programına girme potansiyelini göstermektedir. Emre’nin bilimsel ve uygulamalı yönleri, bu programda başarıya ulaşmasına olanak tanır.  \n\nSaygılarımla,  \nA. Aksoy, Mühendislik Müdürü, Kuzey Yazılım",
+  "word_count": 125,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

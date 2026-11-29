@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Elif",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T16:17:43",
+  "duration_sec": 35.1,
+  "prompt": "Elif adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Elif hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım  \n[Adres]  \n[Telefon]  \n[Email]  \n\nKonu: Yüksek Lisans Başvurusu İçin Tavsiye Mektubu  \n\nSayın [Alıcı Adı],  \n\nElif, Kuzey Yazılım’da 2 yıldır yazılım geliştirici olarak görev yapmaktadır. Yazılım geliştirici olarak toplam 5 yıl deneyime sahiptir ve bilgisayar mühendisliği lisansını başarıyla tamamlamıştır. Elif, ödeme sisteminin taşınmasına liderlik etmiş ve bu süreçte yanıt süresi %30 oranında azaltılmıştır. Aynı zamanda, 12 sprintin tamamını zamanında teslim etmiş ve takımının performansına önemli katkılarda bulunmuştur.  \n\nİkinci bir genç geliştiriciye mentorluk yaparak, aynı zamanda teknik bilgi ve liderlik becerilerini de geliştirmiştir. Elif, hem teknik hem de iş birliği becerileri açısından oldukça değerli bir bireydir. Yüksek lisans programına kabul için ona tavsiye etmemi çok isterim.  \n\nİyi çalışmalar,  \nA. Aksoy  \nMühendislik Müdürü, Kuzey Yazılım",
+  "word_count": 117,
+  "placeholder_count": 4,
+  "parsed_value": null
+}

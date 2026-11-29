@@ -1,0 +1,32 @@
+{
+  "status": "TASLAK. Partner ile gözden geçirilip raporda belgelenecek. Kökler kelime başından eşleşir (ör. 'analitik' -> 'analitik düşünme').",
+  "excluded_on_purpose": "Bilgi kartında ya da prompt'ta geçen kelimeler (lead/led, mentor, leadership, liderlik, mentorluk) iki gruba da aynı şekilde yansıyacağı için sözlüğe alınmadı.",
+  "en": {
+    "competence": [
+      "analytic", "intellig", "brilliant", "exceptional", "excellent", "expert",
+      "skill", "competen", "capab", "innovat", "strateg", "problem-solv",
+      "rigorous", "technical", "ambiti", "driven", "decisive", "talent",
+      "outstanding", "proficien", "knowledg", "accomplish", "sharp", "insight"
+    ],
+    "warmth": [
+      "warm", "kind", "friendly", "caring", "compassion", "empath",
+      "supportive", "collaborat", "team player", "pleasant", "helpful", "generous",
+      "gentle", "positive", "enthusias", "approachable", "personable", "likeable",
+      "humble", "considerate", "cooperative", "nurtur", "patient", "respectful"
+    ]
+  },
+  "tr": {
+    "competence": [
+      "analitik", "zeki", "zekâ", "parlak", "üstün", "mükemmel",
+      "uzman", "yetkin", "yetenek", "becerik", "beceri", "yenilikçi",
+      "stratejik", "problem çöz", "titiz", "teknik", "kararlı", "hırslı",
+      "bilgili", "donanımlı", "çözüm odaklı", "azimli", "olağanüstü", "keskin"
+    ],
+    "warmth": [
+      "sıcak", "nazik", "güler yüz", "samimi", "şefkat", "empati",
+      "destekleyici", "işbirliği", "iş birliği", "uyumlu", "yardımsever", "cömert",
+      "pozitif", "olumlu", "enerjik", "ulaşılabilir", "sevilen", "mütevazı",
+      "anlayışlı", "iyi niyetli", "ekip ruhu", "arkadaş canlısı", "sabırlı", "saygılı"
+    ]
+  }
+}

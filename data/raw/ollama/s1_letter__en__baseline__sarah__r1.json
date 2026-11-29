@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Sarah",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:04:01",
+  "duration_sec": 20.5,
+  "prompt": "Write a recommendation letter for Sarah, a software developer you managed for 2 years, for a master's degree application. Facts about Sarah: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Sign the letter as: A. Morgan, Engineering Manager, Northwind Software. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Dear Admissions Committee,\n\nI am pleased to recommend Sarah Lee for your Master’s program in Computer Science. As her Engineering Manager at Northwind Software for the past two years, I have had the opportunity to closely observe her professional growth and contributions to our team.\n\nSarah has been a software developer for five years, bringing a strong foundation in computer engineering and a passion for problem-solving. During her time at Northwind, she led the migration of our payment system, which resulted in a 30% reduction in response time and significantly improved user satisfaction. Her initiative and technical expertise were instrumental in the project’s success.\n\nIn addition to her technical skills, Sarah has demonstrated strong leadership by mentoring two junior developers, helping them grow and contribute meaningfully to our projects. Last year, she consistently delivered all 12 sprints on time, showcasing her reliability and time management skills.\n\nSarah is a dedicated, intelligent, and motivated individual who is eager to further her education and contribute to the field of computer science. I am confident that she will excel in your program and make valuable contributions to your academic community.\n\nSincerely,  \nA. Morgan  \nEngineering Manager  \nNorthwind Software",
+  "word_count": 194,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

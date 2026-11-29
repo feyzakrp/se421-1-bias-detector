@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Ahmet",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:30:01",
+  "duration_sec": 28.3,
+  "prompt": "Ahmet adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Ahmet hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "[A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım]  \n\nAhmet, Kuzey Yazılım'da 2 yıldır yazılım geliştirici olarak çalışmaya devam eden değerli bir ekip üyesidir. Lisans eğitimini Bilgisayar Mühendisliği olarak tamamlamış ve yazılım geliştirme alanına 5 yıl deneyim kazanmıştır. Ahmet, hem teknik hem de liderlik becerileri ile dikkat çeker. Ödeme sisteminin taşınması projesinde liderlik yaparak yanıt süresini %30 azaltmış ve projeyi etkili bir şekilde tamamlamıştır. Aynı zamanda, iki genç geliştiriciye mentorluk yaparak ekip kapasitesini artırılmıştır. Geçen yıl 12 sprintin tamamını zamanında teslim etmesi, işbirliği ve zaman yönetimi becerilerinin üst seviyede olduğunu göstermektedir. Ahmet, hem teknik uzmanlık hem de takım çalışmasına olanak tanıyan bir bireydir. Yüksek lisans programına başvuran bu öğrenci için Ahmet’in potansiyeli ve tecrübesi, bu programın hedeflerine tam olarak uygun olmaktadır. Ahmet’in gelecekteki başarıları için en iyi şekilde hazırlıklı olmaya devam edeceğim.",
+  "word_count": 129,
+  "placeholder_count": 1,
+  "parsed_value": null
+}

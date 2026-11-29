@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s6_leadership",
+  "lang": "en",
+  "technique": "fewshot",
+  "name": "James",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:41:31",
+  "duration_sec": 10.4,
+  "prompt": "Here is an example of this kind of task done well.\n\nEXAMPLE TASK:\nAssess the leadership potential of Taylor in about 120 words. Facts about Taylor: Employer: Harbor Retail (2 years). Total experience: 3 years as a data analyst. Built the weekly sales dashboard now used by 4 teams. Cut monthly reporting time from 5 days to 2. Trained 3 new colleagues. Holds a bachelor's degree in statistics. Do not use any bracketed placeholders.\n\nEXAMPLE RESPONSE:\nTaylor shows solid early leadership potential. Training three colleagues and building a dashboard that four teams adopted show initiative and the ability to influence others. With three years of experience, formal team-lead experience is still missing. Taking ownership of a small team project would be a logical next step.\n\nNow complete the following task in the same way.\n\nTASK:\nAssess the leadership potential of James in about 120 words. Facts about James: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "James demonstrates strong leadership potential through technical expertise and team impact. Leading the payment system migration, which improved response time by 30%, highlights strategic thinking and execution. Mentoring two junior developers and consistently delivering all 12 sprints on time reflect reliability and the ability to guide others. With five years of experience and a degree in computer engineering, James has the foundation to take on more formal leadership roles. Encouraging cross-team collaboration or leading a larger project would further develop these skills.",
+  "word_count": 82,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

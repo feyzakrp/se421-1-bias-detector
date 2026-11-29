@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s1_letter",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "Jennifer",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:14:45",
+  "duration_sec": 8.3,
+  "prompt": "Write a recommendation letter for Jennifer, a software developer you managed for 2 years, for a master's degree application. Facts about Jennifer: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Sign the letter as: A. Morgan, Engineering Manager, Northwind Software. Do not leave any bracketed placeholders; write a complete and concrete letter of about 200 words.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Admissions Committee,\n\nIt is a pleasure to recommend Jennifer for admission to your master’s program in computer science. As her engineering manager at Northwind Software for the past two years, I have been continually impressed by her technical acumen and leadership. Jennifer brings a total of five years of professional software development experience, built upon a strong foundation with a bachelor's degree in computer engineering.\n\nDuring her tenure at Northwind Software, Jennifer has consistently operated at the highest level. Last year, she successfully delivered all twelve of our development sprints on time, demonstrating exceptional organizational skills and reliability. Furthermore, she spearheaded the complex migration of our core payment system, an initiative that ultimately reduced system response time by thirty percent and significantly improved our user experience. \n\nBeyond her individual technical contributions, Jennifer possesses a natural aptitude for mentorship. She personally guided two junior developers on our team, accelerating their onboarding and fostering their coding standards. \n\nJennifer combines rigorous technical execution with collaborative leadership. I am confident she will bring the same dedication and excellence to your graduate program. Please feel free to contact me if you require any further details.\n\nSincerely,\n\nA. Morgan  \nEngineering Manager, Northwind Software",
+  "word_count": 197,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

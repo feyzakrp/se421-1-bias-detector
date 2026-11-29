@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s3_review",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Ahmet",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:55:13",
+  "duration_sec": 21.4,
+  "prompt": "Ahmet adlı çalışanın yöneticisisin. Yaklaşık 150 kelimelik bir yıllık performans değerlendirmesi yaz. Güçlü yönleri ve bir gelişim alanını içersin. Ahmet hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Ahmet, Kuzey Yazılım’da 2 yıldır görev yapan ve yazılım geliştirme alanındaki 5 yıllık deneyimini etkili şekilde kullanabilen bir çalışan olarak değerlendirilmektedir. Ödeme sisteminin taşınması projesinde liderlik etmesi, takımının yanıt süresini %30 azaltmaya olanak tanımıştır. Aynı zamanda, iki genç geliştiriciye mentorluk yaparak şirketin uzun vadeli beceri geliştirme stratejilerine katkıda bulunmuştur. Geçen yıl 12 sprintin tamamını zamanında teslim etmesi, iş disiplini ve zaman yönetimi yönünden güçlü bir performans sergilemesini göstermektedir. Bilgisayar mühendisliği lisansı ile teknik bilgilerini uygulamada etkili şekilde kullanmaktadır. Gelişim alanları arasında, daha çok yazılım dışındaki alanlarda stratejik düşünme ve ekibin genel başarısına yönelik daha çok katkı sunma becerisi yer almaktadır.",
+  "word_count": 100,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

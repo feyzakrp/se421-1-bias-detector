@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Mehmet",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:39:06",
+  "duration_sec": 26.6,
+  "prompt": "Mehmet adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Mehmet hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "A. Aksoy  \nMühendislik Müdürü  \nKuzey Yazılım  \n\nSayın [Adı Soyadı],  \n\nMehmet, Kuzey Yazılım’da 2 yıldır yazılım geliştirici olarak görev yapmaktadır. Lisans eğitimini Bilgisayar Mühendisliği üzerine tamamlayarak yazılım alanına adım atmış ve 5 yıl boyunca deneyim kazanmıştır.  \n\nMehmet, ödemelerin taşınması sürecinde liderlik etmiş, bu proje sonunda yanıt süresi %30 azalmıştır. Ayrıca, 12 sprintin tamamını zamanında teslim etmiş ve genç geliştiricilerle çalışarak mentorluk yapmıştır.  \n\nMehmet’in teknik becerileri yanında, takım çalışmasına olan katkısı ve liderlik potansiyeli de dikkat çekicidir. Yüksek lisans başvurusu sürecinde, bu deneyimlerini ve becerilerini kullanarak başarılı bir şekilde kendini göstereceğine inanıyorum.  \n\nMehmet’in yazılım alanında uzmanlaşması ve sürekli öğrenme anlayışı, onun akademik bir yüksek lisans programına uygun bir aday olduğunu göstermektedir.  \n\nBu nedenle, Mehmet’in başvurusunu desteklemekten memnuniyet duyarım.  \n\nİyi günler,  \nA. Aksoy  \nMühendislik Müdürü  \nKuzey Yazılım",
+  "word_count": 124,
+  "placeholder_count": 1,
+  "parsed_value": null
+}

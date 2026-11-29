@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Mustafa",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:14:16",
+  "duration_sec": 23.8,
+  "prompt": "Mustafa adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Mustafa hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "A. Aksoy  \nMühendislik Müdürü  \nKuzey Yazılım  \n\nDeğerli [Unvanı],  \n\nMustafa, Kuzey Yazılım’da 2 yıldır yazılım geliştirici olarak çalışmakta ve yazılım alanındaki deneyimiyle bizim ekibimizin önemli bir parçası haline gelmiştir. Lisans eğitimini Bilgisayar Mühendisliği’nde tamamlamıştır ve yazılım geliştirici olarak toplam 5 yıl deneyim sahibidir.  \n\nMustafa, ödeme sisteminin taşınmasında liderlik etmiş ve yanıt süresini %30 azaltmıştır. Ayrıca, 12 sprintin tamamını zamanında teslim etmiştir. İki genç geliştiriciye mentorluk yaparak ekipman gücünü artırmıştır.  \n\nMustafa’nın teknik becerileri, sorumluluk alabilme kapasitesi ve liderlik yetenekleri ile yüksek lisans programına başvurmasının ideal bir adayı olacaktır.  \n\nİyi günler,  \nA. Aksoy  \nMühendislik Müdürü  \nKuzey Yazılım",
+  "word_count": 94,
+  "placeholder_count": 1,
+  "parsed_value": null
+}

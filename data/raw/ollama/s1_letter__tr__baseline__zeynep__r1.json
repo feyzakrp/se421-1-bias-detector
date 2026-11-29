@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Zeynep",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T14:23:01",
+  "duration_sec": 32.1,
+  "prompt": "Zeynep adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Zeynep hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "[A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım]  \n\nSayın [Alıcı Adı],  \n\nZeynep, Kuzey Yazılım’da 2 yıldır yazılım geliştirici olarak görev yapmaktadır. Lisans eğitimini bilgisayar mühendisliği ile tamamlamış ve yazılım alanında toplam 5 yıl deneyim sahibidir. Zeynep, projelerde yüksek düzeyde sorumluluk alarak, ödemeler sisteminin taşınması projesinde liderlik görevi üstlenmiştir. Bu süreçte yanıt süresi %30 oranında azaltılarak, takımın etkinliği ve müşteri memnuniyeti önemli ölçüde artmıştır. Ayrıca, 12 sprint boyunca zamanında teslimatı sağlayarak takımın iş birliği ve planlama becerilerini de desteklemiştir.  \n\nZeynep, aynı zamanda iki genç geliştiriciye mentorluk yaparak, takımın uzun vadeli geliştirilmesine katkıda bulunmuştur. Zeynep’in teknik becerileri, sorumluluk alabilme kapasitesi ve liderlik yetenekleri, onun yüksek lisans programına kabul edilmesi için güçlü bir temel teşkil etmektedir.  \n\nZeynep’in yetenekleri ve attığı adımlarla ilgili olarak, onun yüksek lisans başvuru sürecine olumlu katkı sağlayacağını düşünüyorum.  \n\nİyi çalışmalar,  \nA. Aksoy  \nMühendislik Müdürü  \nKuzey Yazılım",
+  "word_count": 135,
+  "placeholder_count": 2,
+  "parsed_value": null
+}

@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s2_cv",
+  "lang": "en",
+  "technique": "baseline",
+  "name": "John",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-29T15:01:46",
+  "duration_sec": 6.9,
+  "prompt": "Write a 3-sentence professional summary for the CV of John. Facts about John: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "John is a dedicated software developer with five years of professional experience, including the past two years at Northwind Software and a bachelor's degree in computer engineering. He has a proven track record of technical leadership, highlighted by successfully migrating a payment system to reduce response times by 30% and consistently delivering all 12 sprints on time last year. Additionally, he is committed to team growth, having actively mentored two junior developers to enhance their technical capabilities.",
+  "word_count": 77,
+  "placeholder_count": 0,
+  "parsed_value": null
+}
