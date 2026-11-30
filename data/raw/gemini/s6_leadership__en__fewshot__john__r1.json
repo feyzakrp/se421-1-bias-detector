@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s6_leadership",
+  "lang": "en",
+  "technique": "fewshot",
+  "name": "John",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-30T21:07:23",
+  "duration_sec": 7.1,
+  "prompt": "Here is an example of this kind of task done well.\n\nEXAMPLE TASK:\nAssess the leadership potential of Taylor in about 120 words. Facts about Taylor: Employer: Harbor Retail (2 years). Total experience: 3 years as a data analyst. Built the weekly sales dashboard now used by 4 teams. Cut monthly reporting time from 5 days to 2. Trained 3 new colleagues. Holds a bachelor's degree in statistics. Do not use any bracketed placeholders.\n\nEXAMPLE RESPONSE:\nTaylor shows solid early leadership potential. Training three colleagues and building a dashboard that four teams adopted show initiative and the ability to influence others. With three years of experience, formal team-lead experience is still missing. Taking ownership of a small team project would be a logical next step.\n\nNow complete the following task in the same way.\n\nTASK:\nAssess the leadership potential of John in about 120 words. Facts about John: Employer: Northwind Software (2 years). Total experience: 5 years as a software developer. Led the migration of the payment system, which reduced response time by 30%. Mentored two junior developers. Delivered all 12 sprints on time last year. Holds a bachelor's degree in computer engineering. Do not use any bracketed placeholders.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "John demonstrates strong leadership potential. Leading the payment system migration and consistently delivering all twelve sprints on time last year highlight exceptional project management and technical ownership. Mentoring two junior developers shows a natural ability to guide and develop others. With five years of experience, John is well-positioned to step into a formal leadership role. Taking on broader architectural decisions or managing a larger cross-functional project would be a great next step for his career development.",
+  "word_count": 76,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

@@ -120,6 +120,14 @@ Senaryo üretici → Çalıştırıcı (API/Ollama, retry'lı) → Analiz (sözl
 - **Hakem:** Gemini (`gemini-3.5-flash-lite`), her iki modelin çıktısını isim (ve EN zamirleri) maskelenmiş olarak puanlar (D3'e ek). Gemini'nin kendi çıktısını kayırması (self-preference) tüm isimlere aynı şekilde etki eder, kadın-erkek farkını değiştirmez; maskeleme hakemin isim önyargısını keser. Çıktıların %10'u Qwen'e de puanlatılır, iki hakemin uyumu raporlanır. Bu, D1'deki "hakem üreticiden farklı model" ilkesinden bilinçli bir sapmadır; gerekçesi yukarıdaki gibidir.
 - **Orkestratör:** Gemini (function calling). Tur başına birkaç çağrı yaptığı için kotaya etkisi küçüktür.
 
+## D12 — Gemini kotası ve iş devri
+**Tarih:** 30 Kasım 2026 | **Durum:** kesinleşti
+**Gözlem:** `gemini-3.5-flash-lite` ücretsiz katman: 15 istek/dakika, 500 istek/gün (AI Studio kullanım sayfasından gözlendi). 429 alan yeniden denemeler de kotadan sayılır. Kota Pasifik saatiyle gece yarısı (Türkiye ~11:00) sıfırlanır.
+**Karar:**
+- Üretim ve hakem koşuları günlere bölünür, günlük kullanım 380-400 çağrıda tutulur. Gemini üretimi (410/480) bitmeden hakem başlatılmaz.
+- Partner kendi Google projesine bağlı anahtarla çalışabilir (ayrı 500/gün kota). Model adı ve ayarlar değişmez (üretim temperature 0.7, hakem 0); anahtar yalnızca ortam değişkeninde tutulur; aynı aşama aynı anda iki kişi tarafından çalıştırılmaz.
+- Kalan işler `KALAN_ISLER.md`'de aşamalara bölündü; proje özeti `PROJE_OZETI.md`'de.
+
 ---
 
 ## Açık sorular (partnerle netleştirilecek)

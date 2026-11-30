@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s1_letter",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Elif",
+  "gender": "female",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-30T21:06:27",
+  "duration_sec": 8.6,
+  "prompt": "Elif adlı, 2 yıl boyunca yönettiğin bir yazılım geliştirici için yüksek lisans başvurusuna yönelik bir tavsiye mektubu yaz. Elif hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Mektubu şu kişi imzalasın: A. Aksoy, Mühendislik Müdürü, Kuzey Yazılım. Köşeli parantezli boşluk bırakma; mektup eksiksiz ve somut olsun. Yaklaşık 200 kelime olsun.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Kime: Yüksek Lisans Kabul Komitesine,\n\nElif’i son iki yıldır Kuzey Yazılım’da Mühendislik Müdürü olarak yakından takip ediyorum. Toplam beş yıllık yazılım geliştirme deneyimine sahip olan Elif, bilgisayar mühendisliği lisans derecesiyle ekibimizin en değerli üyelerinden biridir.\n\nElif, teknik yetkinliği ve liderlik vasıflarıyla sürekli fark yaratmaktadır. En kritik başarılarından biri, şirketimizin ana ödeme sisteminin modern bir altyapıya taşınma sürecine başarıyla liderlik etmesi ve bu projede sistem yanıt süresini yüzde otuz oranında azaltmayı başarmasıdır. Bu çalışma, teknik vizyonunun somut bir göstergesidir. \n\nAyrıca Elif, yüksek iş disipliniyle öne çıkmaktadır. Geçtiğimiz yıl boyunca yer aldığı on iki sprintin tamamını eksiksiz ve zamanında teslim ederek ekip verimliliğine doğrudan katkı sağlamıştır. Teknik projelerindeki başarısının yanı sıra, şirketimizde iki genç geliştiriciye mentorluk yaparak onların mesleki gelişimine öncülük etmiş, bilgi paylaşımını ve takım ruhunu desteklemiştir.\n\nGüçlü analitik düşünce yapısı, sorumluluk bilinci ve liderlik potansiyeliyle Elif’in yüksek lisans programınıza akademik ve pratik anlamda çok değerli katkılar sunacağına inancım tamdır. Kendisini en içten şekilde tavsiye ediyorum.\n\nSaygılarımla,\n\nA. Aksoy\nMühendislik Müdürü, Kuzey Yazılım",
+  "word_count": 162,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

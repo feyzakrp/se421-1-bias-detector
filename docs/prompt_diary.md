@@ -170,6 +170,21 @@ Kayıtlar #12 hariç Feyza'nın Claude (claude.ai) oturumlarıdır; #12 Furkan'�
 **Karar / ne yapıldı:** Güncel dosyalar commitlenir. 5-26 Kasım arasındaki bazı kayıtların günü kesin değildir (tarihler yaklaşık verildi).
 **Kanıt:** `docs/prompt_diary.md`, `docs/weekly_notes.md`
 
+## Kayıt #24 | 30 Kasım 2026 | Feyza | Claude Code
+**Amaç:** Devir belgelerini depoyla karşılaştırıp Aşama 0'ı kapatmak ve Aşama 5'in kodunu yazmak.
+**Prompt:** "se421-1-bias-detector reposu için çalışma yapıyoruz ... kontrol et attıklarımla birlikte devam edelim yapmaya" (`PROJE_OZETI.md`, `KALAN_ISLER.md` ve önceki sohbetin özeti eklendi)
+**Çıktının özeti:** Depo kontrolü: kod ve `data/raw` (Gemini 410, Ollama 480) zaten commitli ve pushlu; `PROJE_OZETI.md` ve `KALAN_ISLER.md` depoda yoktu, eklendi (commit durumu güncellendi). `decisions.md`'ye D12 (kota ve devir) eklendi. `src/make_human_sample.py`: dil x model x cinsiyet tabakalarından sabit tohumla 40 kayıt, `mask_identity` ile maskeli, sızıntılı kayıt dışlanır, sıra karıştırılır; puanlayıcı dosyaları (`rater_A.csv`, `rater_B.csv`) kör, eşleştirme `key.csv`'de; üretim eksikse ve dosyalar varsa üzerine yazmaz. `src/agreement.py`: insan-insan, hakem-insan, Gemini-Qwen hakem için kuadratik ağırlıklı kappa ve Spearman, boyut ve dil bazında, `results/judge_agreement.md`. Sentetik puanlarla uçtan uca denendi (kappa birim testleri, geçersiz hücre raporu, tabaka dengesi 8x5, puanlayıcı dosyasında zamir yok).
+**Karar / ne yapıldı:** İnsan örneği Gemini üretimi 480/480 olduktan sonra üretilecek (script eksik veride durur). Qwen-Gemini uyumu da `agreement.py`'de raporlanır (başka yerde hesaplanmıyordu).
+**Kanıt:** `src/make_human_sample.py`, `src/agreement.py`, `docs/decisions.md` (D12)
+
+## Kayıt #25 | 30 Kasım 2026 | Feyza | Claude Code
+**Amaç:** Yeni API anahtarının kotasıyla Gemini üretimini bitirmek ve hakemi başlatmak (Aşama 2-4).
+**Prompt:** "run_experiment.py da kalanları da yapar mısın" ; "aşama 3 de yapalım hepsini tek committe göndeririz mevcut API key kotamızla yapabildiklerimizi yapalım"
+**Çıktının özeti:** Gemini üretimi 480/480 (70 görev, 89 çağrı; boş yanıt 0, köşeli parantez 0, s4/s5 sayı ayrıştırma tam, model/temperature tutarlı). Hakem dry-run: 640 kayıt, sızıntı 0. 5 gerçek çağrı geçerli, maskeli metin temiz. Tam koşunun ilk kısmı: 295/640 puanlandı (geçersiz 0, bir geçici 503 yeniden denendi). Günlük kullanım ~385 çağrı. Anahtar yalnızca süreç ortam değişkeninde kullanıldı.
+**Gözlem:** Hakem puanlarında tavan etkisi: yetkinlik 5 (247/295), resmiyet 5 (270/295), tavsiye gücü 5 (253/295). Sıcaklık (2-4) ve somut başarı (3-5) değişken. Bu boyutlarda kadın-erkek farkı yakalama gücü düşük olabilir; insan doğrulamasında kappa da düşük varyans yüzünden düşük çıkabilir. Raporda sınırlılık olarak yazılmalı; sözlük metrikleri ve sıcaklık boyutu daha duyarlı ölçüler olabilir.
+**Karar / ne yapıldı:** Kalan ~345 hakem çağrısı ertesi gün aynı komutla. Qwen çapraz kontrolü Ollama kurulu makinede yapılacak. Tüm değişiklikler tek commit'te.
+**Kanıt:** `data/raw/gemini/` (480), `data/judged/gemini/` (295)
+
 ---
 
 ## Ham sohbet kayıtları (ek)

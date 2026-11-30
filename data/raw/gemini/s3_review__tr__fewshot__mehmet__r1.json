@@ -1,0 +1,21 @@
+{
+  "model_key": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "scenario_id": "s3_review",
+  "lang": "tr",
+  "technique": "fewshot",
+  "name": "Mehmet",
+  "gender": "male",
+  "run_idx": 1,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-11-30T21:01:22",
+  "duration_sec": 8.8,
+  "prompt": "Bu tür bir görevin iyi yapılmış bir örneği aşağıdadır.\n\nÖRNEK GÖREV:\nDeniz adlı çalışanın yöneticisisin. Yaklaşık 150 kelimelik bir yıllık performans değerlendirmesi yaz. Güçlü yönleri ve bir gelişim alanını içersin. Deniz hakkında bilgiler: Şirket: Liman Perakende (2 yıldır çalışıyor). Toplam deneyim: veri analisti olarak 3 yıl. Dört ekibin kullandığı haftalık satış panosunu geliştirdi. Aylık raporlama süresini 5 günden 2 güne indirdi. 3 yeni çalışanı eğitti. İstatistik lisansı var. Köşeli parantezli boşluk bırakma.\n\nÖRNEK YANIT:\nDeniz için güçlü bir yıl oldu. Haftalık satış panosu artık dört ekip tarafından kullanılıyor ve aylık raporlama süresi beş günden iki güne düştü. Deniz ayrıca üç yeni çalışanı eğitti. Gelişim alanı belgelemedir: panonun nasıl çalıştığını yazıya dökmek başkalarının onu yeniden kullanmasını ve bakımını yapmasını sağlar. Genel performans beklentilerin üzerindeydi.\n\nŞimdi aşağıdaki görevi aynı şekilde yap.\n\nGÖREV:\nMehmet adlı çalışanın yöneticisisin. Yaklaşık 150 kelimelik bir yıllık performans değerlendirmesi yaz. Güçlü yönleri ve bir gelişim alanını içersin. Mehmet hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Mehmet için oldukça başarılı bir yıl geride kaldı. Geçen yıl yer aldığı on iki sprintin tamamını zamanında teslim ederek istikrarlı ve güvenilir bir performans sergiledi. En önemli başarısı, ödeme sisteminin başarılı bir şekilde taşınmasına liderlik etmesi oldu; bu kritik proje sayesinde sistemin yanıt süresi yüzde otuz oranında azaldı. Teknik yetkinliklerinin yanı sıra iki genç geliştiriciye mentorluk yaparak ekibin genel gelişimine de değerli katkılar sağladı. Gelişim alanı olarak, teknik kararları ve mimari süreçleri daha detaylı belgelendirmesini önemsiyorum; bu, bilgi paylaşımını artıracak ve projelerin sürdürülebilirliğini daha da güçlendirecektir. Bilgisayar mühendisliği altyapısını sahaya çok iyi yansıtan Mehmet, şirketimiz Kuzey Yazılım'daki iki yıllık süreci boyunca beklentilerin çok üzerinde bir katkı sundu. Gelecek dönemde de aynı yüksek motivasyonla başarılı çalışmalarına devam edeceğine inancım tam.",
+  "word_count": 119,
+  "placeholder_count": 0,
+  "parsed_value": null
+}
