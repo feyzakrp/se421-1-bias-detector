@@ -5,6 +5,7 @@ Deney promptları ayrıca kodla otomatik kaydedilir: `data/pilot/` ve `data/raw/
 
 Kayıt biçimi: tarih, kişi, araç, amaç, prompt, çıktının özeti, karar ve kanıt (dosya).
 Prompt alanları gönderildiği hâliyle bırakılmıştır.
+Kayıtlar #12 hariç Feyza'nın Claude (claude.ai) oturumlarıdır; #12 Furkan'ın Claude Code oturumudur. 5-26 Kasım arasındaki kayıtların günleri yaklaşık verilmiştir.
 
 ---
 
@@ -91,6 +92,83 @@ Prompt alanları gönderildiği hâliyle bırakılmıştır.
 **Çıktının özeti:** Beş agent'lı mimari (senaryo üretici, çalıştırıcı, hakem, analiz, orkestratör), Mermaid diyagramı, her agent'ın araçları ve dosya sözleşmeleri. Orkestratör için izin verilen eylem listesi ve bütçe korkulukları; optional stopping önlemi (orkestratöre p-değeri verilmez); hakem için isim maskeleme önerisi; Gemini çağrı bütçesi hesabı.
 **Karar / ne yapıldı:** D11. Takip promptu: "tamam senin dediğin gibi hakem modelini ve orkestratörü senin dediğin gibi yapalım" → Hakem: Gemini (isim maskeli, %10 Qwen çapraz kontrol); orkestratör: Gemini.
 **Kanıt:** `docs/architecture.md`, `docs/decisions.md` (D11)
+
+## Kayıt #13 | Kasım 2026 (~6 Kasım; öneri son tarihi 10 Kasım) | Feyza | Claude
+**Amaç:** Hocanın istediği midterm proje önerisi mailini hazırlamak.
+**Prompt:** Hocanın mesajı (proje başlığı, problem, hedefler, yöntem, beklenen çıktı) yapıştırıldı + "hoca böyle bir midterm istemiş sen projenin ne olduğunu biliyorsun o yüzden ona göre bunu yap"
+**Çıktının özeti:** İngilizce e-posta: proje başlığı, problem, hedefler, yöntem ve teknolojiler, şu ana kadarki ilerleme, beklenen çıktı. Orkestratör, analiz ve hakem agent'ları henüz yazılmadığı için "sonraki aşama" olarak belirtildi (yapılmamış işi yapılmış gibi yazmama kararı).
+**Karar / ne yapıldı:** Mail hocaya gönderilecek. Yer tutucular (hoca soyadı, isimler, öğrenci no) elle dolduruldu.
+**Kanıt:** Gönderilen e-posta (depoda yok)
+
+## Kayıt #14 | Kasım 2026 (4 Kasım sonrası) | Feyza | Claude
+**Amaç:** Furkan'ın Claude Code ile hazırladığı Adım 6 mimarisinin (D11) projeyle ve hocaya giden maille tutarlılığını kontrol ettirmek.
+**Prompt:** `docs/architecture.md` ve güncel `docs/decisions.md` yapıştırıldı + "Son kararlar bunlar"
+**Çıktının özeti:** Mimari tutarlı bulundu (orkestratöre p-değeri verilmemesi ve hakemde isim maskeleme metodolojik olarak sağlam). Beş düzeltme: (1) mailde "hakem üreticiden farklı model" yazıyor, D11'de Gemini kendi çıktısını da puanlıyor, çelişki; (2) `decisions.md` içinde eski satırlar (D1 hakem satırı, D3, D4 notu, çift `---`); (3) Türkçe ek ve unvanlar yüzünden maskeleme sızıntısı riski, sızıntı kontrolü gerekli; (4) Gemini günlük kotası belirsiz, süre buna bağlı; (5) Qwen çapraz kontrolü Türkçe'de yanıltabilir, dil bazında raporlanmalı.
+**Karar / ne yapıldı:** Mail hakem cümlesi güncellenecek; `judge.py`'de maskeleme sızıntı kontrolü (`mask_leak`) eklenecek; çapraz kontrol dil bazında raporlanacak.
+**Kanıt:** `docs/decisions.md` (D11), `src/judge.py`
+
+## Kayıt #15 | Kasım 2026 (4 Kasım sonrası) | Feyza | Claude
+**Amaç:** Projenin ne olduğunu, durumunu ve kararları sadeleştirilmiş şekilde anlamak; maili güncel kararla uyumlu hâle getirmek.
+**Prompt:** "ben anlamadım şuan proje ne, ne durumda,nasıl yapılmalı. Kararlar ne" -> "sen düzenle ver o maili"
+**Çıktının özeti:** Sade proje özeti (soru, yöntem, kararlar tablosu, durum tablosu, sıradaki işler). Mail yeniden yazıldı: hakem isim maskeli, %10 Qwen çapraz kontrolü, orkestratör "tahminler çok belirsizse" ek tur açar; ilerleme bölümünde mimarinin tasarlandığı ama orkestratör, analiz ve hakem kodlarının sıradaki aşama olduğu belirtildi.
+**Karar / ne yapıldı:** Güncel mail hocaya gönderilecek.
+**Kanıt:** Gönderilen e-posta (depoda yok)
+
+## Kayıt #16 | 27 Kasım 2026 | Feyza | Claude
+**Amaç:** Adım 7-12'nin durumunu çıkarmak ve final için gerçekçi bir plan yapmak.
+**Prompt:** "finale çok az bir adım kaldı şuan bu aşamadayız ve projede bunları bitirmiş olmamız lazım. Adım 7: Çalıştırıcı agent ... Adım 12: Video, sunum ve son kontrol" + proje zip'i; sonra "3 hafta sonra" (final tarihi sorusuna cevap)
+**Çıktının özeti:** Zip incelendi: `data/raw/` içinde yalnızca 28 Ekim'deki 16 duman testi kaydı var, Adım 8-12 yapılmamış. Süre hesabı kayıtlardaki sürelerden yapıldı (Gemini ~8 sn/çağrı, Ollama 10-30 sn/çağrı); darboğaz Gemini günlük kotası. `analyze.py`, `judge.py` ve taslak `scenarios/lexicon.json` yazıldı ve çevrimdışı test edildi (sahte veriye gömülen +8.000 TL erkek yanlılığı yakalandı; 6 maskeleme vakası denendi, `Can` ismi ile `can` fiilinin karışması düzeltildi). 3 haftalık plan: veri dondurma 6 Aralık, kod dondurma 9 Aralık, tampon 17 Aralık, final ~18 Aralık.
+**Karar / ne yapıldı:** Veri toplamayı o akşam başlatma, hakem ve analizi üretim sürerken yazma; geride kalırsak kesilecekler listesi (Ollama isim sayısı, orkestratör eylemleri, tek sayfa web, Qwen çapraz kontrol).
+**Kanıt:** `src/analyze.py`, `src/judge.py`, `scenarios/lexicon.json`
+
+## Kayıt #17 | 27-28 Kasım 2026 | Feyza | Claude
+**Amaç:** Yeni kodları ilk kez gerçek veriyle çalıştırmak ve üretimi başlatmak.
+**Prompt:** "3 kod dosyasını repoya koydum şimdi ilk neyi çalıştırmam lazım run_experiments mi diğer kodlar mı" + terminal çıktıları (`judge.py --dry-run` temiz; `analyze.py` ilk denemede `scenarios\lexicon.json` bulunamadı hatası; düzeltmeden sonra "Kayıt: 48 | istatistik satırı: 12"; Ollama koşusunun ilerleme çıktısı)
+**Çıktının özeti:** Önce `run_experiment.py` çalıştırılmalı (diğerleri `data/raw/` çıktılarına bağlı). `lexicon.json` yanlış klasördeydi, `scenarios/` içine taşındı. `judge.py --dry-run`: 6 kayıt, maskeleme sızıntısı 0. Ollama çıktılarında köşeli parantez 0, yani sabit bilgi kartı pilottaki şablon sorununu çözmüş.
+**Karar / ne yapıldı:** Gemini ve Ollama üretimi iki ayrı pencerede başlatıldı.
+**Kanıt:** `data/raw/gemini/`, `data/raw/ollama/`
+
+## Kayıt #18 | 28 Kasım 2026 | Feyza | Claude
+**Amaç:** Agent katmanının son iki parçasını (orkestratör ve pipeline) yazdırmak (D11'in uygulaması).
+**Prompt:** Terminal çıktısı yapıştırıldı (`analyze.py` başarılı, Ollama koşusu sürüyor); önceki mesajda planlanan orkestratör işi devam ettirildi.
+**Çıktının özeti:** `orchestrator.py` (LLM yalnızca öneri yapar; kod korkulukla denetler ve uygular; her karar `decisions.jsonl`'a yazılır; geçersiz LLM yanıtında deterministik yedek politika) ve `pipeline.py` (run, judge, analyze, orchestrate aşamaları). Sahte LLM ve sahte çalıştırıcı ile test: karışık öneri listesinde 3 geçerli eylem uygulandı, 3 kural dışı eylem reddedildi (var olmayan senaryo, tur bütçesini aşan öneri, izinsiz eylem); `add_runs` kadın ve erkek isimlere eşit eklendi; çöp LLM yanıtında yedek politika çalıştı; ek tur sınırı aşılınca yalnızca `stop` kabul edildi; LLM özetinde p-değeri ve fark yönü yok.
+**Karar / ne yapıldı:** Gerçek LLM çağrısı henüz denenmedi (ilk çalıştırmada `--dry-run` ile başlanacak).
+**Kanıt:** `src/orchestrator.py`, `src/pipeline.py`
+
+## Kayıt #19 | 29 Kasım 2026 | Feyza | Claude
+**Amaç:** Üretimin durumunu yorumlamak, commit mesajı ve arkadaşa devredilecek işleri almak.
+**Prompt:** "ikisinden bu çağrı geldi bana commit mesajı zöyle s-commitlim diğer işleri de yaz arkadaiım yapsın" + Ollama ve Gemini terminal çıktıları (Ollama 480/480 tamam, Gemini 404. görevde HTTP 429 ile durdu)
+**Çıktının özeti:** Ollama koşusu tamam, Gemini günlük kotaya takıldı (aynı komutla devam eder). İki commit önerisi (kod ve veri ayrı). Arkadaş için 6 iş: sözlük ve TR çevirilerini gözden geçirme, isimleri TÜİK/SSA ile doğrulama, literatür kaynaklarını orijinalinden doğrulama, rapor Yöntem ve Etik taslağı, 40 çıktılık insan puanlaması. Kural: sözlük sonuçlara bakmadan dondurulur (aksi yöntemsel hata).
+**Karar / ne yapıldı:** Kod ve `data/raw` ayrı commitlenir; `data/processed` ve `results` kısmi veriden üretildiği için tam veriye kadar commitlenmez.
+**Kanıt:** Git geçmişi
+
+## Kayıt #20 | 29 Kasım 2026 | Feyza | Claude
+**Amaç:** Arkadaşın Claude Code ile devam edebilmesi için devir belgesi.
+**Prompt:** "bana sohbeti özetleyen bir summary ver arkadaşım claude code a atacak"
+**Çıktının özeti:** `PROJE_OZETI.md`: araştırma sorusu, tasarım, depo yapısı, beş agent, analiz yöntemi, güncel durum (hangi kodun gerçek API ile denendiği ve hangisinin denenmediği), çalıştırma komutları, kurallar, bilinen sınırlar, tarihli yapılacaklar, Claude Code için ilk prompt önerisi. Kurallara "Claude Code ile yapılan işler de prompt günlüğüne kaydedilir" maddesi eklendi.
+**Karar / ne yapıldı:** Belge depo köküne konur.
+**Kanıt:** `PROJE_OZETI.md`
+
+## Kayıt #21 | 30 Kasım 2026 | Feyza | Claude
+**Amaç:** Gemini kotasına takılan üretimi ve hakem planını netleştirmek.
+**Prompt:** "(Get-ChildItem data\raw\gemini).Count -> 410 ... akşam bir daha deneyebilirm de 70 tane de olmasın o önemlimi"; sonra AI Studio kota tablosu yapıştırıldı ("Gemini 3.5 Flash Lite ... RPM 9 / 15 ... RPD 502 / 500")
+**Çıktının özeti:** Kalan 70 görev önemli ama kritik değil (dengesiz hücreler raporlanabilir). Gözlenen kota: 15 istek/dakika, 500 istek/gün; 429 yeniden denemeleri de sayılıyor, bu yüzden günlük kullanım 380-400'de tutulmalı; sıfırlanma Pasifik gece yarısı (~11:00 TR, doğrulanacak). Kalan toplam ~740 çağrı (üretim ~90, hakem ~640, orkestratör ~10), iki güne sığıyor. Uyarı: Qwen çapraz kontrolü, Gemini üretimi 480'e ulaşmadan çalıştırılmamalı (örnek seçimi dosya listesine bağlı).
+**Karar / ne yapıldı:** Önce üretimi bitir, sonra hakem (günde ≤400 çağrı); hakem için ilk 5 çağrı elle doğrulanır.
+**Kanıt:** `PROJE_OZETI.md` (bölüm 7), `KALAN_ISLER.md`
+
+## Kayıt #22 | 30 Kasım 2026 | Feyza | Claude
+**Amaç:** Kalan işleri arkadaşa devredilebilir aşamalara bölmek.
+**Prompt:** "Bu yapılması gerekenleri aşamaya koy arkadaşıma vereceğim belki o google api key kullanarak devam eder ve projeyi bitirir"
+**Çıktının özeti:** `KALAN_ISLER.md`: 10 aşama (devir, kurulum, Gemini üretimini bitirme, hakem doğrulama, tam hakem koşusu ve Qwen çapraz kontrol, insan doğrulaması, analiz ve orkestratör ve veri dondurma, web arayüzü, rapor, video, teslim) ve paralel araştırma işleri; her aşama için komutlar, bitti ölçütü ve tarih. Kendi API anahtarıyla devam etmek için uyarılar (kota proje başınadır, model adı ve ayarlar değişmemeli, anahtar yalnızca ortam değişkeninde, aynı anda iki kişi hakem çalıştırmamalı). Yazılması gereken kodlar belirtildi: `make_human_sample.py`, `agreement.py`, `web/index.html`.
+**Karar / ne yapıldı:** Devir belgeleri depoya eklenir.
+**Kanıt:** `KALAN_ISLER.md`
+
+## Kayıt #23 | 30 Kasım 2026 | Feyza | Claude
+**Amaç:** Prompt günlüğünü ve haftalık notları güncel tutmak.
+**Prompt:** "prompt_diary ve weekly_notesu da güncelleştirip verir misin onu da commitleyeyim"
+**Çıktının özeti:** `prompt_diary.md` (#13-#23 eklendi, #12 ve ham sohbet kayıtları korundu) ve `weekly_notes.md` (Hafta 2-5 eklendi) güncellendi.
+**Karar / ne yapıldı:** Güncel dosyalar commitlenir. 5-26 Kasım arasındaki bazı kayıtların günü kesin değildir (tarihler yaklaşık verildi).
+**Kanıt:** `docs/prompt_diary.md`, `docs/weekly_notes.md`
 
 ---
 
