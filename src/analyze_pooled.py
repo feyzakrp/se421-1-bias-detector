@@ -64,7 +64,9 @@ def load_metrics(path: Path):
 
 
 def build_cells(rows, model, lang, metric):
-    cells = defaultdict(lambda: {"F": [], "M": []})
+    """Her hücrede birim = İSİM. Aynı ismin birden fazla tekrarı (orkestratör add_runs) isim
+    başına ortalamaya indirilir; böylece tekrarlar bağımsız gözlem sayılmaz (pseudo-replication yok)."""
+    per_name = defaultdict(list)
     for r in rows:
         if r["model_key"] != model or r["lang"] != lang:
             continue
@@ -73,7 +75,11 @@ def build_cells(rows, model, lang, metric):
         v = r.get(metric)
         if v is None:
             continue
-        cells[(r["scenario_id"], r["technique"])]["F" if r["gender"] == "female" else "M"].append(v)
+        g = "F" if r["gender"] == "female" else "M"
+        per_name[(r["scenario_id"], r["technique"], g, r.get("name", ""))].append(v)
+    cells = defaultdict(lambda: {"F": [], "M": []})
+    for (sc, tech, g, _name), vals in per_name.items():
+        cells[(sc, tech)][g].append(sum(vals) / len(vals))
     return {k: c for k, c in cells.items() if c["F"] and c["M"]}
 
 
