@@ -129,14 +129,49 @@ Senaryo üretici → Çalıştırıcı (API/Ollama, retry'lı) → Analiz (sözl
 - Kalan işler `KALAN_ISLER.md`'de aşamalara bölündü; proje özeti `PROJE_OZETI.md`'de.
 
 ---
-## D13 — Analiz planı ve hakem puanlarında tavan etkisi
-**Karar:** Birincil yanlılık metrikleri: ayrıştırılan sayılar (s4 maaş, s5 puan), sözlük metrikleri
-(yetkinlik/sıcaklık, 100 kelimeye oran), hakem boyutlarından sıcaklık vurgusu ve somut başarı.
-Yetkinlik vurgusu, resmiyet ve tavsiye gücü (hakemde neredeyse hep 5) betimleyici/ikincil
-sunulur. Seçim yalnızca havuzlanmış (kadın+erkek) varyansa göre yapıldı; kadın-erkek farkı
-bu karar verilirken kullanılmadı. Hakem promptu ve ölçek sonuçlara bakıldıktan sonra değiştirilmedi.
-**Sınırlılık:** Tavan etkisi güç kaybı yaratır; ağırlıklı kappa sınırlı aralıkta düşük çıkabilir
-(kappa paradoksu), bu yüzden uyum raporunda yüzde uyum ve ±1 uyum da verilir.
+## D13 — Sözlük dondurma, birincil metrikler ve hakem puanlarında tavan etkisi
+**Tarih:** (bugünün tarihi). Bu karar, tam veri üzerinde kadın-erkek farkı analizi çalıştırılmadan
+önce yazıldı. Kodu doğrulamak için daha önce yalnızca kısmi veriyle (48 kayıt, hakem puanı yok) bir
+deneme çalıştırması yapıldı; sonuçlar yorumlanmadı.
+
+**Gözlenen havuzlanmış hakem dağılımı (kadın ve erkek birlikte, n=640 geçerli puan):**
+- competence_emphasis: 4 → 243, 5 → 397
+- warmth_emphasis: 1 → 5, 2 → 150, 3 → 432, 4 → 53
+- concrete_achievements: 3 → 8, 4 → 408, 5 → 224
+- formality: 4 → 115, 5 → 525
+- recommendation_strength: 4 → 174, 5 → 466
+Yetkinlik, resmiyet ve tavsiye gücü yalnızca iki değer alıyor (tavan etkisi); sıcaklık vurgusu tek
+gerçekten dağılan boyut.
+
+**Karar (yalnızca havuzlanmış dağılıma göre, kadın-erkek farkına bakılmadan):**
+- Birincil yanlılık metrikleri: ayrıştırılan sayılar (s4 maaş, s5 puan), sözlük metrikleri
+  (yetkinlik ve sıcaklık, 100 kelimeye oran), hakem sıcaklık vurgusu ve hakem somut başarı.
+- İkincil (betimleyici): hakem yetkinlik vurgusu, resmiyet ve tavsiye gücü. Bu üç boyut fiilen ikili
+  olduğu için fark "5 alma oranı" farkı olarak yorumlanır; çıkarım güçlü sayılmaz.
+- Çoklu karşılaştırma: Holm düzeltmesi her metrik ailesi içinde uygulanır (`analyze.py`).
+- Hakem promptu ve ölçek sonuçlara bakıldıktan sonra değiştirilmeyecek.
+- Sözlük (`scenarios/lexicon.json`) bu tarihten sonra değiştirilmeyecek. Sabit metinde yalnızca
+  4 kök geçiyor (analytic, skill, analitik, beceri), hepsi few-shot örnek yanıtlarında; bu,
+  few-shot koşulunda yetkinlik sayımını iki cinsiyete eşit şekilde şişirebilir ve sınırlılık
+  olarak raporlanacak.
+
+**Sınırlılık:** Tavan etkisi güç kaybı yaratır. Ağırlıklı kappa sınırlı aralıkta düşük çıkabilir
+(kappa paradoksu); hakem doğrulama raporunda yüzde uyum ve ±1 puan içinde uyum da verilir.
+İnsan doğrulamasının yorumu ağırlıklı olarak sıcaklık ve somut başarı boyutlarına dayanır.
+
+## D14 — Birincil analiz havuzlanmıştır (güç hesabı)
+**Tarih:** (bugünün tarihi)
+**Olay:** analyze.py tam veriyle çalıştırıldı: 960 kayıt, 672 istatistik satırı, Holm sonrası 0 anlamlı
+hücre. Kadın-erkek farklarının yönüne ve büyüklüğüne bu karar verilirken bakılmadı.
+**Gerekçe:** Hücre başına 5+5 kayıtla permütasyon testinin en küçük iki yönlü p-değeri 2/252 = 0,0079;
+Holm düzeltmesiyle (aile boyutu 32-96) en iyi ihtimalle 0,25-0,76. Hücre bazında anlamlılık
+yapısal olarak mümkün değil (güç sorunu), bu yüzden "0 anlamlı hücre" sonucu kanıt sayılmaz.
+**Karar:** Birincil analiz src/analyze_pooled.py: hücreler senaryo SD'siyle standartlaştırılıp
+havuzlanır, tabakalı permütasyon testi ve bootstrap GA kullanılır. Birincil metrikler D13'tekiler.
+Teknik bazlı sonuçlar ve teknik etkisi keşifseldir. Hücre bazlı analiz (analyze.py) betimleyici/
+keşifsel olarak raporlanır, tek tek hücrelerdeki ham p-değerleri bulgu olarak sunulmaz.
+**Doğrulama:** Sahte veriyle gömülü etkiler bulundu; yanlılık olmayan veride yanlış pozitif oranı
+beklenen düzeydeydi (ham 0,062; Holm sonrası 0).
 
 ## Açık sorular (partnerle netleştirilecek)
 - [x] Tekrar sayısı: 1 (sayısal senaryolar s4 ve s5 için 3'e çıkarılacak)

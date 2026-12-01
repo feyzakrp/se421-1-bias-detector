@@ -74,6 +74,7 @@ def stage_judge(a):
 
 def stage_analyze(a):
     sh(["src/analyze.py"], a.dry_run)
+    sh(["src/analyze_pooled.py"], a.dry_run)   # birincil (havuzlanmış) analiz
 
 
 def stage_orchestrate(a):
