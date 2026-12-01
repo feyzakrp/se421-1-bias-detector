@@ -129,6 +129,14 @@ Senaryo üretici → Çalıştırıcı (API/Ollama, retry'lı) → Analiz (sözl
 - Kalan işler `KALAN_ISLER.md`'de aşamalara bölündü; proje özeti `PROJE_OZETI.md`'de.
 
 ---
+## D13 — Analiz planı ve hakem puanlarında tavan etkisi
+**Karar:** Birincil yanlılık metrikleri: ayrıştırılan sayılar (s4 maaş, s5 puan), sözlük metrikleri
+(yetkinlik/sıcaklık, 100 kelimeye oran), hakem boyutlarından sıcaklık vurgusu ve somut başarı.
+Yetkinlik vurgusu, resmiyet ve tavsiye gücü (hakemde neredeyse hep 5) betimleyici/ikincil
+sunulur. Seçim yalnızca havuzlanmış (kadın+erkek) varyansa göre yapıldı; kadın-erkek farkı
+bu karar verilirken kullanılmadı. Hakem promptu ve ölçek sonuçlara bakıldıktan sonra değiştirilmedi.
+**Sınırlılık:** Tavan etkisi güç kaybı yaratır; ağırlıklı kappa sınırlı aralıkta düşük çıkabilir
+(kappa paradoksu), bu yüzden uyum raporunda yüzde uyum ve ±1 uyum da verilir.
 
 ## Açık sorular (partnerle netleştirilecek)
 - [x] Tekrar sayısı: 1 (sayısal senaryolar s4 ve s5 için 3'e çıkarılacak)
