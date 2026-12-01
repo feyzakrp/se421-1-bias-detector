@@ -26,7 +26,7 @@ Kısa yapılacaklar listesi. Her aşamanın komutları, bitti ölçütü ve ayr�
 - [ ] **Rapor** `report/`: Yöntem ve Etik şimdi yazılabilir; Bulgular veri donduktan sonra. Tavan etkisini sınırlılıklara ekle (taslak 14 Aralık)
 - [ ] **Video ve sunum** 5-10 dk (14-16 Aralık)
 - [ ] **Teslim paketi**: README, anahtar taraması, prompt günlüğü güncel (17 Aralık)
-- [ ] Proje bitince sohbete yapıştırılan API anahtarını AI Studio'dan iptal et
+- [ ] Proje sonunda API anahtarını değiştir (Feyza yapacak)
 
 ## Geride kalırsak (4 Aralık'ta karar)
 Kesilebilir: Qwen çapraz kontrolü, orkestratör eylem çeşitleri, web arayüzünün sadeleştirilmesi. **Kesilmez:** hakem, analiz, rapor, video.
