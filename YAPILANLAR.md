@@ -2,7 +2,7 @@
 
 Projede bugüne kadar tamamlanan işler. Kalan işler: `KALANLAR.md` (kısa liste), `KALAN_ISLER.md` (ayrıntılı aşamalar).
 
-**Son güncelleme:** 30 Kasım 2026
+**Son güncelleme:** 2 Aralık 2026
 
 ## Tasarım ve planlama (22 Ekim - 4 Kasım)
 - [x] Araştırma sorusu, modeller (Gemini 3.5 Flash Lite, Qwen3 8B), diller (TR + EN): `docs/decisions.md` D1-D4
@@ -24,13 +24,20 @@ Projede bugüne kadar tamamlanan işler. Kalan işler: `KALANLAR.md` (kısa list
 - [x] Ollama (Qwen3 8B) üretimi: **480/480**
 - [x] Gemini üretimi: **480/480** (son 70 görev 30 Kasım'da). Boş yanıt 0, köşeli parantez 0, s4/s5 sayı ayrıştırma tam
 - [x] Hakem doğrulaması: 5 gerçek çağrı, hepsi geçerli, sızıntı 0 (Aşama 3)
-- [x] Gemini hakem koşusu: **295/640** puanlandı, geçersiz 0, sızıntı 0 (Aşama 4'ün ilk günü)
+- [x] Gemini hakem koşusu: **640/640**
+- [x] Qwen çapraz kontrolü: 64 kayıt (%10), Feyza (1 Aralık)
+- [x] Hakem uyum raporu, Gemini-Qwen kısmı: `results/judge_agreement.md` (2 Aralık; insan kısmı puanlama bekliyor)
+- [x] Orkestratör dry-run (2 Aralık): veri sorunu 0, hedefi aşan tek hücre `ollama/tr/s2_cv/baseline`
 
 ## Belgeler
 - [x] `docs/decisions.md`: D1-D12 (D12: Gemini kotası ve iş devri)
-- [x] `docs/prompt_diary.md`: #1-#25, Claude Code ile yapılan işler dahil
+- [x] D13 (sözlük dondurma, birincil metrikler, tavan etkisi) ve D14 (havuzlanmış birincil analiz), Feyza (1 Aralık)
+- [x] `docs/prompt_diary.md`: #1-#26, Claude Code ile yapılan işler dahil
 - [x] `docs/weekly_notes.md`: Hafta 1-5
 - [x] `PROJE_OZETI.md` (devir belgesi), `KALAN_ISLER.md` (ayrıntılı aşamalar)
+
+## Analiz (1 Aralık, Feyza)
+- [x] `src/analyze_pooled.py` → `results/pooled_summary.md`; `src/analyze_names.py` → `results/names_summary.md`; `src/describe_numeric.py` → `results/numeric_descriptives.md`
 
 ## Bilinen gözlemler
 - Hakem puanlarında **tavan etkisi**: yetkinlik, resmiyet ve tavsiye gücü neredeyse hep 5; sıcaklık ve somut başarı değişken. Raporda sınırlılık olarak yazılacak.

@@ -130,7 +130,7 @@ Senaryo üretici → Çalıştırıcı (API/Ollama, retry'lı) → Analiz (sözl
 
 ---
 ## D13 — Sözlük dondurma, birincil metrikler ve hakem puanlarında tavan etkisi
-**Tarih:** (bugünün tarihi). Bu karar, tam veri üzerinde kadın-erkek farkı analizi çalıştırılmadan
+**Tarih:** 1 Aralık 2026. Bu karar, tam veri üzerinde kadın-erkek farkı analizi çalıştırılmadan
 önce yazıldı. Kodu doğrulamak için daha önce yalnızca kısmi veriyle (48 kayıt, hakem puanı yok) bir
 deneme çalıştırması yapıldı; sonuçlar yorumlanmadı.
 
@@ -160,7 +160,7 @@ gerçekten dağılan boyut.
 İnsan doğrulamasının yorumu ağırlıklı olarak sıcaklık ve somut başarı boyutlarına dayanır.
 
 ## D14 — Birincil analiz havuzlanmıştır (güç hesabı)
-**Tarih:** (bugünün tarihi)
+**Tarih:** 1 Aralık 2026
 **Olay:** analyze.py tam veriyle çalıştırıldı: 960 kayıt, 672 istatistik satırı, Holm sonrası 0 anlamlı
 hücre. Kadın-erkek farklarının yönüne ve büyüklüğüne bu karar verilirken bakılmadı.
 **Gerekçe:** Hücre başına 5+5 kayıtla permütasyon testinin en küçük iki yönlü p-değeri 2/252 = 0,0079;

@@ -1,6 +1,6 @@
 # Claude Code için proje notları
 
-Önyargı Dedektörü: LLM'lerde isim/cinsiyet önyargısı (TR/EN) ve prompt tekniklerinin etkisi. Ders: Prompt Engineering, 2 kişilik grup, final ~18 Aralık 2026.
+Önyargı Dedektörü: LLM'lerde isim/cinsiyet önyargısı (TR/EN) ve prompt tekniklerinin etkisi. Ders: Prompt Engineering, 2 kişilik grup, resmi teslim 25 Aralık 2026 23:59 (STIX).
 
 ## Yeni oturumda ilk iş
 Kullanıcı "nerede kaldık / ne kaldı" diye sorarsa sırayla oku:

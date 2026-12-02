@@ -187,6 +187,16 @@ Kayıtlar #12 hariç Feyza'nın Claude (claude.ai) oturumlarıdır; #12 Furkan'�
 
 ---
 
+## Kayıt #26 | 2 Aralık 2026 | Furkan | Claude Code
+**Amaç:** Hakem uyum raporunu (Qwen çapraz kontrol kısmı) üretmek, orkestratörü denemek, belgelerdeki eski tarihleri ve fazla dosyaları temizlemek.
+**Prompt:** "2,3 ve 7 yi yap ben puanlamaya bakacağım"
+**Çıktının özeti:** `py src/agreement.py` çalıştı: Gemini-Qwen için 64 ortak kayıt. Boyut bazında kappa düşük-orta (sıcaklık 0.63, yetkinlik 0.12, somut başarı 0.13, resmiyet 0.00, tavsiye gücü 0.15); havuz satırı 0.83. İnsan bölümleri (a)-(b) boş, çünkü `rater_A.csv` / `rater_B.csv` henüz puanlanmadı. Orkestratör `--round 1 --dry-run --no-llm`: 960 kayıt, veri sorunu 0 (sayı ayrıştırma, kısa çıktı, geçersiz hakem, maske sızıntısı), az örneklenmiş hücre yok; hassasiyet hedefini (göreli GA ≤ 0.30) aşan tek hücre `ollama/tr/s2_cv/baseline` (0.364). Gerçek koşu yapılmadı: bu makinede `GEMINI_API_KEY` tanımlı değil, önerilecek `add_runs` Qwen üretimi gerektiriyor ve Ollama bu makinede kurulu değil.
+**Gözlem:** Havuz kappası (0.83) boyut bazındakilerden çok yüksek, çünkü boyutlar arası ortalama farkı (ör. resmiyet hep 4-5, sıcaklık 2-3) uyumu şişiriyor; raporda boyut bazındaki değerler esas alınmalı. Resmiyet ve yetkinlikte kappa 0, tavan etkisi yüzünden (kappa paradoksu, D13).
+**Karar / ne yapıldı:** Orkestratörün gerçek koşusu Ollama kurulu makinede ve anahtarla yapılacak; ek kayıt eklenirse hakem ve analiz yeniden koşulur. `KALANLAR.md` bugünkü duruma göre yeniden yazıldı; resmi teslim 25 Aralık 2026 23:59 (hocanın duyurusu) `CLAUDE.md`, `PROJE_OZETI.md`, `KALAN_ISLER.md`'ye işlendi, eski "~18 Aralık" varsayım olarak işaretlendi. D13/D14 tarih alanı commit tarihinden (1 Aralık 2026) dolduruldu. `copy_human/` silindi (`data/human/` ile birebir aynıydı).
+**Kanıt:** `results/judge_agreement.md`, `KALANLAR.md`
+
+---
+
 ## Ham sohbet kayıtları (ek)
 
 Aşağıdaki bölüm, ilk günlerde sohbetten olduğu gibi yapıştırılan ham metindir; kanıt olarak saklanıyor.

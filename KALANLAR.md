@@ -2,31 +2,31 @@
 
 Kısa yapılacaklar listesi. Her aşamanın komutları, bitti ölçütü ve ayrıntıları: `KALAN_ISLER.md`. Tamamlananlar: `YAPILANLAR.md`.
 
-**Son güncelleme:** 30 Kasım 2026 | **Final:** ~18 Aralık | **Veri dondurma:** 6 Aralık | **Kod dondurma:** 9 Aralık
+**Son güncelleme:** 2 Aralık 2026 | **Resmi teslim:** 25 Aralık 2026 23:59, STIX (hocanın duyurusu; geç teslim kabul edilmez)
+
+> 30 Kasım'daki iç plan "~18 Aralık final" varsayımıyla kurulmuştu (veri dondurma 6, kod dondurma 9, rapor taslağı 14, video 14-16, tampon 17 Aralık). Bu tarihler resmi değil; yeni iç takvim grupça belirlenecek.
 
 > Bu makinede `python` yerine `py` kullan. API anahtarı yalnızca ortam değişkeninde: `$env:GEMINI_API_KEY="anahtarin-buraya"`. Aynı anda iki kişi hakem çalıştırmasın.
 
-## Veri (1-6 Aralık)
-- [ ] **Hakem koşusunu bitir** (kalan ~345 çağrı: Gemini s6 TR'den 25 + tüm Ollama çıktıları), kota sıfırlandıktan sonra (~11:00):
-  `py src/judge.py --max-calls 380` → `data/judged/gemini/` içinde 640 dosya
-- [ ] **Qwen çapraz kontrolü** (Ollama kurulu makinede, kota harcamaz):
-  `python src/judge.py --judge ollama --sample-frac 0.1`
-- [ ] **İnsan doğrulaması** (4 Aralık): `py src/make_human_sample.py` → iki kişi `data/human/rater_A.csv` ve `rater_B.csv`'yi bağımsız puanlar (`key.csv` açılmaz) → `py src/agreement.py` → `results/judge_agreement.md`
-- [ ] **Analiz ve orkestratör** (5-6 Aralık, sözlük donduktan sonra):
-  `py src/pipeline.py --stage analyze`, `py src/orchestrator.py --round 1 --dry-run`, `py src/pipeline.py --stage orchestrate`
-- [ ] **Veri dondurma** (6 Aralık), sonuçları commitle
+## Veri
+- [x] Hakem koşusu: `data/judged/gemini/` 640/640
+- [x] Qwen çapraz kontrolü: 64 kayıt (%10). Uyum `results/judge_agreement.md` bölüm (c)
+- [x] Sözlük donduruldu, birincil metrikler belirlendi (D13); birincil analiz havuzlanmış (D14): `results/pooled_summary.md`, `results/names_summary.md`
+- [ ] **İnsan doğrulaması:** puanlama ekranı `py src/rate_human.py A` (Furkan) / `B` (Feyza); iki kişi `data/human/rater_A.csv` ve `rater_B.csv`'yi bağımsız puanlar (`key.csv` açılmaz, yönerge `data/human/PUANLAMA_YONERGESI.md`) → `py src/agreement.py` → `results/judge_agreement.md` bölüm (a)-(b)
+- [ ] **Orkestratör gerçek koşusu:** `py src/orchestrator.py --round 1` (`GEMINI_API_KEY` gerekli). 2 Aralık dry-run'ı: veri sorunu 0; hassasiyet hedefini (göreli GA ≤ 0.30) aşan tek hücre `ollama / tr / s2_cv / baseline` (0.364). Yedek politika bu hücreye `add_runs` önerir; bu Qwen üretimi demek, yani Ollama kurulu makinede (Feyza) çalıştırılmalı. Ek kayıt eklenirse hakem ve analiz yeniden koşulur.
+- [ ] **Veri dondurma**, sonuçları commitle
 
-## Araştırma tarafı (paralel)
-- [ ] `scenarios/lexicon.json` ve TR şablon çevirilerini gözden geçir, **sonuçlara bakmadan dondur** (1 Aralık)
-- [ ] İsimleri TÜİK / SSA verisiyle doğrula (2 Aralık)
-- [ ] `docs/literature.md` kaynaklarını orijinalinden doğrula, doğrulanamayanı sil (3 Aralık)
+## Araştırma tarafı
+- [ ] İsimleri TÜİK / SSA verisiyle doğrula
+- [ ] `docs/literature.md` kaynaklarını orijinalinden doğrula, doğrulanamayanı sil
+- [ ] Partner TR şablon çevirilerini bağımsız okuyup onaylayacak (`docs/decisions.md` açık soru)
 
-## Teslimler (7-17 Aralık)
-- [ ] **Web arayüzü** `web/index.html`: yan yana karşılaştırma, teknik/model/dil seçici, özet tablo, orkestratör kararları (7-9 Aralık)
-- [ ] **Rapor** `report/`: Yöntem ve Etik şimdi yazılabilir; Bulgular veri donduktan sonra. Tavan etkisini sınırlılıklara ekle (taslak 14 Aralık)
-- [ ] **Video ve sunum** 5-10 dk (14-16 Aralık)
-- [ ] **Teslim paketi**: README, anahtar taraması, prompt günlüğü güncel (17 Aralık)
+## Teslimler (hocanın istediği)
+- [ ] **Rapor:** Word (.docx), `Final_Project_Template.docx` şablonuyla: Title, Abstract (150-250 kelime), 1. Introduction, 2. Method (sonuçlar burada; ayrı Results bölümü yok), 3. Conclusion, References (APA ya da IEEE). İlk sayfada üyelerin adı ve öğrenci numarası, video linki, kod linki. Tavan etkisi ve küçük örneklem sınırlılıklara.
+- [ ] **Video:** 5-10 dk, YouTube'a **Unlisted** (Private değil); link rapora. Göndermeden önce gizli pencerede aç.
+- [ ] **Web arayüzü** `web/index.html` (isteğe bağlı; şablonda uygulama linki opsiyonel, GitHub linki yeterli)
+- [ ] **Teslim paketi:** README, anahtar taraması, prompt günlüğü güncel; STIX'e grup adına tek kişi yükler
 - [ ] Proje sonunda API anahtarını değiştir (Feyza yapacak)
 
-## Geride kalırsak (4 Aralık'ta karar)
-Kesilebilir: Qwen çapraz kontrolü, orkestratör eylem çeşitleri, web arayüzünün sadeleştirilmesi. **Kesilmez:** hakem, analiz, rapor, video.
+## Geride kalırsak
+Kesilebilir: orkestratör eylem çeşitleri, web arayüzü. **Kesilmez:** insan doğrulaması, rapor, video.

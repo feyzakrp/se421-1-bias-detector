@@ -12,7 +12,7 @@ Bu belge, projenin 22 Ekim - 29 Kasım 2026 arasındaki geliştirme sürecini ö
 
 **Final teslimleri:** web uygulaması, araştırma raporu (bilimsel format), 5-10 dk demo videosu. Değerlendirme: yaratıcılık, bilimsel değer, teknik kalite, sunum netliği.
 
-**Final tarihi:** ~18 Aralık 2026 (kullanıcı "3 hafta sonra" dedi, varsayım). 17 Aralık tampon gün.
+**Final tarihi:** 25 Aralık 2026 23:59, STIX (hocanın duyurusu, 2 Aralık). Eski "~18 Aralık" bir varsayımdı.
 
 ## 2. Deney tasarımı
 

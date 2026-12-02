@@ -2,7 +2,7 @@
 
 Önce `PROJE_OZETI.md` okunmalı (proje, tasarım, kararlar, depo yapısı). Bu dosya sadece **kalan işleri sırayla** listeler.
 
-**Tarih:** 30 Kasım 2026. **Final:** ~18 Aralık (varsayım). **Veri dondurma:** 6 Aralık. **Kod dondurma:** 9 Aralık. **Tampon gün:** 17 Aralık.
+**Tarih:** 30 Kasım 2026. **Final:** 25 Aralık 2026 23:59 (resmi; eski ~18 Aralık varsayımıydı, aşağıdaki tarihler o varsayıma göre). **Veri dondurma:** 6 Aralık. **Kod dondurma:** 9 Aralık. **Tampon gün:** 17 Aralık.
 
 ## Güncel durum (30 Kasım)
 
