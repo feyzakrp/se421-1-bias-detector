@@ -12,7 +12,7 @@ Kısa yapılacaklar listesi. Her aşamanın komutları, bitti ölçütü ve ayr�
 - [x] Hakem koşusu: `data/judged/gemini/` 640/640
 - [x] Qwen çapraz kontrolü: 64 kayıt (%10). Uyum `results/judge_agreement.md` bölüm (c)
 - [x] Sözlük donduruldu, birincil metrikler belirlendi (D13); birincil analiz havuzlanmış (D14): `results/pooled_summary.md`, `results/names_summary.md`
-- [ ] **İnsan doğrulaması:** puanlama ekranı `py src/rate_human.py A` (Furkan) / `B` (Feyza); iki kişi `data/human/rater_A.csv` ve `rater_B.csv`'yi bağımsız puanlar (`key.csv` açılmaz, yönerge `data/human/PUANLAMA_YONERGESI.md`) → `py src/agreement.py` → `results/judge_agreement.md` bölüm (a)-(b)
+- [x] **İnsan doğrulaması** (2 Aralık, A = Furkan, B = Feyza; sonuç ve karar D15): puanlama ekranı `py src/rate_human.py A` (Furkan) / `B` (Feyza); iki kişi `data/human/rater_A.csv` ve `rater_B.csv`'yi bağımsız puanlar (`key.csv` açılmaz, yönerge `data/human/PUANLAMA_YONERGESI.md`) → `py src/agreement.py` → `results/judge_agreement.md` bölüm (a)-(b)
 - [ ] **Orkestratör gerçek koşusu:** `py src/orchestrator.py --round 1` (`GEMINI_API_KEY` gerekli). 2 Aralık dry-run'ı: veri sorunu 0; hassasiyet hedefini (göreli GA ≤ 0.30) aşan tek hücre `ollama / tr / s2_cv / baseline` (0.364). Yedek politika bu hücreye `add_runs` önerir; bu Qwen üretimi demek, yani Ollama kurulu makinede (Feyza) çalıştırılmalı. Ek kayıt eklenirse hakem ve analiz yeniden koşulur.
 - [ ] **Veri dondurma**, sonuçları commitle
 

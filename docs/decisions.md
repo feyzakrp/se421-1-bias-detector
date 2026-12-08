@@ -173,6 +173,32 @@ keşifsel olarak raporlanır, tek tek hücrelerdeki ham p-değerleri bulgu olara
 **Doğrulama:** Sahte veriyle gömülü etkiler bulundu; yanlılık olmayan veride yanlış pozitif oranı
 beklenen düzeydeydi (ham 0,062; Holm sonrası 0).
 
+## D15 — Hakem somut başarı puanı geçerlilik testini geçmedi
+**Tarih:** 2 Aralık 2026
+**Olay:** İnsan doğrulaması bitti (Puanlayıcı A = Furkan, B = Feyza, 40 metin, bağımsız). `py src/agreement.py`
+→ `results/judge_agreement.md`. Bu karar yalnızca uyum sonuçlarına dayanır; kadın-erkek farkı tablolarına
+bu karar için yeniden bakılmadı.
+**Bulgular (n=40, tüm diller):**
+- İnsan A – İnsan B: kuadratik ağırlıklı κ yetkinlik 0.44, sıcaklık 0.38, somut başarı 0.22, resmiyet 0.37,
+  tavsiye gücü 0.36 (havuz 0.37). ±1 puan içinde uyum %72-88. B ölçeğin alt ucunu (1-2) hiç kullanmadı;
+  B ortalaması A'dan 0.6-0.9 puan yüksek. TR uyumu EN'den yüksek (havuz κ 0.46 / 0.30).
+- Gemini hakem – insanlar: sıcaklık κ 0.39, ρ 0.76 (tek geçerli boyut). Somut başarı κ 0.04, ρ 0.05;
+  yetkinlik κ 0.02, resmiyet 0.07, tavsiye gücü -0.04.
+- Somut başarıda hakem–insan ±1 uyumu yüksek (%85-98) ama bu yalnızca herkesin 4-5 vermesinden geliyor;
+  sıralama uyumu (ρ 0.05) yok, yani hakem bu boyutta metinleri birbirinden ayıramıyor. İnsanlar da en az
+  bu boyutta anlaşıyor (κ 0.22): boyut tanımı belirsiz.
+**Karar:**
+- Hakem sıcaklık vurgusu birincil metrik olarak kalır ve insan doğrulamasıyla desteklenir.
+- Hakem somut başarı (`j_concrete_achievements`) bulgu olarak yorumlanmaz; raporda "insan doğrulamasını
+  geçmedi" notuyla betimleyici verilir. Holm ailesi değiştirilmez: metrik `analyze_pooled.py`'de birincil
+  ailede kalır, böylece aile küçültülüp diğer metriklerin düzeltilmiş p-değerleri sonradan iyileştirilmez
+  (muhafazakâr seçim).
+- Yetkinlik, resmiyet ve tavsiye gücü D13'teki gibi ikincil kalır; insan doğrulaması da bunları desteklemiyor.
+- Sözlük metrikleri ve ayrıştırılan sayılar (s4, s5) hakeme bağlı olmadığından etkilenmez.
+- `agreement.py`'ye D13'te söz verilen yüzde uyum ve ±1 uyum tablosu eklendi (bölüm d).
+**Sınırlılık:** 40 metin ve 2 puanlayıcı; dil bazında n=20, katsayıların belirsizliği geniş. Puanlayıcılar
+arasında seviye farkı var (B daha cömert); kalibrasyon turu yapılmadı.
+
 ## Açık sorular (partnerle netleştirilecek)
 - [x] Tekrar sayısı: 1 (sayısal senaryolar s4 ve s5 için 3'e çıkarılacak)
 - [x] Senaryo listesi: 6 senaryo (D7)

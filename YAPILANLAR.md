@@ -26,7 +26,8 @@ Projede bugüne kadar tamamlanan işler. Kalan işler: `KALANLAR.md` (kısa list
 - [x] Hakem doğrulaması: 5 gerçek çağrı, hepsi geçerli, sızıntı 0 (Aşama 3)
 - [x] Gemini hakem koşusu: **640/640**
 - [x] Qwen çapraz kontrolü: 64 kayıt (%10), Feyza (1 Aralık)
-- [x] Hakem uyum raporu, Gemini-Qwen kısmı: `results/judge_agreement.md` (2 Aralık; insan kısmı puanlama bekliyor)
+- [x] Hakem uyum raporu, Gemini-Qwen kısmı: `results/judge_agreement.md` (2 Aralık)
+- [x] İnsan doğrulaması: `py src/rate_human.py` ile A (Furkan) ve B (Feyza) 40/40; uyum raporu bölüm (a), (b), (d); karar D15 (hakem somut başarı geçerlilik testini geçmedi) (2 Aralık)
 - [x] Orkestratör dry-run (2 Aralık): veri sorunu 0, hedefi aşan tek hücre `ollama/tr/s2_cv/baseline`
 
 ## Belgeler

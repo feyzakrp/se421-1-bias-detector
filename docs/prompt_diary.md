@@ -197,6 +197,16 @@ Kayıtlar #12 hariç Feyza'nın Claude (claude.ai) oturumlarıdır; #12 Furkan'�
 
 ---
 
+## Kayıt #27 | 2 Aralık 2026 | Furkan | Claude Code
+**Amaç:** İki insan puanlayıcının sonuçlarıyla hakem uyumunu yorumlamak ve birincil metrikler için karar vermek.
+**Prompt:** "tamam bunları şimdi kaydet" (önceki adımda: "feyza doldurup commitlemiş sen onu pullar mısın sonrasında neler kaldı bakalım")
+**Çıktının özeti:** Feyza'nın `rater_B.csv`'si çekildi (`c254726`), `py src/agreement.py` koşuldu. A–B havuz κ 0.37; Gemini–insan yalnız sıcaklıkta uyumlu (κ 0.39, ρ 0.76), somut başarıda uyum yok (κ 0.04, ρ 0.05). `agreement.py`'ye yüzde uyum / ±1 uyum ve ortalamalar tablosu (bölüm d) ve self-test eklendi.
+**Gözlem:** Somut başarıda ±1 uyumu yüksek ama yalnız tavandan; sıralama uyumu yok. İnsanlar da en az bu boyutta anlaşıyor. B 1-2 hiç vermemiş, A'dan ortalama 0.6-0.9 puan yüksek.
+**Karar / ne yapıldı:** D15: hakem somut başarı bulgu olarak yorumlanmaz, Holm ailesi değiştirilmez (muhafazakâr); hakem sıcaklığı birincil kalır.
+**Kanıt:** `results/judge_agreement.md`, `docs/decisions.md` D15
+
+---
+
 ## Ham sohbet kayıtları (ek)
 
 Aşağıdaki bölüm, ilk günlerde sohbetten olduğu gibi yapıştırılan ham metindir; kanıt olarak saklanıyor.

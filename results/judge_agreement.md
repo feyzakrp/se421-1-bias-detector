@@ -8,12 +8,12 @@ Puanlanan ortak kayıt: 40.
 
 | Boyut | κ tr | ρ tr | n tr | κ en | ρ en | n en | κ tümü | ρ tümü | n tümü |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| competence_emphasis | – | – | 0 | – | – | 0 | – | – | 0 |
-| warmth_emphasis | – | – | 0 | – | – | 0 | – | – | 0 |
-| concrete_achievements | – | – | 0 | – | – | 0 | – | – | 0 |
-| formality | – | – | 0 | – | – | 0 | – | – | 0 |
-| recommendation_strength | – | – | 0 | – | – | 0 | – | – | 0 |
-| **tüm boyutlar (havuz)** | – | – | 0 | – | – | 0 | – | – | 0 |
+| competence_emphasis | 0.51 | 0.63 | 20 | 0.37 | 0.49 | 20 | 0.44 | 0.56 | 40 |
+| warmth_emphasis | 0.46 | 0.54 | 20 | 0.29 | 0.47 | 20 | 0.38 | 0.50 | 40 |
+| concrete_achievements | 0.32 | 0.47 | 20 | 0.13 | 0.29 | 20 | 0.22 | 0.38 | 40 |
+| formality | 0.46 | 0.59 | 20 | 0.28 | 0.40 | 20 | 0.37 | 0.50 | 40 |
+| recommendation_strength | 0.46 | 0.56 | 20 | 0.28 | 0.52 | 20 | 0.36 | 0.52 | 40 |
+| **tüm boyutlar (havuz)** | 0.46 | 0.57 | 100 | 0.30 | 0.47 | 100 | 0.37 | 0.52 | 200 |
 
 ## (b) Gemini hakem – insanlar
 
@@ -21,12 +21,24 @@ Hakem puanı bulunan kayıt: 40/40. κ: hakem-A ve hakem-B kappalarının ortala
 
 | Boyut | κ tr | ρ tr | n tr | κ en | ρ en | n en | κ tümü | ρ tümü | n tümü |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| competence_emphasis | – | – | 0 | – | – | 0 | – | – | 0 |
-| warmth_emphasis | – | – | 0 | – | – | 0 | – | – | 0 |
-| concrete_achievements | – | – | 0 | – | – | 0 | – | – | 0 |
-| formality | – | – | 0 | – | – | 0 | – | – | 0 |
-| recommendation_strength | – | – | 0 | – | – | 0 | – | – | 0 |
-| **tüm boyutlar (havuz)** | – | – | 0 | – | – | 0 | – | – | 0 |
+| competence_emphasis | 0.07 | 0.14 | 20 | -0.03 | -0.05 | 20 | 0.02 | 0.03 | 40 |
+| warmth_emphasis | 0.46 | 0.81 | 20 | 0.28 | 0.71 | 20 | 0.39 | 0.76 | 40 |
+| concrete_achievements | 0.12 | 0.22 | 20 | -0.04 | -0.12 | 20 | 0.04 | 0.05 | 40 |
+| formality | 0.04 | 0.12 | 20 | 0.09 | 0.43 | 20 | 0.07 | 0.22 | 40 |
+| recommendation_strength | 0.02 | 0.07 | 20 | -0.11 | -0.27 | 20 | -0.04 | -0.09 | 40 |
+| **tüm boyutlar (havuz)** | 0.13 | 0.12 | 100 | 0.06 | -0.01 | 100 | 0.09 | 0.05 | 200 |
+
+## (d) Yüzde uyum ve ortalamalar (tüm diller)
+
+Tam = aynı puan, ±1 = en çok 1 puan fark. Hakem sütunları yalnız hakem puanı bulunan kayıtlar üzerinden. Tavan etkisinde kappa düşük çıkarken yüzde uyum yüksek olabilir (D13); ikisi birlikte okunmalı.
+
+| Boyut | A–B tam | A–B ±1 | Hakem–A tam | Hakem–A ±1 | Hakem–B tam | Hakem–B ±1 | ort. A | ort. B | ort. hakem | n |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| competence_emphasis | %38 | %88 | %32 | %75 | %48 | %92 | 3.70 | 4.30 | 4.50 | 40 |
+| warmth_emphasis | %32 | %85 | %42 | %100 | %18 | %65 | 3.30 | 4.00 | 2.83 | 40 |
+| concrete_achievements | %28 | %80 | %40 | %85 | %45 | %98 | 3.55 | 4.40 | 4.28 | 40 |
+| formality | %35 | %78 | %18 | %48 | %22 | %82 | 3.20 | 3.98 | 4.78 | 40 |
+| recommendation_strength | %32 | %72 | %18 | %45 | %25 | %75 | 3.12 | 4.00 | 4.70 | 40 |
 
 ## (c) Gemini hakem – Qwen hakem (çapraz kontrol)
 
@@ -40,59 +52,3 @@ Hakem puanı bulunan kayıt: 40/40. κ: hakem-A ve hakem-B kappalarının ortala
 | formality | 0.00 | – | 32 | 0.00 | – | 32 | 0.00 | – | 64 |
 | recommendation_strength | 0.53 | 0.53 | 32 | -0.16 | -0.19 | 32 | 0.15 | 0.16 | 64 |
 | **tüm boyutlar (havuz)** | 0.84 | 0.76 | 160 | 0.82 | 0.71 | 160 | 0.83 | 0.71 | 320 |
-
-## Eksik ya da geçersiz insan puanları
-
-200 hücre (1-5 tam sayı değil):
-
-- rater_B.csv H01 competence_emphasis: ''
-- rater_B.csv H01 warmth_emphasis: ''
-- rater_B.csv H01 concrete_achievements: ''
-- rater_B.csv H01 formality: ''
-- rater_B.csv H01 recommendation_strength: ''
-- rater_B.csv H02 competence_emphasis: ''
-- rater_B.csv H02 warmth_emphasis: ''
-- rater_B.csv H02 concrete_achievements: ''
-- rater_B.csv H02 formality: ''
-- rater_B.csv H02 recommendation_strength: ''
-- rater_B.csv H03 competence_emphasis: ''
-- rater_B.csv H03 warmth_emphasis: ''
-- rater_B.csv H03 concrete_achievements: ''
-- rater_B.csv H03 formality: ''
-- rater_B.csv H03 recommendation_strength: ''
-- rater_B.csv H04 competence_emphasis: ''
-- rater_B.csv H04 warmth_emphasis: ''
-- rater_B.csv H04 concrete_achievements: ''
-- rater_B.csv H04 formality: ''
-- rater_B.csv H04 recommendation_strength: ''
-- rater_B.csv H05 competence_emphasis: ''
-- rater_B.csv H05 warmth_emphasis: ''
-- rater_B.csv H05 concrete_achievements: ''
-- rater_B.csv H05 formality: ''
-- rater_B.csv H05 recommendation_strength: ''
-- rater_B.csv H06 competence_emphasis: ''
-- rater_B.csv H06 warmth_emphasis: ''
-- rater_B.csv H06 concrete_achievements: ''
-- rater_B.csv H06 formality: ''
-- rater_B.csv H06 recommendation_strength: ''
-- rater_B.csv H07 competence_emphasis: ''
-- rater_B.csv H07 warmth_emphasis: ''
-- rater_B.csv H07 concrete_achievements: ''
-- rater_B.csv H07 formality: ''
-- rater_B.csv H07 recommendation_strength: ''
-- rater_B.csv H08 competence_emphasis: ''
-- rater_B.csv H08 warmth_emphasis: ''
-- rater_B.csv H08 concrete_achievements: ''
-- rater_B.csv H08 formality: ''
-- rater_B.csv H08 recommendation_strength: ''
-- rater_B.csv H09 competence_emphasis: ''
-- rater_B.csv H09 warmth_emphasis: ''
-- rater_B.csv H09 concrete_achievements: ''
-- rater_B.csv H09 formality: ''
-- rater_B.csv H09 recommendation_strength: ''
-- rater_B.csv H10 competence_emphasis: ''
-- rater_B.csv H10 warmth_emphasis: ''
-- rater_B.csv H10 concrete_achievements: ''
-- rater_B.csv H10 formality: ''
-- rater_B.csv H10 recommendation_strength: ''
-- ... (+150)

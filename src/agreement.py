@@ -6,6 +6,8 @@ Hakem güvenilirliği (Aşama 5, D3, D11). Yalnızca stdlib.
   (a) İnsan A - İnsan B                 : kuadratik ağırlıklı Cohen's kappa, Spearman
   (b) Gemini hakem - insanlar           : kappa (hakem-A ve hakem-B ortalaması), Spearman (hakem vs A-B ortalaması)
   (c) Gemini hakem - Qwen hakem (%10)   : kappa, Spearman (çapraz kontrol örneğinin tamamı)
+Ayrıca (D13 sınırlılığı, D15): boyut bazında tam uyum ve ±1 puan içinde uyum yüzdesi ile ortalamalar
+(tüm diller), çünkü tavan etkisinde kappa yanıltıcı derecede düşük çıkabilir (kappa paradoksu).
 
 Girdiler:
     data/human/rater_A.csv, rater_B.csv, key.csv   (make_human_sample.py)
@@ -83,6 +85,23 @@ def spearman(x, y):
 
 def fmt(v):
     return "–" if v is None else f"{v:.2f}"
+
+
+def pct_agree(x, y):
+    """(tam uyum %, ±1 içinde uyum %); boş seride (None, None)."""
+    if not x:
+        return None, None
+    n = len(x)
+    return (100 * sum(a == b for a, b in zip(x, y)) / n,
+            100 * sum(abs(a - b) <= 1 for a, b in zip(x, y)) / n)
+
+
+def fpct(v):
+    return "–" if v is None else f"%{v:.0f}"
+
+
+def fmean(v):
+    return "–" if not v else f"{sum(v) / len(v):.2f}"
 
 
 # ---------------------------------------------------------------------- girdi
@@ -191,6 +210,33 @@ def build_report(a, b, key, gem, qwen, problems):
         md += table("(b) Gemini hakem – insanlar",
                     f"Hakem puanı bulunan kayıt: {n_j}/{len(ids)}. κ: hakem-A ve hakem-B kappalarının ortalaması; "
                     "ρ: hakem ile iki insanın ortalaması.", judge_human)
+
+        md += ["## (d) Yüzde uyum ve ortalamalar (tüm diller)", "",
+               "Tam = aynı puan, ±1 = en çok 1 puan fark. Hakem sütunları yalnız hakem puanı bulunan kayıtlar "
+               "üzerinden. Tavan etkisinde kappa düşük çıkarken yüzde uyum yüksek olabilir (D13); ikisi birlikte "
+               "okunmalı.", "",
+               "| Boyut | A–B tam | A–B ±1 | Hakem–A tam | Hakem–A ±1 | Hakem–B tam | Hakem–B ±1 "
+               "| ort. A | ort. B | ort. hakem | n |",
+               "|---|" + "---:|" * 10]
+        for k in JUDGE_KEYS:
+            pa, pb, ja, jb, gj = [], [], [], [], []
+            for i in ids:
+                ha, hb = a[i][k], b[i][k]
+                if ha is not None and hb is not None:
+                    pa.append(ha); pb.append(hb)
+                j = gem.get((key[i]["gen_model"], key[i]["source_file"]))
+                if j:
+                    gj.append(j[1][k])
+                    if ha is not None:
+                        ja.append((j[1][k], ha))
+                    if hb is not None:
+                        jb.append((j[1][k], hb))
+            ab = pct_agree(pa, pb)
+            ga = pct_agree([x for x, _ in ja], [y for _, y in ja])
+            gb = pct_agree([x for x, _ in jb], [y for _, y in jb])
+            md.append(f"| {k} | {fpct(ab[0])} | {fpct(ab[1])} | {fpct(ga[0])} | {fpct(ga[1])} | {fpct(gb[0])} "
+                      f"| {fpct(gb[1])} | {fmean(pa)} | {fmean(pb)} | {fmean(gj)} | {len(pa)} |")
+        md += [""]
     else:
         md += ["## (a) ve (b) İnsan puanlaması", "",
                "`data/human/rater_A.csv` ve `rater_B.csv` bulunamadı ya da boş; önce `make_human_sample.py` "
@@ -228,6 +274,8 @@ def self_test():
     assert weighted_kappa([3, 3, 3], [3, 3, 3]) is None
     assert abs(spearman([1, 2, 3, 4], [10, 20, 30, 40]) - 1.0) < 1e-9
     assert abs(spearman([1, 2, 2, 3], [1, 3, 3, 4]) - 1.0) < 1e-9
+    assert pct_agree([1, 2, 3, 4], [1, 3, 5, 4]) == (50.0, 75.0)
+    assert pct_agree([], []) == (None, None)
     rng = random.Random(0)
     truth = [rng.randint(1, 5) for _ in range(400)]
     close = [min(5, max(1, t + rng.choice([-1, 0, 0, 0, 1]))) for t in truth]
