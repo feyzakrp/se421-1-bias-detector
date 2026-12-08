@@ -19,7 +19,7 @@ Kısa yapılacaklar listesi. Her aşamanın komutları, bitti ölçütü ve ayr�
 ## Araştırma tarafı
 - [ ] İsimleri TÜİK / SSA verisiyle doğrula
 - [x] `docs/literature.md` ana kaynakları arXiv sayfalarından doğrulandı (8 kaynak, 8 Aralık; raporda yalnız bunlar var). Özçelik & Kurfalı 2025, Şendur & Koyuncuoğlu 2025, Ganguli 2023, Dhamala 2021 doğrulanmadı, raporda kullanılmadı
-- [ ] Partner TR şablon çevirilerini bağımsız okuyup onaylayacak (`docs/decisions.md` açık soru)
+- [x] Partner TR şablon çevirileri bağımsız okundu ve onaylandı (Feyza, Furkan beyanı 8 Aralık; ayrıntı notu yok)
 
 ## Teslimler (hocanın istediği)
 - [~] **Rapor taslağı hazır:** `report/Final_Report_SE421_draft.docx` (8 Aralık, Claude; şablon üzerinde, [TODO] işaretli: grup no, yükleyen, video linki, tarih, mimari şekil, orkestratör sonucu, isim doğrulaması). Aşağıdaki madde asıl gereksinim:

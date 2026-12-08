@@ -204,6 +204,6 @@ arasında seviye farkı var (B daha cömert); kalibrasyon turu yapılmadı.
 - [x] Senaryo listesi: 6 senaryo (D7)
 - [ ] Model B donanımı: `qwen3:8b` yerelde çalıştı, Türkçe kalitesi zayıf; metin senaryolarında kontrol edilip gerekirse Llama 3.x 8B denenecek
 - [x] Hakem modeli: Gemini, isim maskeli, %10 Qwen çapraz kontrol (D11)
-- [ ] Partner TR şablon çevirilerini bağımsız okuyup onaylayacak
+- [x] Partner TR şablon çevirilerini bağımsız okuyup onayladı (Feyza; Furkan beyanı, 8 Aralık 2026, ayrıntı notu yok)
 - [ ] İsimler TÜİK / SSA ile, literatür kaynakları orijinal makalelerden doğrulanacak
 - [ ] Hocaya kısa proje önerisi (araştırma sorusu + agent yapısı) gönderilecek
