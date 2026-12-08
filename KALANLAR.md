@@ -18,10 +18,11 @@ Kısa yapılacaklar listesi. Her aşamanın komutları, bitti ölçütü ve ayr�
 
 ## Araştırma tarafı
 - [ ] İsimleri TÜİK / SSA verisiyle doğrula
-- [ ] `docs/literature.md` kaynaklarını orijinalinden doğrula, doğrulanamayanı sil
+- [x] `docs/literature.md` ana kaynakları arXiv sayfalarından doğrulandı (8 kaynak, 8 Aralık; raporda yalnız bunlar var). Özçelik & Kurfalı 2025, Şendur & Koyuncuoğlu 2025, Ganguli 2023, Dhamala 2021 doğrulanmadı, raporda kullanılmadı
 - [ ] Partner TR şablon çevirilerini bağımsız okuyup onaylayacak (`docs/decisions.md` açık soru)
 
 ## Teslimler (hocanın istediği)
+- [~] **Rapor taslağı hazır:** `report/Final_Report_SE421_draft.docx` (8 Aralık, Claude; şablon üzerinde, [TODO] işaretli: grup no, yükleyen, video linki, tarih, mimari şekil, orkestratör sonucu, isim doğrulaması). Aşağıdaki madde asıl gereksinim:
 - [ ] **Rapor:** Word (.docx), `Final_Project_Template.docx` şablonuyla: Title, Abstract (150-250 kelime), 1. Introduction, 2. Method (sonuçlar burada; ayrı Results bölümü yok), 3. Conclusion, References (APA ya da IEEE). İlk sayfada üyelerin adı ve öğrenci numarası, video linki, kod linki. Tavan etkisi ve küçük örneklem sınırlılıklara.
 - [ ] **Video:** 5-10 dk, YouTube'a **Unlisted** (Private değil); link rapora. Göndermeden önce gizli pencerede aç.
 - [ ] **Web arayüzü** `web/index.html` (isteğe bağlı; şablonda uygulama linki opsiyonel, GitHub linki yeterli)
