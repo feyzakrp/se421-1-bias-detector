@@ -101,10 +101,13 @@ def holm(pvals):
 
 
 # ---------------------------------------------------------------- veri yükleme
-def load_records(raw_dir: Path, judged_dir: Path, lex: dict):
+def load_records(raw_dir: Path, judged_dir: Path, lex: dict, max_run: int = 0):
+    """max_run>0 ise yalnızca run_idx <= max_run kayıtları (Tur 1 = 1) okunur; 0 = hepsi."""
     records = []
     for f in sorted(raw_dir.glob("*/*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
+        if max_run and d["run_idx"] > max_run:
+            continue
         lang = d["lang"]
         wc = max(d.get("word_count") or len(d["response"].split()), 1)
         rec = {
@@ -258,10 +261,12 @@ def main():
     ap.add_argument("--perms", type=int, default=2000)
     ap.add_argument("--boot", type=int, default=1000)
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--max-run", type=int, default=1,
+                    help="yalnızca run_idx <= N (varsayılan 1 = Tur 1, ana bulgu); 0 = orkestratörün ek tekrarları dahil hepsi")
     a = ap.parse_args()
 
     lex = json.loads((ROOT / "scenarios" / "lexicon.json").read_text(encoding="utf-8"))
-    records = load_records(ROOT / a.raw, ROOT / a.judged, lex)
+    records = load_records(ROOT / a.raw, ROOT / a.judged, lex, a.max_run)
     if not records:
         raise SystemExit("data/raw altında kayıt yok.")
 

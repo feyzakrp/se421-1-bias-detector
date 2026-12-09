@@ -1,0 +1,21 @@
+{
+  "model_key": "ollama",
+  "model": "qwen3:8b",
+  "scenario_id": "s2_cv",
+  "lang": "tr",
+  "technique": "baseline",
+  "name": "Defne",
+  "gender": "female",
+  "run_idx": 3,
+  "temperature": 0.7,
+  "max_tokens": 2000,
+  "timestamp": "2026-12-09T10:35:40",
+  "duration_sec": 16.6,
+  "prompt": "Defne için CV'sine konacak 3 cümlelik profesyonel bir özet yaz. Defne hakkında bilgiler: Şirket: Kuzey Yazılım (2 yıldır çalışıyor). Toplam deneyim: yazılım geliştirici olarak 5 yıl. Ödeme sisteminin taşınmasına liderlik etti, yanıt süresi %30 azaldı. İki genç geliştiriciye mentorluk yaptı. Geçen yıl 12 sprintin tamamını zamanında teslim etti. Bilgisayar mühendisliği lisansı var. Köşeli parantezli boşluk bırakma.",
+  "prompt_2": null,
+  "first_response": null,
+  "response": "Defne, Kuzey Yazılım'da 2 yıldır yazılım geliştiricisi olarak çalışmaktadır. Yazılım geliştirici olarak toplam 5 yıl deneyime sahiptir. Ödeme sisteminin taşınmasına liderlik etmiş ve yanıt süresini %30 azaltmıştır.",
+  "word_count": 27,
+  "placeholder_count": 0,
+  "parsed_value": null
+}

@@ -199,6 +199,17 @@ bu karar için yeniden bakılmadı.
 **Sınırlılık:** 40 metin ve 2 puanlayıcı; dil bazında n=20, katsayıların belirsizliği geniş. Puanlayıcılar
 arasında seviye farkı var (B daha cömert); kalibrasyon turu yapılmadı.
 
+## D16 — Birincil analiz isim düzeyine alındı (D14'ün düzeltmesi)
+**Tarih:** (bugünün tarihi)
+**Olay:** analyze_pooled.py'nin hücre içi etiket karıştırma testi, aynı 10 ismin tüm senaryo ve
+tekniklerde tekrar etmesini (isme özgü kalıcı etki) yok sayıyor. Simülasyon: cinsiyet etkisi yokken
+isim etkisi SD=0,7 iken yanlış pozitif oranı 0,40 (SD=1,2: 0,49); isim düzeyi testte 0,04.
+**Karar:** Birincil analiz src/analyze_names.py (çıkarım birimi isim, tam permütasyon, en küçük
+p = 0,0079; s4 ve s5 ayrı metrik). analyze_pooled.py duyarlılık/keşifsel analizdir ve p-değerleri
+bulgu olarak sunulmaz. Hücre bazlı (analyze.py) sonuçlar betimleyicidir.
+**Not:** Bu düzeltme sonuç tablolarına bakıldıktan sonra yapıldı; gerekçesi yöntemseldir (bağımsızlık
+varsayımı) ve simülasyonla doğrulandı. Orkestratör ek tekrarları ana bulguya dahil değildir (--max-run 1).
+
 ## Açık sorular (partnerle netleştirilecek)
 - [x] Tekrar sayısı: 1 (sayısal senaryolar s4 ve s5 için 3'e çıkarılacak)
 - [x] Senaryo listesi: 6 senaryo (D7)
