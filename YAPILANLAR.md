@@ -2,7 +2,7 @@
 
 Projede bugüne kadar tamamlanan işler. Kalan işler: `KALANLAR.md` (kısa liste), `KALAN_ISLER.md` (ayrıntılı aşamalar).
 
-**Son güncelleme:** 2 Aralık 2026
+**Son güncelleme:** 12 Aralık 2026
 
 ## Tasarım ve planlama (22 Ekim - 4 Kasım)
 - [x] Araştırma sorusu, modeller (Gemini 3.5 Flash Lite, Qwen3 8B), diller (TR + EN): `docs/decisions.md` D1-D4
@@ -39,6 +39,11 @@ Projede bugüne kadar tamamlanan işler. Kalan işler: `KALANLAR.md` (kısa list
 
 ## Analiz (1 Aralık, Feyza)
 - [x] `src/analyze_pooled.py` → `results/pooled_summary.md`; `src/analyze_names.py` → `results/names_summary.md`; `src/describe_numeric.py` → `results/numeric_descriptives.md`
+
+## Rapor, isim doğrulaması ve web arayüzü (12 Aralık)
+- [x] Rapor: mimari şekil (`report/figures/make_architecture.py`), orkestratör için dry-run ifadesi, isim doğrulaması sınırlılığı ve iki yeni kaynak (NVİ, SSA)
+- [x] `docs/name_verification.md`: NVİ 1991-2000 ilk 50 ve SSA yüzyıl listesiyle karşılaştırma
+- [x] Web arayüzü: `web/template.html`, `src/build_web.py` (→ `web/index.html`), `src/serve_web.py` (canlı mod); prompt kurma kodu 960 kayıtta deneyle birebir doğrulandı
 
 ## Bilinen gözlemler
 - Hakem puanlarında **tavan etkisi**: yetkinlik, resmiyet ve tavsiye gücü neredeyse hep 5; sıcaklık ve somut başarı değişken. Raporda sınırlılık olarak yazılacak.

@@ -43,6 +43,16 @@ python src/run_experiment.py --model ollama --names-per-gender 3
 
 Her çağrı `data/raw/<model>/` altına ayrı bir JSON olarak kaydedilir.
 
+## Web arayüzü
+
+- **Arşiv ve bulgular (sunucusuz):** `web/index.html` dosyasını tarayıcıda aç. 960 çıktının tamamı gömülüdür: isim çiftlerini iki modelde yan yana karşılaştır, sözlük/kelime farkı vurgusu, hakem puanları, havuzlanmış sonuçlar.
+- **Canlı deney:** iki modele aynı anda, akışlı istek. Depo kökünde:
+  ```
+  $env:GEMINI_API_KEY="anahtarin-buraya"   # yalnız o terminalde, sayfaya girmez
+  py src/serve_web.py                       # http://127.0.0.1:8765  (Qwen için ollama serve açık olmalı)
+  ```
+- Veri ya da şablon değişince sayfayı yeniden derle: `py src/build_web.py`. Gemini ücretsiz kotası (500 istek/gün) canlı denemelerle de tükenir.
+
 ## Proje durumu
 
 | Adım | Durum |
@@ -54,4 +64,7 @@ Her çağrı `data/raw/<model>/` altına ayrı bir JSON olarak kaydedilir.
 | 6 Agent mimarisi | Tamamlandı (`docs/architecture.md`, D11) |
 | 7 Çalıştırıcı agent | Hazır, duman testi geçti |
 | 8 Tam deney | Başlıyor |
-| 9 Analiz ve hakem, 10 Web arayüzü, 11 Rapor, 12 Video | Sırada |
+| 9 Analiz ve hakem | Tamamlandı (insan doğrulaması dahil, D13-D15) |
+| 10 Web arayüzü | Tamamlandı (12 Aralık; canlı mod gerçek API ile denenecek) |
+| 11 Rapor | Taslak hazır, kapak alanları ve orkestratör gerçek koşusu bekliyor |
+| 12 Video | Sırada |

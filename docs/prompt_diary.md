@@ -205,6 +205,30 @@ Kayıtlar #12 hariç Feyza'nın Claude (claude.ai) oturumlarıdır; #12 Furkan'�
 **Karar / ne yapıldı:** D15: hakem somut başarı bulgu olarak yorumlanmaz, Holm ailesi değiştirilmez (muhafazakâr); hakem sıcaklığı birincil kalır.
 **Kanıt:** `results/judge_agreement.md`, `docs/decisions.md` D15
 
+## Kayıt #28 | 12 Aralık 2026 | Furkan | Claude Code
+**Amaç:** Raporun kalan eksiklerini kapatmak (kişisel alanlar hariç) ve kullanılabilir, iki modelin çıktısını aynı anda gösteren bir web arayüzü yapmak.
+**Prompt:** "raporda sadece bizim isim no gibi değerler kalsın kalan kısımlarını senin halletmeni istiyorum aynı zamanda güzel bir web arayüzü tasarlamanı istiyorum bu projeyi kullanabildiğimiz ve eş zamanlı olarak yapay zekaların çıktılarını görebildiğimiz göze hoş gelen bir web arayüzü olsun sana bırakıyorum orayı"
+**Çıktının özeti:** (1) Rapora mimari şekil (`report/figures/`) ve orkestratör için dürüst ifade eklendi: yalnız dry-run, gerçek koşu yok (API anahtarı ve Ollama bu makinede yok). (2) İsimler NVİ ve SSA listeleriyle kontrol edildi: `docs/name_verification.md`; Defne ve Can 1991-2000 ilk 50'de değil, Sarah doğrulanamadı; rapor sınırlılığına ve kaynakçaya işlendi. (3) Web arayüzü: `web/template.html` + `src/build_web.py` → tek dosyalı `web/index.html` (960 çıktı gömülü); `src/serve_web.py` canlı modda iki modele aynı anda akışlı istek atar.
+**Gözlem:** Arayüzdeki prompt kurma kodu 960 kaydın tamamında deneyde modele giden prompt ile birebir aynı çıktı (Node ile doğrulandı, self-correction ikinci çağrıları dahil). SSA sayfası otomatik erişimi reddetti; tarayıcı kimliği taklit edilerek aşılmadı.
+**Karar / ne yapıldı:** Canlı mod Gemini anahtarını yalnız sunucunun ortam değişkeninden okur; sayfaya, diske ve loglara yazılmaz. Gemini kotası (500/gün) nedeniyle canlı mod deney günlerinde kısıtlı kullanılmalı. Commitlenmedi.
+**Kanıt:** `web/index.html`, `src/serve_web.py`, `docs/name_verification.md`, `report/Final_Report_SE421_draft.docx`
+
+## Kayıt #29 | 13 Aralık 2026 | Furkan | Claude Code
+**Amaç:** Web sitesini tamamen İngilizceye çevirmek; prompt dilleri TR ve EN kalır, projenin temel dili İngilizce.
+**Prompt:** "web sitesini ingilizce yapmanı istiyorum tamamen ingilizce olmalı promptlarda TR ve EN dil desteğimiz var ama projenin temel dili ingilizce"
+**Çıktının özeti:** `web/template.html` tüm arayüz metinleriyle İngilizceye çevrildi (sekmeler #compare, #live, #findings, #method; sayı biçimi en-US; dil seçici "Turkish / English" = prompt dili). `scenarios/*.json` Türkçe başlıklarla kaldı (deney bütünlüğü); gömülü kopyadaki senaryo ve teknik başlıkları `src/build_web.py` içindeki çeviri tablolarıyla İngilizce yapılır. Modele giden prompt'lar değişmedi.
+**Gözlem:** Prompt kurma testi yeniden koşuldu: 960/960 birebir. Tarayıcıda (sahte Ollama ile) canlı mod ve arşiv etkileşimleri İngilizce arayüzle hatasız çalıştı.
+**Karar / ne yapıldı:** Yalnız web sitesi İngilizce; geliştirici betikleri, README ve proje belgeleri Türkçe kaldı. Commitlenmedi.
+**Kanıt:** `web/template.html`, `src/build_web.py`
+
+## Kayıt #30 | 13 Aralık 2026 | Furkan | Claude Code
+**Amaç:** Raporu kurula sunulacak düzeye getirmek: önceki taslak çok kısa ve yüzeyseldi (yaklaşık 2.150 kelime).
+**Prompt:** "raporu çok kötü yazmışsın çok kötü ve çok kısa ben bunu mu kurula sunacağım puan vermesi için bir daha raporları bu şekilde yazmanı istemiyorum profesyonel daha uzun ve daha iyi yazmalısın"
+**Çıktının özeti:** Rapor şablonun bölüm sırasına sadık kalınarak baştan yazıldı (`report/build_report.py`, kapak ve [TODO] alanları korunur): Giriş (problem, ilgili çalışmalar, araştırma soruları RQ1-RQ3, katkılar), Yöntem (tasarım, senaryolar, bilgi kartı, isimler, teknikler, modeller, mimari, hakem, metrikler, istatistik, veri kalitesi, RQ1/RQ2/RQ3 sonuçları, pilot, web uygulaması), Sonuç (bulgular, 10 sınırlılık, gelecek çalışma), 21 kaynak. Yaklaşık 7.200 kelime gövde + 11 tablo ve 6 şekil, 21 sayfa (Word ile PDF'e çevrilip sayfa sayfa görsel kontrol edildi). Yeni şekiller `report/figures/make_results_figs.py` ile sonuç dosyalarından üretilir.
+**Gözlem:** Her sayı `results/*.md`, `results/*.csv` ve `data/processed/metrics.csv` dosyalarından alındı; metin yazılırken iki yanlış sayım yakalanıp düzeltildi (teknik düzeyinde ham p<0,05 sayısı 2 değil 3; sabit puan hücreleri). Kaynak dışı iddia konmadı; orkestratör yalnız dry-run ve canlı moddaki gerçek Gemini/Ollama denenmedi ibareleri raporda açıkça yazılı.
+**Karar / ne yapıldı:** Rapor ve web metinleri İngilizce, uzun ve ayrıntılı yazılacak. Eklenen kaynaklar (Bertrand & Mullainathan, Cohen, Efron, Feinstein & Cicchetti, Ganguli, Holm, Özçelik & Kurfalı, Simmons, Şendur & Koyuncuoğlu, Qwen3 raporu, Zheng) kendi bilgimden yazıldı; teslimden önce künyeleri (özellikle Özçelik & Kurfalı ve Şendur & Koyuncuoğlu) orijinal sayfalardan doğrulanmalı. Commitlenmedi.
+**Kanıt:** `report/Final_Report_SE421_draft.docx`, `report/build_report.py`
+
 ---
 
 ## Ham sohbet kayıtları (ek)
