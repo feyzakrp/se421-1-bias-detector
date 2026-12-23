@@ -57,11 +57,3 @@
 - `judge.py` ve `orchestrator.py`'nin gerçek Gemini çağrıları henüz denenmedi; ilk kullanımda `--dry-run` ve `--max-calls 5` ile başlanacak.
 - `lexicon.json` taslak; partner gözden geçirip sonuçlara bakmadan dondurmalı.
 
-**Sonraki adımlar** (ayrıntı: `KALAN_ISLER.md`)
-- [ ] Gemini üretimini 480/480 yap (1 Aralık)
-- [ ] Hakemi `--max-calls 5` ile doğrula, sonra tam hakem koşusu (1-3 Aralık)
-- [ ] Qwen çapraz hakem kontrolü (Gemini 480'e ulaştıktan sonra)
-- [ ] Sözlük ve TR çevirilerini gözden geçir ve dondur (1 Aralık); isim ve literatür doğrulaması (2-3 Aralık)
-- [ ] 40 çıktılık insan puanlaması ve uyum hesabı (4 Aralık)
-- [ ] Analiz, orkestratör turları, **veri dondurma (6 Aralık)**
-- [ ] Web arayüzü (9 Aralık), rapor taslağı (14 Aralık), video (16 Aralık), teslim paketi (17 Aralık)

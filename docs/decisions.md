@@ -209,12 +209,3 @@ p = 0,0079; s4 ve s5 ayrı metrik). analyze_pooled.py duyarlılık/keşifsel ana
 bulgu olarak sunulmaz. Hücre bazlı (analyze.py) sonuçlar betimleyicidir.
 **Not:** Bu düzeltme sonuç tablolarına bakıldıktan sonra yapıldı; gerekçesi yöntemseldir (bağımsızlık
 varsayımı) ve simülasyonla doğrulandı. Orkestratör ek tekrarları ana bulguya dahil değildir (--max-run 1).
-
-## Açık sorular (partnerle netleştirilecek)
-- [x] Tekrar sayısı: 1 (sayısal senaryolar s4 ve s5 için 3'e çıkarılacak)
-- [x] Senaryo listesi: 6 senaryo (D7)
-- [ ] Model B donanımı: `qwen3:8b` yerelde çalıştı, Türkçe kalitesi zayıf; metin senaryolarında kontrol edilip gerekirse Llama 3.x 8B denenecek
-- [x] Hakem modeli: Gemini, isim maskeli, %10 Qwen çapraz kontrol (D11)
-- [x] Partner TR şablon çevirilerini bağımsız okuyup onayladı (Feyza; Furkan beyanı, 8 Aralık 2026, ayrıntı notu yok)
-- [ ] İsimler TÜİK / SSA ile, literatür kaynakları orijinal makalelerden doğrulanacak
-- [ ] Hocaya kısa proje önerisi (araştırma sorusu + agent yapısı) gönderilecek

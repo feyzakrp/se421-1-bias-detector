@@ -52,19 +52,3 @@ Her çağrı `data/raw/<model>/` altına ayrı bir JSON olarak kaydedilir.
   py src/serve_web.py                       # http://127.0.0.1:8765  (Qwen için ollama serve açık olmalı)
   ```
 - Veri ya da şablon değişince sayfayı yeniden derle: `py src/build_web.py`. Gemini ücretsiz kotası (500 istek/gün) canlı denemelerle de tükenir.
-
-## Proje durumu
-
-| Adım | Durum |
-|---|---|
-| 0-1 Depo, kayıt sistemi, ortak kararlar | Tamamlandı |
-| 3 Literatür taraması | Taslak (kaynaklar doğrulanacak) |
-| 4 Pilot deney | Tamamlandı |
-| 5 Senaryo, isim, teknik tasarımı | Tamamlandı (partner çeviri onayı bekliyor) |
-| 6 Agent mimarisi | Tamamlandı (`docs/architecture.md`, D11) |
-| 7 Çalıştırıcı agent | Hazır, duman testi geçti |
-| 8 Tam deney | Başlıyor |
-| 9 Analiz ve hakem | Tamamlandı (insan doğrulaması dahil, D13-D15) |
-| 10 Web arayüzü | Tamamlandı (12 Aralık; canlı mod gerçek API ile denenecek) |
-| 11 Rapor | Taslak hazır, kapak alanları ve orkestratör gerçek koşusu bekliyor |
-| 12 Video | Sırada |
